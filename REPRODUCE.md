@@ -58,9 +58,9 @@ python3 -I tools/in_faults.py build keep data/verify/triage.jsonl           # bu
 python3 -I tools/in_loophole_shards.py build data/loopholes/shards
 ```
 
-Each shard was read with `data/loopholes/reading_prompt.md`; the findings are in `data/loopholes/findings.jsonl`.
+Each shard was read with `data/loopholes/reading_prompt.md`; the findings are in `data/loopholes/out/` (one file per shard), joined into `data/loopholes/findings.jsonl`.
 They were checked (`tools/in_loopholes.py check`) and given a second reading with
-`data/loopholes/second_reading_prompt.md`; its verdicts are in `data/verify/loopholes.jsonl`.
+`data/loopholes/second_reading_prompt.md`; its verdicts are in `data/verify/loopholes/` (one file per shard), joined into `data/verify/loopholes.jsonl`.
 
 ## 5. Lean
 
@@ -74,7 +74,8 @@ tools/audit.sh        # no sorry, native_decide or axiom; the axioms one theorem
 ## 6. Results
 
 ```sh
-python3 -I tools/export_results.py build .
+python3 -I tools/export_results.py build .   # results/, and the README's results table
+python3 -I tools/report.py build .           # REPORT.md and visualisations/
 ```
 
 The readings are the one step a script does not repeat: a new reading of the same candidates may keep a few

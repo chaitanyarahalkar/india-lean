@@ -218,8 +218,14 @@ def write_readme_section(root, rows, summary):
         lines.append(f'| [by-family/{f}.csv](results/by-family/{f}.csv) / .jsonl | {f} faults | {fam.get(f, 0):,} |')
     lines += [f'| [proved.csv](results/proved.csv) / .jsonl | proved in Lean | {bas.get("proved", 0):,} |',
               f'| [mechanical.csv](results/mechanical.csv) / .jsonl | found by a fixed check, not proved | {bas.get("mechanical", 0):,} |',
-              f'| [summary.json](results/summary.json) / .csv | counts by family, kind and basis | {len(summary["by_kind"])} |',
-              '', '<!-- results:end -->']
+              f'| [summary.json](results/summary.json) / .csv | counts by family, kind and basis | {len(summary["by_kind"])} |']
+    for fn, what in (('loopholes.csv', 'loopholes in the tax Acts, confirmed by a second reading and modelled in Lean'),
+                     ('loopholes_rejected.csv', 'loophole candidates the second reading rejected, with reasons')):
+        if os.path.exists(f'{root}/results/{fn}'):
+            import csv
+            n = sum(1 for _ in csv.DictReader(open(f'{root}/results/{fn}')))
+            lines.append(f'| [{fn}](results/{fn}) | {what} | {n} |')
+    lines += ['', '<!-- results:end -->']
     s = re.sub(r'<!-- results:start -->.*?<!-- results:end -->', '\n'.join(lines), s, flags=re.S)
     open(p, 'w').write(s)
 
