@@ -1,0 +1,6 @@
+family,kind,basis,count
+numbering,duplicateDesignation,proved,13
+reference,danglingRef,proved,49
+reference,refToInactive,proved,22
+reference,wrongReference,mechanical,2
+wording,punctuation,proved,33

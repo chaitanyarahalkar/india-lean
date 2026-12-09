@@ -1,0 +1,60 @@
+{
+ "faults": 119,
+ "by_family": {
+  "numbering": 13,
+  "reference": 73,
+  "wording": 33
+ },
+ "by_basis": {
+  "proved": 117,
+  "mechanical": 2
+ },
+ "by_corpus": {
+  "act": 118,
+  "constitution": 1
+ },
+ "by_kind": [
+  {
+   "family": "numbering",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 13
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 49
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 22
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 2
+  },
+  {
+   "family": "wording",
+   "kind": "punctuation",
+   "basis": "proved",
+   "count": 33
+  }
+ ],
+ "model": {
+  "constitution_titles": 1,
+  "constitution_units": 472,
+  "constitution_provisions": 2311,
+  "constitution_units_not_in_force": 32,
+  "act_titles_unstructured": 18,
+  "act_titles": 831,
+  "act_units": 34666,
+  "act_provisions": 180916,
+  "act_units_not_in_force": 1324,
+  "references_proved": 38312
+ }
+}

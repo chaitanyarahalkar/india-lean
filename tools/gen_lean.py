@@ -257,7 +257,7 @@ def main():
                 nm = 'f_' + f['id']
                 names.append(nm)
                 doc = f'{f["site_id"]}: {f["note"]}'.replace('-/', '- /')
-                defs.append(f'/-- {doc} -/\nnoncomputable def {nm} : Fault := {{ id := {lstr(f["id"])}, kind := .{kind}, site := {site}, '
+                defs.append(('set_option maxRecDepth 100000 in\n' if kind == 'punctuation' else '') + f'/-- {doc} -/\nnoncomputable def {nm} : Fault := {{ id := {lstr(f["id"])}, kind := .{kind}, site := {site}, '
                             f'words := {lstr(f["words"])}, evidence := {evs}, note := {lstr(f["note"])} }}')
             n = k // FAULTS_PER_FILE
             mod = f'InLaw.Faults.{kname}.F{n}'
