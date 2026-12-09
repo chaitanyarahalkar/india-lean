@@ -1,0 +1,100 @@
+import InLaw.Kernel.Basic
+import InLaw.Act.A1897_10.S0
+import InLaw.Act.A1934_2.S0
+import InLaw.Act.A1949_38.S0
+import InLaw.Act.A1961_25.S0
+import InLaw.Act.A1976_13.S0
+import InLaw.Act.A1999_42.S0
+import InLaw.Act.A2005_28.S0
+import InLaw.Act.A2019_50.S0
+
+namespace InLaw.Act.A1999_42.Refs0
+open InLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨InLaw.Act.A1999_42.«2», "a", some 0⟩, ⟨InLaw.Act.A1999_42.«16», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«2», "b", some 1⟩, ⟨InLaw.Act.A1999_42.«18», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«2», "c", some 2⟩, ⟨InLaw.Act.A1999_42.«10», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«2», "cc", some 3⟩, ⟨InLaw.Act.A1999_42.«37A», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«2», "g", some 7⟩, ⟨InLaw.Act.A1949_38.«2», "1/b", some 5⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«2», "gg", some 8⟩, ⟨InLaw.Act.A1999_42.«37A», "2", some 2⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«2», "k", some 16⟩, ⟨InLaw.Act.A1999_42.«36», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«2», "q", some 27⟩, ⟨InLaw.Act.A1934_2.«28A», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«2», "r", some 28⟩, ⟨InLaw.Act.A1961_25.«2», "1/i", some 9⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«2», "z", some 57⟩, ⟨InLaw.Act.A1934_2.«3», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«2», "zc", some 60⟩, ⟨InLaw.Act.A1999_42.«17», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«6», "1", some 0⟩, ⟨InLaw.Act.A1999_42.«6», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«9», "", none⟩, ⟨InLaw.Act.A1999_42.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«9», "", none⟩, ⟨InLaw.Act.A1999_42.«8», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«9», "d", some 3⟩, ⟨InLaw.Act.A1999_42.«9», "c", some 2⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«10», "3", some 2⟩, ⟨InLaw.Act.A1999_42.«10», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«10», "3/P1", some 5⟩, ⟨InLaw.Act.A1999_42.«10», "3/b", some 4⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«12», "2", some 4⟩, ⟨InLaw.Act.A1999_42.«12», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«13», "1A", some 1⟩, ⟨InLaw.Act.A1999_42.«37A», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«13», "1B", some 2⟩, ⟨InLaw.Act.A1999_42.«13», "1A", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«13», "1C", some 3⟩, ⟨InLaw.Act.A1999_42.«37A», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«13», "1C", some 3⟩, ⟨InLaw.Act.A1999_42.«13», "1A", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«13», "1D", some 4⟩, ⟨InLaw.Act.A1999_42.«13», "1C", some 3⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«13», "1D", some 4⟩, ⟨InLaw.Act.A1999_42.«13», "1B", some 2⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«14», "1", some 0⟩, ⟨InLaw.Act.A1999_42.«19», "2", some 3⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«14», "1", some 0⟩, ⟨InLaw.Act.A1999_42.«13», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«14», "3", some 4⟩, ⟨InLaw.Act.A1999_42.«14», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«14», "4", some 5⟩, ⟨InLaw.Act.A1999_42.«14», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«14», "5", some 6⟩, ⟨InLaw.Act.A1999_42.«14», "3", some 4⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«14», "5", some 6⟩, ⟨InLaw.Act.A1999_42.«14», "4", some 5⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«14», "10", some 13⟩, ⟨InLaw.Act.A1999_42.«14», "9", some 11⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«14A», "1", some 0⟩, ⟨InLaw.Act.A1999_42.«13», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«15», "1", some 0⟩, ⟨InLaw.Act.A1999_42.«13», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«16», "1", some 0⟩, ⟨InLaw.Act.A1999_42.«13», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«16», "1", some 0⟩, ⟨InLaw.Act.A1999_42.«16», "3", some 3⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«16», "2", some 2⟩, ⟨InLaw.Act.A1999_42.«16», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«16», "3", some 3⟩, ⟨InLaw.Act.A1999_42.«16», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«16», "5", some 5⟩, ⟨InLaw.Act.A1999_42.«28», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«16», "6", some 8⟩, ⟨InLaw.Act.A1999_42.«16», "2", some 2⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«17», "3", some 2⟩, ⟨InLaw.Act.A1999_42.«17», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«17», "4", some 4⟩, ⟨InLaw.Act.A1999_42.«17», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«17», "6", some 6⟩, ⟨InLaw.Act.A1999_42.«28», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«18», "", none⟩, ⟨InLaw.Act.A1976_13.«12», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«19», "1", some 0⟩, ⟨InLaw.Act.A1999_42.«19», "2", some 3⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«19», "1", some 0⟩, ⟨InLaw.Act.A1999_42.«17», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«19», "2", some 3⟩, ⟨InLaw.Act.A1999_42.«19», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«19», "3", some 5⟩, ⟨InLaw.Act.A1999_42.«19», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«19», "5", some 7⟩, ⟨InLaw.Act.A1999_42.«19», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«19», "6", some 9⟩, ⟨InLaw.Act.A1999_42.«16», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«28», "4", some 12⟩, ⟨InLaw.Act.A1999_42.«28», "3", some 11⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«36», "2", some 1⟩, ⟨InLaw.Act.A1999_42.«36», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«37», "1", some 0⟩, ⟨InLaw.Act.A1999_42.«13», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«37A», "1", some 0⟩, ⟨InLaw.Act.A1999_42.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«37A», "4", some 5⟩, ⟨InLaw.Act.A1999_42.«37A», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«37A», "4/P1", some 6⟩, ⟨InLaw.Act.A1999_42.«37A», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«37A», "6", some 8⟩, ⟨InLaw.Act.A1999_42.«15», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«39», "c", some 4⟩, ⟨InLaw.Act.A1999_42.«39», "i", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«40», "2", some 1⟩, ⟨InLaw.Act.A1999_42.«40», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«44A», "a", some 0⟩, ⟨InLaw.Act.A2005_28.«18», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«44A», "b", some 1⟩, ⟨InLaw.Act.A2019_50.«4», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/a", some 2⟩, ⟨InLaw.Act.A1999_42.«5», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/aa", some 3⟩, ⟨InLaw.Act.A1999_42.«6», "7", some 12⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/ab", some 4⟩, ⟨InLaw.Act.A1999_42.«6», "2A", some 5⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/b", some 5⟩, ⟨InLaw.Act.A1999_42.«15», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/c", some 6⟩, ⟨InLaw.Act.A1999_42.«16», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/d", some 7⟩, ⟨InLaw.Act.A1999_42.«17», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/d", some 7⟩, ⟨InLaw.Act.A1999_42.«19», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/e", some 8⟩, ⟨InLaw.Act.A1999_42.«23», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/f", some 9⟩, ⟨InLaw.Act.A1999_42.«27», "3", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/g", some 10⟩, ⟨InLaw.Act.A1999_42.«28», "2/i", some 10⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/gg", some 11⟩, ⟨InLaw.Act.A1999_42.«37A», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«46», "2/h", some 12⟩, ⟨InLaw.Act.A1999_42.«39», "ii", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«47», "2/a", some 2⟩, ⟨InLaw.Act.A1999_42.«6», "7", some 12⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«47», "2/a", some 2⟩, ⟨InLaw.Act.A1999_42.«6», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«47», "2/b", some 3⟩, ⟨InLaw.Act.A1999_42.«7», "1/a", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«47», "2/c", some 4⟩, ⟨InLaw.Act.A1999_42.«8», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«47», "2/d", some 5⟩, ⟨InLaw.Act.A1999_42.«9», "a", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«47», "2/e", some 6⟩, ⟨InLaw.Act.A1999_42.«9», "b", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«47», "2/f", some 7⟩, ⟨InLaw.Act.A1999_42.«9», "d", some 3⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«47», "2/g", some 8⟩, ⟨InLaw.Act.A1999_42.«9», "e", some 4⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«47», "3", some 11⟩, ⟨InLaw.Act.A1999_42.«47», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1999_42.«49», "6", some 9⟩, ⟨InLaw.Act.A1897_10.«6», "", none⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end InLaw.Act.A1999_42.Refs0

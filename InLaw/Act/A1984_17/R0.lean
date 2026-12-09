@@ -1,0 +1,66 @@
+import InLaw.Kernel.Basic
+import InLaw.Act.A1984_17.S0
+
+namespace InLaw.Act.A1984_17.Refs0
+open InLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨InLaw.Act.A1984_17.«2», "b", some 1⟩, ⟨InLaw.Act.A1984_17.«15», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«4», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«4», "2", some 1⟩, ⟨InLaw.Act.A1984_17.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«4», "4", some 3⟩, ⟨InLaw.Act.A1984_17.«4», "3", some 2⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«4», "4", some 3⟩, ⟨InLaw.Act.A1984_17.«9», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«4», "6", some 5⟩, ⟨InLaw.Act.A1984_17.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«4», "6", some 5⟩, ⟨InLaw.Act.A1984_17.«6», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«4», "6", some 5⟩, ⟨InLaw.Act.A1984_17.«7», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«5», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«5», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«5», "3/a", some 3⟩, ⟨InLaw.Act.A1984_17.«5», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«5», "3/b", some 4⟩, ⟨InLaw.Act.A1984_17.«5», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«6», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«6», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«6», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«7», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«6», "2", some 1⟩, ⟨InLaw.Act.A1984_17.«6», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«6», "2", some 1⟩, ⟨InLaw.Act.A1984_17.«7», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«7», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«7», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«7», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«6», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«7», "2", some 1⟩, ⟨InLaw.Act.A1984_17.«7», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«8», "", none⟩, ⟨InLaw.Act.A1984_17.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«9», "2", some 1⟩, ⟨InLaw.Act.A1984_17.«8», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«9», "2", some 1⟩, ⟨InLaw.Act.A1984_17.«9», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«9», "3", some 2⟩, ⟨InLaw.Act.A1984_17.«9», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«9», "3", some 2⟩, ⟨InLaw.Act.A1984_17.«9», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«9», "3", some 2⟩, ⟨InLaw.Act.A1984_17.«8», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«9», "4", some 3⟩, ⟨InLaw.Act.A1984_17.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«9», "4", some 3⟩, ⟨InLaw.Act.A1984_17.«8», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«9», "4", some 3⟩, ⟨InLaw.Act.A1984_17.«9», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«9», "4", some 3⟩, ⟨InLaw.Act.A1984_17.«9», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«10», "", none⟩, ⟨InLaw.Act.A1984_17.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«10», "a", some 0⟩, ⟨InLaw.Act.A1984_17.«6», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«10», "b", some 1⟩, ⟨InLaw.Act.A1984_17.«7», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«12», "3", some 2⟩, ⟨InLaw.Act.A1984_17.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«13», "1/b", some 2⟩, ⟨InLaw.Act.A1984_17.«6», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«13», "1/b", some 2⟩, ⟨InLaw.Act.A1984_17.«7», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«14», "2", some 1⟩, ⟨InLaw.Act.A1984_17.«14», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«15», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«8», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«15», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«9», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«16», "4", some 5⟩, ⟨InLaw.Act.A1984_17.«16», "2", some 3⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«17», "2", some 1⟩, ⟨InLaw.Act.A1984_17.«5», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«20», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«18», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«26», "", none⟩, ⟨InLaw.Act.A1984_17.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«27A», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«27», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«27A», "2", some 3⟩, ⟨InLaw.Act.A1984_17.«27A», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«27A», "5", some 6⟩, ⟨InLaw.Act.A1984_17.«27A», "2", some 3⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«27A», "6", some 7⟩, ⟨InLaw.Act.A1984_17.«27A», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«27A», "6", some 7⟩, ⟨InLaw.Act.A1984_17.«27A», "4", some 5⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«30», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«31», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«30», "1", some 0⟩, ⟨InLaw.Act.A1984_17.«32», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«30», "2", some 1⟩, ⟨InLaw.Act.A1984_17.«30», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«31», "2/a", some 2⟩, ⟨InLaw.Act.A1984_17.«4», "3", some 2⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«31», "2/b", some 3⟩, ⟨InLaw.Act.A1984_17.«14», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«31», "2/ca", some 5⟩, ⟨InLaw.Act.A1984_17.«27A», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1984_17.«31», "2/cb", some 6⟩, ⟨InLaw.Act.A1984_17.«27A», "2", some 3⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end InLaw.Act.A1984_17.Refs0

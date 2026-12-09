@@ -1,0 +1,822 @@
+=== ITA 2025 s 108: Set off of losses under same head of income.
+(1) Unless provided otherwise in this Act, for any tax year, if net result of computation from any source under any head of income (other than “ Capital gain s” ) is a loss, then assessee shall be entitled to set off such loss against his income from any other source under the same head for that tax year.
+(2) Where the net result of computation of income made for any tax year under sections 72 to 90 in respect of —
+(a) any short-term capital asset is a loss, such loss shall be set off against the income, computed in respect of any other capital asset for that year;
+(b) any long-term capital asset is a loss, such loss shall be set off against the income computed in respect of any other long- term capital asset for that year.
+
+=== ITA 2025 s 109: Set off of losses under any other head of income.
+(1) Subject to the provisions of this Chapter, for any tax year, if income computed under any head of income (other than “Capital gains”) is a loss, such loss shall be set off against income of the assessee under any other head, including “Capital gains”, if any, assessable for that tax year, subject to the following conditions: —
+(a) loss under the head “ Profits and gains of business or profession ” shall not be set off against income assessable under the head “ S alaries”; and
+(b) loss under the head “Income from house p roperty” shall be set off to the extent of ₹ 200000 against income under any other head;
+(2) For any tax year, the loss under the head “Capital gains” shall not be set off against income under any other head.
+
+=== ITA 2025 s 110: Carry forward and set off of loss from house property.
+(1) Where for any tax year, loss computed under the head “Income from house p roperty” cannot be wholly set off against the income under any other head as per section 109, so much of the loss not so set off or the whole loss, as the case may be, shall be carried forward to the following tax year and —
+(a) be set off only against the income from house property, if any,
+assessable for that tax year; and
+(b) if the loss cannot be wholly so set off, the amount of loss not so set off shall be carried forward to the following tax year and so on.
+(2) No loss shall be carried forward under this section for more than eight tax years immediately succeeding the tax year for which the loss was first computed.
+
+=== ITA 2025 s 111: Carry forward and set off of loss from Capital gains.
+(1)(a) Where for any tax year, los s computed under the head “Capital gains” cannot be wholly set off against the income under the head “Capital gains” as per section 108, so much of the loss not so set off or the whole loss, as the case may be, shall be carried forward to the following tax year and shall be set off in the following manner —
+(i) if such loss relates to a short-term capital asset, it shall be set off only against the income under the head “Capital gains”, if any, assessable for that tax year in respect of any other capital asset;
+(ii) if such loss relates to a long-term capital asset, it shall be set off only against the income under the head “Capital gains”, if any, assessable for that tax year in respect of any other long-term capital asset; and
+(b) if the loss cannot be wholly so set off under clause (a), the amount of loss not so set off shall be carried forward to the following tax year and so on.
+(2) No loss shall be carried forward under this section for more than eight tax years immediately succ eeding the tax year for which the loss was first computed.
+
+=== ITA 2025 s 112: Carry forward and set off of business loss.
+(1) Where for any tax year, loss computed under the head “Profits and gains of business or profession” (not being a loss sustained in a speculation business) cannot be wholly set off against the income under any other head as per section 109, so much of the loss not so set off or the whole loss, as the case may be, shall be carried forward to the following tax year and —
+(i) be set off against the profits and gains, if any, of any business or
+profession carried on by him for that tax year; and
+(ii) if the loss cannot be wholly so set off, the amount of loss not so set off shall be carried forward to the following tax year and so on.
+(2) No loss shall be carried forward under this section for more than eight tax years immediately succeeding the tax year for which the loss was first computed.
+(3) Where any allowance of part thereof under section 33(11) or 45(7) is to be carried forward, effect shall first be given to the provision of this section.
+
+=== ITA 2025 s 113: Set off and carry forward of losses computed in respect of speculation business.
+(1) Any loss, computed in respect of a speculation business carried on by the assessee shall be set off only against profits and gains of another speculation business.
+(2) Where for any tax year, loss computed in respect of a speculation business cannot be wholly set off under sub- section (1), so much of the loss not so set off or the whole loss, as the case may be, shall be carried forward to the following tax year and —
+(i) be set off against the profits and gains, if any, of any speculation business carried on by him for such tax year; and
+(ii) if the loss cannot be wholly so set off, the amount of loss not so set off shall be carried forward to the following tax year and so on.
+(3) No loss shall be carried forward under this section for more than four tax years immediately succeeding the tax year for which the loss was first computed.
+(4) Where any allowance of part thereof under section 33(11) or 45(7) related to the speculation business is to be carried forward, effect shall first be given to the provision of this section.
+(5) In this section, where any part of the business of the assessee (being a company) consists of purchase and sale of shares of other companies, then the assessee shall be deemed to be carrying on a speculation business, to the extent to which its business consists of purchase and sale of such shares.
+(6) The provisions of sub- section (5) shall not apply to an assessee, being a company, if —
+(a) its gross total income consists mainly of income which is chargeable under the heads “Income from house property”, “Capital gains” or “Income from other sources”; or
+(b) its principal business is of trading in shares or banking or the granting of loans and advances.
+
+=== ITA 2025 s 114: Set off and carry forward of losses computed in respect of specified business.
+(1) Any loss, computed in respect of a specified business, referred to in section 46, shall be set off only against profits and gains of another specified business.
+(2) Where for any tax year, loss computed in respect of a specified business cannot be wholly set off under sub- section (1), so much of the loss not so set off or the whole loss, as the case may be, shall be carried forward to the following tax year and —
+(i) be set off against the profits and gains, if any, of any specified business carried on by him for such tax year; and
+(ii) if the loss cannot be wholly so set off, the amount of loss not so set off shall be carried forward to the following tax year and so on .
+
+=== ITA 2025 s 115: Set off and carry forward of losses from specified activity.
+(1) Any loss incurred by the assessee in specified activity in any tax year shall be set off only against income from specified activity.
+(2) Where for any tax year, loss computed in respect of a specified activity cannot be wholly set off under sub-section (1), so much of the loss not so set off or the whole loss, as the case may be, shall be carried forward to the following tax year and —
+(i) be set off against the income, if any, of the specified activity carried on by him for such tax year; and
+(ii) if the loss cannot be wholly so set off, the amount of loss not so set off shall be carried forward to the following tax year and so on.
+(3) No loss shall be carried forward under this section for more than four tax years immediately succeeding the tax year for which the loss was first computed.
+(4) For the purposes of this section —
+(a) “horse race” means a horse race upon which wagering or betting may be lawfully made;
+(b) “income by way of stake money” means the gross amount of prize money received on a race horse or race horses by the owner thereof on account of the horse or horses or any one or more of the horses winning a particular position in horse race;
+(c) “loss incurred by the assessee in specified activity” means the amount by which the income by way of stake money, if any, falls short of the expenditure, not being capital expenditure, incurred wholly and
+exclusively for maintaining race horses;
+(d) “race horses” means horses owned and maintained by assessee for running in a horse race;
+(e) “specified activity” means the activity of owning and maintaining race horses .
+
+=== ITA 2025 s 116: Treatment of accumulated losses and unabsorbed depreciation in amalgamation or demerger, etc.
+(1) Where there has been an amalgamation of, —
+(a) a company owning an industrial undertaking or a ship or a hotel with another company; or
+(b) a banking company referred to in section 5(c) of the Banking Regulation Act, 1949 with a specified bank; or
+(c) one or more public sector company with one or more other public sector company; or
+(d) an erstwhile public sector company with one or more company or
+companies, if the share purchase agreement entered into under strategic disinvestment restricted immediate amalgamation of the said public sector company and the amalgamation is carried out within five years from the end of the tax year in which the restriction on amalgamation in the share purchase agreement ends, then, irrespective of anything contained in any other provision of this Act, the accumulated loss and unabsorbed depreciation of the amalgamating company shall be deemed to be the loss or, allowance for unabsorbed depreciation of the amalgamated company for the tax year in which the amalgamation was effected, and other provisions of this Act relating to set off and carry forward of loss and allowance for depreciation shall apply accordingly.
+(2) The accumulated loss and the unabsorbed depreciation of the amalgamating company, in case of an amalgamation referred to in sub- section (1)(d), which is deemed to be the loss or, as the case may be, the unabsorbed depreciation of the amalgamated company, shall not exceed the accumulated loss and unabsorbed depreciation of the public sector company as on the date on which it ceases to be a public sector company due to such strategic disinvestment.
+(3) For the purposes of sub-section (1) (d), —
+(a) “control” shall have the same meaning as assigned to it in section 2(27) of the Companies Act, 2013;
+(b) “erstwhile public sector company” means a company which was a public sector company in earlier tax years and ceases to be so due to strategic disinvestment by the Government;
+(c) (i) “strategic disinvestment” means sale of sha reholding by the Central Government or State Government or a public sector company, in a public sector company or in a company, which results in —
+(A) reduction of its shareholding to below 51%; and
+(B) transfer of control to the buyer;
+(ii) for clause(c)(i) (A), the reduction of shareholding shall apply only where shareholding of the Central Government or the State Government or
+the public sector company exceeded 51% before the sale of shareholding;
+(iii) the transfer of control referred to in clause (c)(i) (B) may be effected by the Central Government or the State Government or the public sector company or any two or all of them.
+(4) Irrespective of anything contained in sub- section (1), (2) and (3), the accumulated loss shall not be set off or carried forward and the unabsorbed depreciation shall not be allowed in the assessment of the amalgamated company unless, —
+(a) the amalgamating company —
+(i) has been engaged in the business, in which the accumulated loss occurred or depreciation remains unabsorbed, for three or
+more years;
+(ii) has held continuously as on the date of the amalgamation, at least three-fourths of the book value of fixed assets held by it two years preceding the date of amalgamation;
+(b) the amalgamated company —
+(i) holds continuously for a minimum of five years from the date of amalgamation at least three-fourths of the book value of fixed assets of the amalgamating company acquired in a scheme of amalgamation;
+(ii) continues the business of the amalgamating company for a minimum of five years from the date of amalgamation;
+(iii) fulfils such other conditions as may be prescribed to ensure the revival of the business of the amalgamating company or to ensure that the amalgamation is for genuine business purpose.
+(5) If any of the conditions laid down in sub- section (4) are not complied with, the set off of loss or allowance of depreciation made in any tax year in the hands of the amalgamated company shall be deemed to be the income of the amalgamated company chargeable to tax for the year in which the non- compliance occurs.
+(6) Irrespective of anything contained in any other provisions of this Act, in the case of a demerger, the accumulated loss and the allowance for unabsorbed depreciation of the demerged company shall, —
+(a) if directly relatable to the undertakings transferred to the resulting company, be allowed to be carried forward and set off in the hands of the resulting company;
+(b) if not directly relatable to the undertakings transferred to the resulting company, be apportioned between the demerged company and the resulting company in the same proportion in which the assets of the undertakings have been retained by the demerged company and transferred to the resulting company, and shall be allowed to be carried forward and set off in the hands of the demerged compan y or the resulting company, as applicable.
+(7) The Central Government may, by notification, specify such conditions to ensure that the demerger is for genuine business purposes.
+(8) If there has been reorganisation of business where, a firm is succeeded b y a company fulfilling the conditions laid down in section 70(1)(zd) or a proprietary concern is succeeded by a company fulfilling the conditions laid down in section 70(1)(zf), then, irrespective of anything contained in any other provision of this Act, the accumulated loss and the unabsorbed depreciation of the predecessor firm or the proprietary concern, shall be deemed to be the loss or allowance for depreciation of the successor company for the tax year in which business reorganisation was effected and other provisions of this Act relating to set off and carry forward of loss and allowance for depreciation shall apply accordingly, subject to provisions of sub- section (9).
+(9) If any of the conditions laid down in section 70(1)(zd) or (zf), as the case may be, are not complied with, the set off of loss or allowance of depreciation made in any tax year in the hands of the successor company, shall be deemed to be the income of the company chargeable to tax in the year in which the non-c ompliance occurs.
+(10) If there has been reorganisation of business whereby a private company or unlisted public company is succeeded by a limited liability partnership fulfilling the conditions laid down in section 70(1)(ze), then, irrespective of anything contained in any other provision of this Act, the accumulated loss and the unabsorbed depreciation of the predecessor company, shall be deemed to be the loss or allowance for depreciation of the successor limited liability partnership for the tax year in which business reorganisation was effected and other provisions of this Act relating to set off and carry forward of loss and allowance for depreciation shall apply accordingly, subject to provisions of sub- section (11) .
+(11) If any of the conditions lai d down in section 70(1)(ze) are not complied with, the set off of loss or allowance of depreciation made in any tax year in the hands of the successor limited liability partnership, shall be deemed to be the income of the limited liability partnership chargeable to tax in the year in which the non- compliance occurs.
+(12) For any amalgamation referred to in sub- section (1) or reorganisation of business referred to in sub- section (8) or (10) effected on or after the 1st April, 2025, any loss forming part of the accumulated loss of the predecessor entity, being —
+(i) the amalgamating company; or
+(ii) the firm or proprietary concern; or
+(iii) the private company or unlisted public company, as the case may be, which is deemed to be the loss of the successor entity, being —
+(a) the amalgamated company; or
+(b) the successor company; or
+(c) the successor limited liability partnership, as the case may be, shall be carried forward for not more than eight tax years immediately succeeding the tax year for which such loss was first computed for the original predecessor entity.
+(13) For the purposes of this section, —
+(a) “accumulated loss” means so much of the loss of the predecessor firm or the proprietary concern or the private company or unlisted public company before conversion into limited liability partnership or the amalgamating company or the demerged company, under the head “Profits and gai ns of business or profession” (excluding loss in a speculation business) which would have been eligible for carry forward and set off to such predecessor entity under section 112, had the reorganisation of business or conversion or amalgamation or demerger not occurred;
+(b) “industrial undertaking” means any undertaking which is engaged in —
+(i) the manufacture or processing of goods; or
+(ii) the manufacture of computer software; or
+(iii) the business of generation or distribution of electricity or
+any other form of power; or
+(iv) the business of providing telecommunication services,
+whether basic or cellular, including radio paging, domestic satellite service, network of trunking, broadband network and internet services; or
+(v) mining; or
+(vi) the construction of ships, aircrafts or rail systems;
+(c) “original predecessor entity” means predecessor entity in respect of the first amalgamation for sub- section (1) or first reorganisation of business for sub- sections (8) and (10), as the case may be;
+(d) “specified bank” means the State Bank of India constituted under the State Bank of India Act, 1955 or a corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 or under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980;
+(e) “unabsorbed depreciation” means so much of the allowance for depreciation of the predecessor firm or the proprietary concern or the private company or unlisted public company before conversion into limited liability partnership or the amalgamating company or the demerged company, which remains to be allowed and which would have been allowed to such predecessor entity under this Act, had the reorganisation of business or
+c onversion or amalgamation or demerger not occurred.
+
+=== ITA 2025 s 117: Treatment of accumulated losses and unabsorbed depreciation in scheme of amalgamation in certain cases.
+(1) Irrespective of anything contained in section 2(6)(a) to (c) or section 116, where there has been an amalgamation of, —
+(a) one or more banking company with —
+(i) any other banking institution under a scheme sanctioned and
+brought into force by the Central Government under section 45(7) of the Banking Regulation Act, 1949; or
+(ii) any other banking institution or a company following a strategic disinvestment, wherein the amalgamation occurs within five years from the end of the tax year during which such disinvestment is carried out; or
+(b) one or more corresponding new bank or banks with any other corresponding new bank under a scheme brought into force by the Central Government under section 9 of the Banking Companies (Acquisition and
+Transfer of Undertakings) Act, 1970 or under section 9 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980, or
+both; or
+(c) one or more Government company or companies with any other Government company under a scheme sanctioned and brought into force by the Central Government under section 16 of the General Insurance Business (Nationalisation) Act, 1972, the accumulated loss and unabsorbed depreciation of such banking company or companies or amalgamating corresponding new bank or banks or amalgamating Government company or companies, shall be deemed to be the loss or, allowance for depreciation of the banking institution or company or amalgamated corresponding new bank or amalgamated Government company for the tax year in which the scheme of amalgamation was brought into force and other provisions of this Act relating to set off and carry forward of loss and allowance for depreciation shall apply accordingly.
+(2) Where any scheme of amalgamation as referred to in sub- section (1) is brought into force on or after the 1st April, 2025, any loss forming part of the accumulated loss of the predecessor entity, being —
+(i) the banking company or companies;
+(ii) the amalgamating corresponding new bank or banks; or
+(iii) the amalgamating Government company or companies, as the case may be, which is deemed to be the loss of the successor entity, being —
+(a) the banking institution or company; or
+(b) the amalgamated corresponding new bank or banks; or
+(c) the amalgamated Government company or companies, as the case may be, shall be carried forward in the hands of the successor entity for not more than eight tax years immediately succeeding the tax year for which such loss was first computed for original predecessor entity.
+(3) For the purposes of this section, —
+(a) “accumulated loss” means so much of the loss of the amalgamating banking company or companies or amalgamating corresponding new bank or banks or amalgamating Government company or companies under the head “Profits and gains of business or profession” (ex cluding losses of a speculation business) which such predecessor entity would have been entitled to carry forward and set off under section 112 had the amalgamation not occurred;
+(b) “banking company” shall have the same meaning as assigned to it in sectio n 5(c) of the Banking Regulation Act, 1949;
+(c) “banking institution” shall have the same meaning as assigned to it in section 45(15) of the Banking Regulation Act, 1949;
+(d) “corresponding new bank” shall have the same meaning as assigned to it in section 2(d) of the Banking Companies (Acquisition and
+Transfer of Undertakings) Act, 1970, or section 2(b) of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980;
+(e) “general insurance business” shall have the same meaning as assigned to it in section 3(g) of the General Insurance Business (Nationalisation) Act, 1972;
+(f) “Government company” means a G overnment company as defined in section 2(45) of the Companies Act, 2013, engaged in the general insurance business and established under section 4 or 5 or 16 of the General Insurance Business (Nationalisation) Act, 1972;
+(g) “original predecessor entity” means predecessor entity in respect of the first amalgamation;
+(h) “strategic disinvestment” shall have the meaning assigned to it in section 116(3) (c) (i);
+(i) “unabsorbed depreciation” means the allowance for depreciation of the amalgamating banking company or companies or
+amalgamating corresponding new bank or banks or amalgamating Government company or companies which remains to be allowed and which would have been allowed to such predecessor entity, had the amalgamation not occurred.
+
+=== ITA 2025 s 118: Carry forward and set off of losses and unabsorbed depreciation in business reorganisation of co-operative banks.
+(1) The assessee, being a successor co-operative bank, shall, in a case where the amalgamation has taken place during the previous year, be allowed to set off the accumulated loss and the unabsorbed depreciation, if any, of the predecessor co-operative bank as if the amalgamation had not taken place, and all the other provisions of this Act relating to set off and carry forward of loss and allowance for depreciation shall apply accordingly.
+(2) In case of a co-operative bank where demerger takes place during the tax year, and where the accumulated loss or unabsorbed depreciation of the demerged co-operative bank —
+(a) is directly relatable to the undertaking transferred, the whole of such accumulated loss or unabsorbed depreciation shall be allowed to be carried forward and set off against the income of the resulting co-operative bank; and
+(b) is not directly relatable to the undertaking transferred, then such accumulated loss or unabsorbed depreciation shall first be apportioned between the demerged co-operative bank and the resulting co-operative bank in the same proportion in which assets of the undertaking are distributed between the demerged co-operative bank and the resulting co-operative bank, and be allowed to be carried forward and set off against their respective incomes.
+(3) The provisions of this section shall apply, if —
+(a) the predecessor co-operative bank —
+(i) has been engaged in the business of banking for three or more years; and
+(ii) has held at least three-fourths of the book value of fixed assets as on the date of the business reorganisation, continuously for two years before the date of business reorganisation;
+(b) the successor co-operative bank, —
+(i) holds at least three-fourths of the book value of fixed assets of the predecessor co-operative bank acquired through business reorganisation, continuously for a minimum five years immediately succeeding the date of business reorganisation;
+(ii) continues the business of the predecessor co-operative bank for a minimum five years from the date of business reorganisation; and
+(iii) fulfils such other conditions, as may be prescribed, to ensure the revival of the business of the predecessor co-operative bank or to ensure that the business reorganisation is for genuine business purpose.
+(4) The Central Government may, by notification, specify such other conditions as it may consider necessary, other than the condition referred to in sub- section (3)(b)(iii), for the purposes of ensuring that the business reorganisation is for genuine business purposes.
+(5) In a case where any of the conditions referred to in sub- section (3) or notified under sub-section (4) are not complied with, the set off of accumulated business loss or unabsorbed depreciation made in any tax year in the hands of the successor co-operative bank shall be deemed to be the income of the successor co-operative bank chargeable to tax for the year in which such conditions are not complied with.
+(6) The period commencing from the beginning of the tax year and ending on the date immediately preceding the date of business reorganisation, and the period commencing from the date of such business reorganisation and ending with the tax year, shall be deemed to be two different tax years for the purposes of set off and carry forward of loss and allowance for depreciation.
+(7) For the purposes of this section, —
+(a) “accumulated loss” means so much of the loss of amalgamating co-operative bank or demerged co-operative bank as referred to in section 112 in the hands of predecessor co-operative bank, which such predecessor co-operative bank would have been entitled to carry forward and set off under the said section, as if the business reorganisation had not taken place;
+(b) “amalgamated co - operative bank”, “amalgamating co -operative bank”, “amalgamation”, “business reorganisation”, “demerged co -operative bank”, “demerger”, “predecessor co - operative bank”, “successor co- operative bank” and “resulting co - operative bank” shall have the meanings respectively assigned to them in section 65;
+(c) “unabsorbed depreciation” means so much of the allowance for depreciation in the hands of amalgamating co-operative bank or demerged co-operative bank, which remains to be allowed and which would have been allowed to such banks, if the business reorganisation had not taken place.
+
+=== ITA 2025 s 119: Carry forward and set off of losses not permissible in certain cases.
+(1) In case of change in constitution of a firm during a tax year, nothing in this Chapter shall entitle the firm to have carried forward and set off so much of the loss proportionate to the share of a retired or deceased partner as exceeds his share of profits, if any, in the firm in respect of the tax year .
+(2) If any person carrying on any business or profession has been succeeded in such capacity by another person, otherwise than by inheritance, nothing in this Chapter shall entitle any person other than the person incurring the loss to have it carried forward and set off against his income.
+(3) Irrespective of anything contained in this Chapter, in case of a change in shareholding during the tax year of a company (not being a company in which the public are substantially interested), —
+(a) no loss incurred in any year prior to the tax year shall be carried forward and set off against the income of the tax year unless on the last day of the tax year, the shares of the company carrying not less than 51% of the voting power were beneficially held by the persons who beneficially held shares of the company carrying not less than 51% of the voting power on the last day of the year or years in which the loss was incurred; and
+(b) regardless of the change in percentage of shareholding, where the company is an eligible start up referred to in section 140, the loss incurred in any year prior to the tax year shall be allowed to be carried forward and
+set off against the income of the tax year, if —
+(i) all the shareholders of such company who held shares carrying voting power on the last day of the year or years in which the loss was incurred, continue to hold those shares on the last day of such tax year; and
+(ii) such loss has been incurred during the period of ten years beginning from the year in w hich such company is incorporated.
+(4) The provisions of sub- section (3) shall not apply —
+(a) where a change in the voting power and shareholding takes place in the tax year referred to in that sub-section due to death of shareholder or
+transfer of shares by way of gift to any relative of the shareholder; or
+(b) where change in shareholding of Indian company, being a subsidiary of foreign company, takes place due to amalgamation or
+demerger of the foreign company and 51% of the shareholders of amalgamating or demerged foreign company are shareholders of amalgamated or resulting foreign company; or
+(c) where change in shareholding takes place in a tax year consequent to a resolution plan approved under the Insolvency and Bankruptcy Code, 2016 and a reasonable opportunity of being heard was afforded to the jurisdictional Principal Commissioner or Commissioner; or
+(d) to a company, its subsidiary and subsidiary of such subsidiary, if —
+(i) the Board of Directors of such company were suspended by the Tribunal on an application moved by the Central Government under section 241 of the Companies Act, 2013 and new directors were appointed by the Central Government under section 242 of the said Act; and
+(ii) the change in shareholding of such company and its subsidiary, and subsidiary of such subsidiary has taken place consequent to a resolution plan approved by the Tribunal under section 242 of the Companies Act, 2013 and a reasonable opportunity of being heard was afforded to the jurisdictional Principal Commissioner or Commissioner; or
+(e) to a company to the extent that a change in the shareholding has taken place during the tax year on account of relocation referred to in section 70(2) (Table: Sl. No. 5.C) ; or
+(f) to an erstwhile public sector company where ultimate holding company of such company, immediately after the completion of strategic disinvestment, continues to hold, directly or through its subsidiary or
+subsidiaries, at least 51% of the voting power of such company in aggregate.
+(5) Irrespective of anything contained in sub- section (4), if the conditions specified in sub- section 4(f) is not complied with in any tax year after the completion of strategic disinvestment, the provisions of sub- section (3) shall apply for such tax year and subsequent tax years.
+(6) For the purposes of this section, —
+(a) a company shall be a subsidiary of another company, if such other company holds more than half in nominal value of the equity share capital of the company;
+(b) the expression “erstwhile public sector company” shall have the meaning assigned to it in section 116(3)(b);
+(c) “strategic disinvestment” shall have the meaning assigned to it in section 116(3)(c) (i);
+(d) “Tribunal” shall have t he same meaning as assigned to it in section 2(90) of the Companies Act, 2013.
+
+=== ITA 2025 s 120: No set off of losses against undisclosed income consequent to search, requisition and survey.
+(1) Irrespective of anything contained in any other provision of this Act, any loss, whether brought forward or otherwise or unabsorbed depreciation, shall not be allowed to be set off against any undisclosed income which is included in the total income of any tax year, consequent to a search conducted under section 247 or a requisition under section 248 or a survey conducted under section 253, not being a survey un der section 253(4).
+(2) For the purposes of this section, the expression “undisclosed income” for any tax year shall have the meaning as referred to in section 301.
+
+=== ITA 2025 s 121: Submission of return for losses.
+Irrespective of anything contained in this Chapter, no loss which has not been determined in pursuance of a return filed under section 263(1), shall be carried forward and set off under section 111(1) or 112(1) or 113(2) or 114(2) or 115(2).
+A. — General
+
+=== ITA 2025 s 122: Deductions to be made in computing total income.
+(1) In computing the total income of an assessee, the deductions specified in this Chapter shall be allowed from his gross total income, as per and subject to the provisions of this Chapter.
+(2) The aggregate amount of the deductions under this Chapter shall not, in any case, exceed the gross total income of the assessee.
+(3) If the deduction under section 133 or 135 or 137 or 138 or 141 or 142 or 143 is admissible in computing the total income of an association of persons or a body of individuals, no deduction under the same section shall be made in relation to the share of income of a member of such association of persons or body of individuals in computing the total income of such member.
+(4) Irrespective of anything to the contrary contained in any of the provisions of Part C of this Chapter, where, in the case of an assessee, any amount of profits and gains of an undertaking or unit or enterprise or eligible business is claimed and allowed as a deduction under those provisions for any tax year, —
+(a) deduction in respect of, and to the extent of, such profits and gains shall not be allowed under any other provision of this Act for such tax year; and
+(b) shall in no case exceed the profits and gains of such undertaking or unit or enterprise or eligible business, as the case may be
+(5) Deduction under the provisions of Part C of this Chapter shall not be allowed to an assessee, who fails to —
+(a) furnish a return of income on or before the due date specified under section 263(1); or
+(b) make a claim of deduction in a return furnished under section 263(1).
+(6) For the purposes of any deduction under this Chapter, irrespective of anything to the contrary contained in Part C of this Chapter, if any goods or services held for the purposes of —
+(a) the undertaking, unit, enterprise or eligible business carried on by the assessee are transferred to any other business carried on by the assessee; or
+(b) any other business carried on by the assessee are transferred to the undertaking or unit or enterprise or eligible business of the assessee, and the consideration, if any, for such transfer as recorded in the accounts of the undertaking or unit or enterprise or eligible business does not correspond to the market value of such goods or services as on the date of transfer, then the profits and gains of such undertaking or unit or enterprise or eligible business carried on by the assessee shall be computed as if the transfer, in clause (a) or (b), had been made at the market value of such goods or serv ices as on that date.
+(7) For the purposes of sub- section (6), “market value”,—
+(a) in relation to any goods or services sold or supplied, means the price that such goods or services would fetch if these were sold by the undertaking or unit or enterprise or eligible business in the open market,
+subject to statutory or regulatory restrictions, if any;
+(b) in relation to any goods or services acquired, means the price that such goods or services would cost if these were acquired by the undertaking or unit or enterprise or eligible business from the open market, subject to statutory or regulatory restrictions, if any; and
+(c) in relation to any goods or services sold, supplied or acquired, means the arm ’ s length price of such goods or services as defined in section 173(a), if it is a specified domestic transaction referred to in section 164.
+(8) Where a deduction under Part C of this Chapter, is claimed and allowed in respect of profits of a specified business as refer red to in section 46(11)(d) for any tax year, no deduction shall be allowed for such specified business under section 46 for the same or any other tax year.
+(9) Where any deduction is required to be made or allowed under Part C of this Chapter, in respect of any income of the nature specified in that section and included in the gross total income of the assessee, then, irrespective of anything contained in that section, for the purpose of computing the deduction under that section, the amount of income of that nature as computed under the provisions of this Act (before making any deduction under this Chapter) shall alone be deemed to be the amount of income of that nature which is derived or received by the assessee and which is included in his gross total i ncome.
+(10) For the purposes of this Chapter, the expression “gross total income” means the total income computed as per the provisions of this Act, before making deduction under this Chapter.
+B. — Deductions in respect of certain payments
+
+=== ITA 2025 s 123: Deduction for life insurance premia, deferred annuity, contributions to provident fund, etc.
+An individual or a Hindu undivided family, shall be allowed a deduction of the whole of the amount paid or deposited in the tax year, being the aggregate of the sums enumerated in Schedule XV, as does not exceed ₹ 150000 , while computing the total income for that year, subject to the conditions specified in that Schedule.
+
+=== ITA 2025 s 124: Deduction in respect of employer and assessee contribution to pension scheme of Central Government.
+(1) Where in the case of an assessee, being an individual employed by any employer, if the employer makes any contribution in his account under a pension scheme notified by the Central Government, the assessee shall be allowed a deduction in the computation of his total income, of the whole of the amount contributed by such employer as does not exceed —
+(a) 14%, where such contribution is made by the employer being the Central Government or the State Government; and
+(b) 10%, where such contribution is made by an employer other than an employer referred to in clause (a), of his salary in the tax year.
+(2) Where the total income of the assessee is chargeable to tax under section 202(1), the provisions of sub- section (1) shall have effect as if for “10%” referred to in clause (b) of that sub- section, “14%” had been substituted.
+(3) An assessee referred to in sub- section (1), or any other assessee, being an individual, shall be allowed a deduction not exceeding ₹50000, in computation of his total income of the whole of the amount paid or deposited in the tax year by such individual in his account under a pension scheme notified or as may be notified by the Central Government .
+(4) The deduction under sub- section (3) shall also be allowed where any payment or deposit is made to the account of a minor under the said pension scheme, by the assessee, being the parent or guardian of such minor, subject to the condition that the aggregate amount of deduction under sub- section (3) and this sub-section shall not exceed ₹ 50000 .
+(5) No deduction under sub- section (3) and (4) shall be allowed in respect of the amount on which a deduction has been claimed and allowed under section 123 .
+(6) Any amount standing to the credit of the assessee or a minor, in his account or the account of a minor, as the case may be, referred to in sub- sections (1), (3) and (4) and paragraph 1(y) of Schedule XV, in respect of which a deduction has been allowed together with the amount accrued thereon, received by the assessee or his nominee, in whole or in part, in any tax year, —
+(a) on account of closure or his opting out of the pension scheme referred to in sub- sections (1) and (3); or
+(b) as pension received from the annuity plan purchased or taken on such closure or opting out, the whole of the amount referred to in clause (a) or (b) shall be deemed to be the income of the individual or his nominee, in the tax year in which such amount is received, and shall accordingly be charged to tax as income of that tax year.
+(7) The amount received by the nominee, on the death of the assessee, under the circumstances referred to in sub- section (6)(a), shall not be deemed to be the income of the nominee.
+(8) The amount received by a person, being the parent or guardian or nominee of a minor on account of closure of the pension scheme, due to the death of the minor, referred to in sub- section (4), shall not be deemed to be the income of such person.
+(9) For the purposes of this section, the assessee shall not be deemed to have received any amount in the tax year, if such amount is used for purchasing an annuity plan in the same tax year.
+(10) Where any amount paid or deposited by the assessee has been allowed as a deduction under sub- section (3), no deduction with reference to such amount shall be allowed under section 123 for that tax year.
+(11) Any amount standing to the credit of the assessee, being a subscriber to Unified Pension Scheme, in his account referred to in sub- sections (1) and (3), and paragraph 1(y) of Schedule XV, in respect of which a deduction has been allowed together with the amount accrued thereon, received by the assessee or his nominee, in whole or in part, in any tax year on account of his superannuation or voluntary retirement or retirement under Fundamental Rules 56(j) (which is not treated as penalty under the Central Civil Services (Classification, Control and Appeal) Rules, 1965), the whole of the amount shall be deemed to be the income of the assessee or his nominee, as the case may be, in the tax year in which such amount is received, and shall accordingly be charged to tax as income of that tax year.
+(12) For the purposes of sub- section (11), the assessee shall be deemed not to have received any amount in the tax year if such amount is transferred to pool corpus from individual corpus on account of his superannuation or voluntary retirement or retirement under Fundamental Rules 56(j) (which is not treated as penalty under the Central Civil Services (Classificatio n, Control and Appeal) Rules, 1965), as may be applicable.
+(13) For the purposes of this section, —
+(a) “pool corpus” and “individual corpus” shall have the same meaning as in Notificati on F. N o. FX-1/3/2024-PR of the Department of Financial Services, dated the 24t h January, 2025.
+(b) “salary” includes dearness allowance, if the terms of employment so provide, but excludes all other allowances and perquisites.
+
+=== ITA 2025 s 125: Deduction in respect of contribution to Agnipath Scheme.
+(1) An assessee, being an individual who has enrolled in the Agnipath Scheme and subscribes to the Agniveer Corpus Fund on or after the 1st November, 2022, shall be allowed a deduction in the computation of his total income, of the whole of the amount paid or deposited i n his account in the said Fund during the tax year.
+(2) Where the Central Government makes any contribution to the account of an assessee in the Fund referred to in sub- section (1), the assessee shall be allowed a deduction in the computation of his total income of the whole of the amount so contributed.
+(3) For the purposes of this section, —
+(a) “ Agnipath Scheme” means the scheme for enrolment in the Indian Armed Forces introduced vide letter No. 1(23)2022/D(Pay/Services), dated the 29th December, 2022, of the Government of India in the Ministry of Defence;
+(b) “ Agniveer Corpus Fund” means a fund in which consolidated contributions of all the Agniveers and matching contributions of the Central Government along with interest on both these contributions are held.
+
+=== ITA 2025 s 126: Deduction in respect of health insurance premia.
+(1) An assessee, being an individual or a Hindu undivided family, shall be allowed a deduction of a sum as specified in sub- sections (2) to (8), payment of which is made by any mode as specified in sub- section (9), out of his income chargeable to tax in the tax year.
+(2) In the case of an assessee, being an individual, the sum referred to in sub- section (1), shall be the aggregate of the whole of the amount paid —
+(a) to effect or keep in force an insurance on the health (herein referred to as health insurance) of the assessee or his family, or any contributions made to the Central Government Health Scheme or such other scheme, as may be notified by the Central Government in this behalf, or any payment made for preventive health check-up of the assessee or his family, up to ₹ 25000 in aggregate;
+(b) to effect or to keep in force the health insurance, or any payment made for preventive health check-up, for the parent or parents of the assessee, up to ₹ 25000 in aggregate;
+(c) on account of medical expenditure incurred on the health of the assessee or any member of his family, up to ₹ 50000 in aggregate; and
+(d) on account of medical expenditure incurred on the health of any parent of the assessee, up to ₹ 50000 in aggregate.
+(3) The deduction in respect of amounts referred to in sub- section (2)(a) or (2)(b), which are paid on account of preventive health check-up, shall be allowed up to ₹ 5000 in aggregate.
+(4) The amount of sum referred to in sub- section (2) shall not exceed ₹ 50000 in aggregate of the sum specified under sub-section (2)(a) and (c) or aggregate of the sum specified under sub-section (2)(b) and (d).
+(5) In the case of an assessee, being a Hindu undivided family, the sum referred to in sub- section (1), shall be the aggregate of the whole of the amount paid —
+(a) to effect or keep in force an insurance on the health of any member of such Hindu undivided family, up to ₹ 25000 in the aggregate; and
+(b) on account of medical expenditure incurred on the health of any member of such Hindu undivided family, up to ₹ 50000 in the aggregate.
+(6) The amount of sum under sub- section (5) shall not exceed ₹ 50000 in the aggregate of the sum specified under sub-section (5) (a) and (b) .
+(7) For the purposes of this section, where the amount is paid on account of medical expenditure incurred on the health of a senior citizen under sub- section (2)(c) or (d) or (5)(b), deduction shall be allowed, if no amount has been paid to effect or to keep in force the health insurance of such person.
+(8) Where the sum specified in sub-section (2) (a) or (b) or (5) (a) is paid to effect or keep in force the health insurance of any person specified therein, and —
+(a) such person is a senior citizen, the amount of sum as provided in such clauses, shall be substituted with ₹ 50000 for ₹ 25000; and
+(b) such sum is paid in lump sum in the tax year for more than a year,
+a deduction shall be allowed for each of the relevant tax year equal to the appropriate fraction of such amount.
+(9) For the purposes of deduction under sub- section (1), the payment shall be made by any mode, —
+(a) including cash, in respect of any sum paid on account of preventive health check-up; or
+(b) o ther than cash in all other cases not falling under clause (a).
+(10) For the purposes of this section, —
+(a) “appropriate fraction” means the fraction where the numerator is one, and the denominator is the total number of relevant tax years;
+(b) “family” means the spouse and dependant children of the assessee;
+(c) “relevant tax year” means the tax year beginning with the tax year in which such lump sum amount is paid and the subsequent tax year or years during which the health insuranc e remains in force.
+(11) The health insurance referred to in this section shall be as per the scheme made in this behalf by —
+(a) the General Insurance Corporation of India formed under section 9 of the General Insurance Business (Nationalisation) A ct, 1972 and
+approved by the Central Government in this behalf; or
+(b) any other insurer and approved by the Insurance Regulatory and
+Development Authority established under section 3(1) of the Insurance Regulatory and Development Authority Act, 1999.
+
+=== ITA 2025 s 127: Deduction in respect of maintenance including medical treatment of a dependant who is a person with disability.
+(1) An assessee being an individual or a Hindu undivided family, who is a resident in India, shall be allowed a deduction up to ₹ 75000 from his gross total income of a tax year, subject to the provisions of this section, if during that year he has —
+(a) incurred expenditure for the medical treatment (including nursing),
+training and rehabilitation of a dependant, being a person with disability; or
+(b) paid or deposited any amount under a scheme framed by the Life Insurance Corporation or any other insurer or the Administrator, or the specified company, for the maintenance of a dependant, being a person with disability, subject to the conditions specified in sub- section (2) and approved by the Board in this beh alf.
+(2) The deduction under sub- section (1)(b) shall be allowed only if the following conditions are fulfilled: —
+(a) the scheme referred to in sub- section (1)(b) provides for payment of an annuity or lump sum amount for the benefit of a dependant, being a person with disability —
+(i) on the death of the individual or the member of the Hindu undivided family, in whose name the scheme was subscribed; or
+(ii) on attaining the age of sixty years or more by such individual or the member of the Hindu undivided family, and the payment or
+deposit to such scheme has been discontinued;
+(b) the assessee nominates the dependant, being a person with disability or any other person or a trust to receive the payments on behalf of and for the benefit of such dependant.
+(3) If the dependant as referred to in sub- section (1) is a person with severe disability, the amount of deduction as referred to in sub- section (1) shall be substituted with “ ₹ 125000 ” for “ ₹ 75000 ” .
+(4) In the event of death of the dependant, being a person with disability, before the individual or the member of the Hindu undivided family mentioned in sub- section (2), the amount paid or deposited under sub- section (1)(b) shall be deemed to be the income of the assessee of the tax year in which it is received and shall accordingly be chargeable to tax.
+(5) The provisions of sub- section (4) shall not apply to the amount received by the dependant, being a person with disability, before his death, as an annuity or lump sum by application of the condition referred to in sub- section (2)(a)(ii).
+(6) The assessee claiming deduction under this section, shall furnish a copy of the medical certificate issued by the medical authority in such form and manner as may be prescribed, along with the return of income under section 263 for the tax year in which the deduction is claimed.
+(7) If the certificate referred to in sub- section (6), specifies that the condition of disability requires reassessment of its extent after a period stipulated in it, the deduction under this section shall not be allowed for any tax year succeeding the tax year in which the said certificate expires, unless a new certificate is obtained from the medical authority in such form and manner as may be prescribed, and a copy thereof is submitted along with the return of income under section 263.
+(8) The dependant mentioned in this section shall not include a person who has claimed deduction under section 154 in computing his total income for the tax yea r.
+(9) For the purposes of this section, —
+(a) “ Administrator ” means the Administrator as referred to in section 2(a) of the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002;
+(b) “dependant” means—
+(i) in the case of an individual, the spouse, children, parents,
+brothers and sisters of the individual or any of them;
+(ii) in the case of a Hindu undivided family, a member of the Hindu undivided family,
+dependant wholly or mainly on such individual or Hindu undivided family for his support and maintenance;
+(c) “disability” shall have the same meaning as assigned to it in section 2(i) of the Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995 and includes “autism”, “cerebral palsy” and “multiple disability” respectively referred to in section 2(a), (c) and (h) of the National Trust for Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities Act, 1999;
+(d) “Life Insurance Corporation” means the Life Insurance Corporation of India established under the Life Insurance Corporation Act, 1956;
+(e) “medical authority” means the medical authority as referred to in section 2(p) of the Persons with Disabilities (Equal Opportunities,
+Protection of Rights and Full Participation) Act, 1995 or such other medical authority as may, by notification, be specified by the Central Government for certifying “autism”, “cerebral palsy”, “multiple disabilities”, “person with disability” and “severe disability” respectively referred to in section 2(a), (c), (h), (j) and (o) of the National Trust for Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities Act, 1999;
+(f) “person with disability” means a person as referred to in section 2(t) of the Persons with Disabilities (Equal Opportunities, Protecti on of Rights and Full Participation) Act, 1995 or section 2(j) of the National Trust for Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities Act, 1999;
+(g) “person with severe disability” means—
+(i) a person with 80% or more of one or more disabilities, as referred to in section 56(4) of the Persons with Disabilities (Equal Opportunities, Protection of Rights and Full Participation) Act, 1995; or
+(ii) a person with severe disability referred to i n section 2(o) of the National Trust for Welfare of Persons with Autism, Cerebral Palsy,
+Mental Retardation and Multiple Disabilities Act, 1999;
+(h) “specified company” means a company as referred to section 2(h) of the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002.
+
+=== ITA 2025 s 128: Deduction in respect of medical treatment, etc.
+(1) An assessee who is resident in India, shall be allowed a deduction of the amount actually paid during the tax year or a sum of ₹ 40000, whichever is less, from income chargeable to tax of that tax year, for the medical treatment of such disease or ailment as may be prescribed —
+(a) for himself or a dependant, in case the assessee is an individual; or
+(b) for any member of a Hindu undivided family, in case the assessee is a Hindu undivided family.
+(2) A deduction shall be allowed under this section only if the assessee obtains the prescription for the medical treatment from a neurologist, oncologist, urologist, haematologist, immunologist, or any other specialist, as may be prescribed.
+(3) The deduction under this section shall be reduced by any amount received under an insurance from an insurer, or reimbursed by an employer, for the medical treatment of the person as referred to in sub-section (1) (a) or (b).
+(4) If the amount actually paid is in respect of the assessee or his dependant or any member of a Hindu undivided family of the assessee and who is senior citizen, the amount of deduction as referred to in sub- section (1) shall be substituted with “ ₹ 100000 ” for “ ₹ 40000 ” .
+(5) For the purposes of this section, —
+(a) “dependant” shall have the meaning as assigned to it in section 127 (9);
+(b) “insurer” shall have the meaning assigned to it in section 2(9) of the Insurance Act, 1938.
+
+=== ITA 2025 s 129: Deduction in respect of interest on loan taken for higher education.
+(1) An assessee, being an individual, shall be allowed a deduction of amount paid as interest during a tax year, subject to the provisions of this section, on a loan taken by him from any financial institution or any approved charitable institution, if the —
+(a) loan taken is for the purpose of pursuing higher education of himself or his relative; and
+(b) payment is made out of his income chargeable to tax.
+(2) The deduction referred to in sub- section (1) shall be allowed in computing the total income in respect of the initial tax year and seven tax years immediately succeeding the initial tax year, or until the interest referred to in sub- section (1) is fully paid by the assessee, whichever is earlier.
+(3) For the purposes of this section, —
+(a) “approved charitable institution” means a registered non -profit organisation where it was approved earlier under the provisions of section 10(23C) of the Income-tax Act, 1961, or an institution referred to in section 80G(2)(a) of the said Act;
+(b) “financial institution” means a banking company to which the Banking Regulation Act, 1949 applies (including any bank or banking institution referred to in section 51 of that Act) or any other financial institution which the Central Government may, by notification, specify;
+(c) “higher education” means any course of study pursued after passing the Senior Secondary Examination or its equivalent from a school,
+board, or University recognised by the Central Government or State Government, local authority, or by any authority authorised by the Central Government or State Government or local authority to do so;
+(d) “initial tax year” means the tax year in which the assessee starts paying the interest on the loan;
+(e) “relative”, in relation to an individual, means the spous e and
+children of that individual, or the student for whom the individual is the legal guardian.
+
+=== ITA 2025 s 130: Deduction in respect of interest on loan taken for residential house property.
+(1) An assessee, being an individual, shall be allowed a deduction of interest payable on loan taken by him from any financial institution for the purpose of acquisition of a residential house property as per the provisions of this section.
+(2) The deduction under sub- section (1) shall not exceed ₹ 50000 and shall be allowed in computing the total income of the individual for the tax year beginning on the 1st April, 2016 and subsequent tax years.
+(3) The deduction under sub- section (1) shall be subject to the following conditions: —
+(a) the loan has been sanctioned by the financial institution during the period beginning on the 1st April, 2016 and ending on the 31st March, 2017;
+(b) the amount of loan sanctioned for acquisition of the residential house property does not exceed thirty-five lakh rupees;
+(c) the value of residential house property does not exceed fifty lakh rupees; and
+(d) the assessee does not own any residential house property on the date of sanction of loan.
+(4) Where a deduction under this section is allowed for any interest referred to in sub- section (1), deduction shall not be allowed in respect of such interest under any other provision of this Act for the same or any other tax year.
+(5) For the purposes of this section, —
+(a) “financial institution” means a banking company to which the Banking Regulation Act, 1949 applies, or any bank or banking institution referred to in section 51 of that Act or a housing finance company;
+(b) “housing finance company” means a public company formed or
+registered in India with the main object of carrying on the business of providing long-term finance for construction or purchase of houses in India for residential purposes.
+
+=== ITA 2025 s 131: Deduction in respect of interest on loan taken for certain house property.
+(1) An assessee, being an individual not eligible to claim deduction under section 130, shall be allowed a deduction of interest payable on loan taken by him from any financial institution for the purpose of acquisition of a residential house property, subject to a maximum limit of ₹ 150000 in a tax year and on fulfilment of conditions specified in sub- section (2), for the tax year beginning on the 1st April, 2019 and subsequent tax years.
+(2) The conditions referred in sub- section (1) shall be the following: —
+(a) the loan has been sanctioned by the financial institution during the period beginning on the 1st April, 2019 and ending on the 31st March, 2022;
+(b) the stamp duty value of residential house property does not exceed forty-five lakh rupees; and
+(c) the assessee does not own any residential house property on the date of sanction of loan.
+(3) Where a deduction under this section is allowed for any interest referred to in sub- section (1), deduction shall not be allowed in respect of such interest under any other provision of this Act for the same or any other tax year.
+(4) For the purposes of this section, the expression “financial institution” shall have the meaning assigned to it in section 130 (5)(a) .
+
+=== ITA 2025 s 132: Deduction in respect of purchase of electric vehicle.
+(1) An assessee, being an individual, shall be allowed a deduction of interest payable on loan taken by him from any financial institution for the purpose of purchase of an electric vehicle, as per the provisions of this section.
+(2) The deduction under sub- section (1) shall be subject to the condition that the loan has been sanctioned by the financial institution during the period beginning on the 1st April, 2019 and ending on th e 31st March, 2023.
+(3) The deduction under sub- section (1) shall not exceed ₹ 150000 and shall be allowed in computing the total income of the individual for the tax year beginning on the 1st April, 2019 and subsequent tax years.
+(4) Where a deduction under this section is allowed for any interest referred to in sub- section (1), deduction shall not be allowed in respect of such interest under any other provision of this Act for the same or any other tax year.
+(5) For the purposes of this section, —
+(a) “electric vehicle” means a vehicle powered exclusively by an electric motor, whose traction energy is supplied exclusively by traction battery installed in the vehicle and has such electric regenerative braking system, which during braking provides for the conversion of vehicle kinetic energy into electrical energy;
+(b) “financial institution” means a banking company to which the Banking Regulation Act, 1949 applies, or any bank or banking institution referred to in section 51 of that Act and includes a non-banking financial company.
+
+=== ITA 2025 s 133: Deduction in respect of donations to certain funds, charitable institutions, etc.
+(1) In computing the total income of an assessee, there shall be deducted, as per and subject to the provisions of this section, —
+(a) the whole of the aggregate of the sum or the sums paid by the assessee, in the tax year as donations to —
+(i) the National Defence Fund set up by the Central Government; or
+(ii) the Prime Minister’s National Relief Fund or the Prime Minister’s Citizen Assistance and Relief in Emergency Situations Fund (PM CARES FUND); or
+(iii) the Prime Minister’s Armenia Earthquake Relief Fund; or
+(iv) the Africa (Public Contrib utions-India) Fund; or
+(v) the National Children’s Fund; or
+(vi) the National Foundation for Communal Harmony; or
+(vii) a University or any educational institution of national eminence as may be approved by the prescribed authority in this behalf; or
+(viii) any fund set up by the State Government of Gujarat exclusively for providing relief to the victims of earthquake in Gujarat; or
+(ix) any Zila Saksharta Samiti constituted in any district under the chairmanship of the Collector of that district for improving primary education in villages and towns having a population up to one lakh according to the last census of which figures are published before the first day of the relevant tax year, in such district and for literacy and post-literacy activities; or
+(x) the National Blood Transfusion Council or any State Blood Transfusion Council which has its sole object the control, supervision,
+regulation or encouragement in India of the services related to operation and requirements of blood banks; or
+(xi) any fund set up by a State Government to provide medical relief to the poor; or
+(xii) the Army Central Welfare Fund or the Indian Naval Benevolent Fund or the Air Force Central Welfare Fund established by the armed forces of the Union for the welfare of the past and present members of such forces or their dependants; or
+(xiii) the Andhra Pradesh Chief Minister’s Cyclone Relief Fund, 1996; or
+(xiv) the National Illness Assistance Fund; or
+(xv) the Chief Minister’s Relief Fund or the Lieutenant Governor’s Relief Fund, if the fund meets all the following conditions: —
+(A) it is the only fund of its kind established in the State or
+the Union territory;
+(B) it is under the overall control of the Chief Secretary or the Department of Finance of the respective State or the Union territory;
+(C) it is administered in a manner specified by the State Government or the Lieutenant Governor; or
+(xvi) the National Sports Development Fund set up by the Central Government; or
+(xvii) the National Cultural Fund set up by the Central Government; or
+(xviii) the Fund for Technology Development and Application set up by the Central Government; or
+(xix) the National Trust for Welfare of Persons with Autism,
+Cerebral Palsy, Mental Retardation and Multiple Disabilities constituted under section 3(1) of the National Trust for Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities Act, 1999; or
+(xx) the Swachh Bharat Kosh, set up by the Central Government,
+other than the sum spent by the assessee in pursuance of Corporate Social Responsibility under section 135 (5) of the Companies Act, 2013; or
+(xxi) the Clean Ganga Fund, set up by the Central Government,
+where such assessee is a resident and such sum is other than the sum spent by the assessee in pursuance of Corporate Social Responsibility under sec tion 135(5) of the Companies Act, 2013; or
+(xxii) the National Fund for Control of Drug Abuse constituted under section 7A of the Narcotic Drugs and Psychotropic Substances Act, 1985; or
+(xxiii) the Government or to any such local authority, institution or association as may be approved in this behalf by the Central Government, to be utilised for the purpose of promoting family planning; or
+(xxiv) the Indian Olympic Association or any other association or institution established in India, as the Central Government may,
+having regard to the guidelines issued in this behalf, by notification,
+specify for the development of infrastructure for sports and games in India or the sponsorship of sports and games in India, by an assessee being a company;
+(b) an amount equal to 50% of the aggregate of the sums paid as donation by an assessee during the tax year to —
+(i) the Prime Minister’s Drought Relief Fund;
+(ii) any fund or any institution to which this section applies, if: —
+(A) it is established in India for a charitable purpose; and
+(B) it is a registered non-profit organisation or an institution or fund mentioned in Schedule VII (Table: Sl. No. 1) and approved under section 354;
+(iii) the Government or any local authority, to be utilised for any charitable purpose other than the purpose of promoting family planning;
+(iv) an authority constituted in India by or under any law enacted either for the purpose of dealing with and satisfying the need for housing accommodation or for the purpose of planning, development or improvement of cities, towns and villages, or for both;
+(v) a corporation established by the Central Government or any State Government for promoting the interests of the members of such minority community, as may be notified by the Central Government;
+(vi) any entity, for the renovation or repair of any temple,
+mosque, gurudwara, church or other place which is notified by the Central Government to be of historic, archaeological or artistic importance or to be a place of public worship of renown throughout any State or States.
+(2) Where the aggregate of the sums referred to in sub- section (1)(a)(xxiii) and (xxiv), and sub- section (1)(b)(ii) to (vi) exceeds 10% of the adjusted gross total income, then the amount in excess of 10% of the adjusted gross total income shall be ignored for the purpose of computing the aggregate of the sums in respect of which deduction is to be allowed under sub- section (1).
+(3) Where deduction under this section is claimed and allowed for any tax year in respect of any sum specified in sub- section (1), the sum in respect of which deduction is so allowed shall not qualify for deduction under any other provision of this Act for the same or any other tax year.
+(4) The deduction under this section shall be allowed only for donation made as a sum of money.
+(5) Any deduction for a donation over ₹ 2000 shall be allowed only if the payment is made by a mode other than cash.
+(6) Any claim of deduction by the assessee in his return of income filed for any tax year in case of a donation made to an institution or fund referred in sub- section (1)(b)(ii), shall be allowed —
+(a) only on the basis of the information relating to such donation furnished by such institution or fund to the prescribed authority or person authorised by such authority; and
+(b) subject to verification as per the risk management strategy formulated by the Board from time to time.
+(7) For the purposes of this section, —
+(a) “adjusted gross total income” means gross total income as reduced by any portion thereof on which income-tax is not payable under any provision of this Act and by any amount in respect of which the assessee is entitled to a deduction under any other provision of this Chapter;
+(b) “charitable purpose” does not include any purpose the whole or
+substantially the whole of which is of a religious nature;
+(c) “National Blood Transfusion Council” means a society registered under the Societies Registration Act, 1860 and has an officer of the rank of an Additional Secretary to the Government of India or higher to deal with the AIDS Control Project as its Chairman;
+(d) “State Blood Transfusion Council” means a society registered, in consultation with the National Blood Transfusion Council, under the Societies Registration Act, 1860 or under any law corresponding to that Act in force in any part of India and has a Secretary to the Government of that State dealing with the Department of Health, as its Chairman;
+(e) an association or institution having as its object the control,
+supervision, regulation or encouragement in India of such games or sports as may be notified by the Central Government, shall be deemed to be an institution established in India for a charitabl e purpose.
+
+=== ITA 2025 s 134: Deductions in respect of rents paid.
+(1) In computing the total income of an assessee, subject to other provisions of this section, there shall be deducted any expenditure incurred by him towards payment of rent (by whatever name called) in respect of any furnished or unfurnished accommodation occupied by him for the purposes of his own residence.
+(2) The deduction under sub- section (1) shall be allowable on payment of such rent exceeding 10% of his total income, subject to a maximum of ₹ 5000 per month, or 25% of total income for tax year, whichever is less.
+(3) For the purposes of deduction under sub- section (1), such other conditions or limitations having regard to the area or place in which such accommodation is situated and other relevant consideration, as may be prescribed, shall be taken into account.
+(4) No deduction under this section shall be allowed to an assessee in any case, where —
+(a) any residential accommodation is —
+(i) owned by the assessee or by his spouse or minor child or,
+where such assessee is a member of a Hindu undivided family, by such family at the place where he ordinarily resides or performs duties of his office or employment or carries on his business or profession; or
+(ii) owned by the assessee at any other place, being accommodation in the occupation of the assessee, the value of which is to be determin ed under section 21(6) or (7)(a); or
+(b) the assessee has any income falling in Schedule III (Table: Sl. No. 11).
+(5) For the purposes of this section, the expressions “10% of his total income” and “25% of his total income” shall mean 10% or 25%, as the case may be, of the total income of the assessee before allowing deduction for any expenditure under this section.
+
+=== ITA 2025 s 135: Deduction in respect of certain donations for scientific research or rural development.
+(1) In computing the total income of an assessee, there shall be deducted, as per the provisions of this section, any sum paid by the assessee in the tax year to, —
+(a) a research association which has as its object the undertaking of scientific research, or a University, college or other institution approved for the purposes of section 45(3)(a)(i) to be used for scientific research;
+(b) a research association which has as its object the undertaking of research in social science or statistical research, or a University, college or
+other institution approved for the purposes of section 45(3)(a)(ii) to be used for research in social science or statistical research;
+(2) Deduction for contributions made as per sub- section (1) shall not be allowed, if —
+(a) the gross total income of the assessee includes income which is chargeable under the head “Profits and gains of business or profession”; or
+(b) the contribution is made in cash exceeding ₹ 2000 .
+(3) Deduction under sub- section (1)(a) and (b) shall not be denied merely on the ground that subsequent to the payment of such sum by the assessee, approval to such association, University, college, other institution referred therein has been withdrawn.
+(4) The claim of the assessee for a deduction in respect of any sum referred to in sub- section (1) in the return of income for any tax year filed by him, shall be allowed on the basis of information relating to such sum furnished by the payee to the prescribed income-tax authority or the person authorised by such authority, subject to verification as per the risk management strategy formulated by the Board from time to time.
+(5) Where a deduction for any tax year has been claimed and allowed in respect of any payment of the nature referred to in this section, no deduction in respect of such payment shall be allowed under any other provision of this Act in any tax year.
+
+=== ITA 2025 s 136: Deduction in respect of contributions given by companies to political parties.
+(1) An assessee, being an Indian company, shall be allowed a deduction for the amount contributed by it, other than by way of cash, during a tax year to a political party registered under section 29A of the Representation of the People Act, 1951 or an electoral trust.
+(2) For the purposes of this section, the term “contribute”, with its grammatical variations and cognate expressions shall have the same meaning as assigned to it in section 182 of the C ompanies Act, 2013.
+
+=== ITA 2025 s 137: Deduction in respect of contributions given by any person to political parties.
+An assessee, (other than a local authority and an artificial juridical person wholly or partly funded by the Government), shall be allowed a deduction for the amount contributed by him, other than by way of cash, during a tax year to a political party registered under section 29A of the Representation of the People Act, 1951, or an electoral trust.
+C. — Deductions in respect of certain incomes
+
+=== ITA 2025 s 138: Deductions in respect of profits and gains from industrial undertakings or enterprises engaged in infrastructure development, etc.
+In respect of any tax year, where —
+(a) the gross total income of an assessee includes any profits and gains derived by an undertaking or an enterprise from any business referred to in section 80-IA of the Income-tax Act, 1961; and
+(b) such assessee is eligible to claim a deduction from the profits and
+gains derived from such business for such tax year under the provisions of the said section, as if the said Act had not been repealed, there shall be allowed, in computing the total income of the assessee, a deduction from the profits and gains derived from such business, subject to the conditions that —
+(i) the amount of deduction is calculated as per the provisions of section 80-IA of the Income-tax Act,1961; and
+(ii) the deduction under this Act shall be allowed only for such tax years, as would have been allowed under section 80-IA of the Income-tax Act,1961, as if the said Act had not been repealed.
+
+=== ITA 2025 s 139: Deductions in respect of profits and gains by an undertaking or enterprise engaged in development of Special Economic Zone.
+In respect of any tax year, where —
+(a) the gross total income of an assessee, being a Developer, includes any profits and gains derived by an undertaking or an enterprise from any business of developing a Special Economic Zone, notified on or after the 1st April, 2005 under the Special Economic Zones Act, 2005 referred to in section 80-IAB of the Income-tax Act, 1961; and
+(b) such assessee is eligible to claim a deduction from the profits and
+gains derived from such business for such tax year under the provisions of the said section, as if the said Act had not been repealed, there shall be allowed, in computing the total income of the assessee, a deduction from the profits and gains derived from such business, subject to the conditions that —
+(i) the amount of deduction is calculated as per the provisions of section 80-IAB of the Income-tax Act, 1961; and
+(ii) the deduction under this Act shall be allowed only for such tax years, as would have been allowed under section 80-IAB of the Income-tax Act, 1961, as if the said Act had not been repealed.
+
+=== ITA 2025 s 140: Special provision in respect of specified business.
+(1) Where the gross total income of an assessee, being an eligible start-up, includes any profits and gains derived from eligible business, there shall, as per and subject to the provisions of this section, be allowed, in computing the total income of the assessee, a deduction of an amount equal to 100% of the profits and gains derived from such business for three consecutive tax years.
+(2) The deduction specified in sub- section (1) may, at the option of the assessee, be claimed by him for any three consecutive tax years out of ten years beginning from the year in which the eligible start- up is incorporated.
+(3) This section applies to a start-up which fulfils the following conditions: —
+(a) it is not formed by splitting up, or the reconstruction, of a business already in existence;
+(b) it is not formed by the transfer to a new business of machinery or
+plant previously used for any purpose.
+(4) Where the business of any undertaking carried on in India is discontinued in any tax year by reason of extensive damage to, or destruction of, any building, machinery, plant or furniture owned by the assessee and used for the purposes of such business as a direct result of —
+(a) flood, typhoon, hurricane, cyclone, earthquake or other convulsion of nature; or
+(b) riot or civil disturbance; or
+(c) accidental fire or explosion; or
+(d) action by an enemy or action taken in combating an enemy (whether with or without a declaration of war), and thereafter, at any time before the expiry of three years from the end of such tax year, the business of such undertaking is re-established, re-constructed or revived by the assessee, the condition referred to in sub- section (3)(a) shall not apply to such undertaking which is so re- established, reconstructed or revived.
+(5) For the purposes of sub- section (3)(b), any machinery or plant which was used outside India by any person other than the assessee shall not be regarded as machinery or plant previously used for any purpose, if all the following conditions are fulfilled: —
+(a) such machinery or plant was not, at any time previous to the date of the installation by the assessee, used in India;
+(b) such machinery or plant is imported into India; and
+(c) no deduction on account of depreciation in respect of such machinery or plant has been allowed or is allowable under the provisions of this Act in computing the total income of any person for any period prior to the date of the installation of the machinery or plant by the assessee.
+(6) Where in the case of a start-up, any machinery or plant or any part thereof previously used for any purpose is transferred to a new business and the total value of the machinery or plant or part so transferred does not exceed 20% of the total value of the machinery or plant used in the business, then, for the purposes of sub- section (3)(b), the condition specified therein shall be deemed to have been complied with.
+(7) Irrespective of anything contained in any other provision of this Act, the profits and gains of an eligible business to which the provisions of sub- section (1) apply shall, for the purposes of determining the quantum of deduction under that sub-section for the tax year immediately succeeding the initial tax year or any subsequent tax year, be computed as if such eligible business was the only source of income of the assessee during the initial tax year and to every subsequent tax year up to and including the tax year for which the determination is to be made.
+(8) The deduction under sub- section (1) from profits and gains derived from an eligible business shall not be admissible unless the accounts of the eligible business for the tax year for which the deduction is claimed have been audited by an accountant, before the specified date referred to in section 63 and the assessee furnishes by that date the report of such audit in the prescribed form duly signed and verified by such accountant.
+(9) In a case where, any goods or services held —
+(i) for the purposes of the eligible business are transferred to any other business carried on by the assessee; or
+(ii) for the purposes of any other business carried on by the assessee are transferred to the eligible business, and, in either case, the consideration, if any, for such transfer as recorded in the accounts of the eligible business does not correspond to the market value of such goods or services as on the date of the transfer, then, for the purposes of the deduction under this section, the profits and gains of such eligible business shall be computed as if the transfer, in either case, had been made at the market value of such goods or services as on that date.
+(10) For the purposes of sub- section (9), where, in the opinion of the Assessing Officer, the computation of the profits and gains of the eligible business in the manner hereinbefore specified presents exceptional difficulties, the Assessing Officer may compute such profits and gains on such reasonable basis as he may deem fit.
+(11) For the purposes of sub- section (9), “market value”, in relation to any goods or services, means —
+(i) the price that such goods or services would ordinarily fetch in the open market; or
+(ii) the arm ’ s length price as defined in section 173(a), where the transfer of such goods or services is a specified domestic transaction referred to in section 164.
+(12) Where any amount of profits and gains of an undertaking or of an enterprise in the case of an assessee is claimed and allowed under this section for any tax year, deduction to the extent of such profits and gains shall not be allowed under any other provisions of Part C of this Chapter and shall in no case exceed the profits and gains of such eligible business of undertaking or enterprise, as the case may be.
+(13) Where it appears to the Assessing Officer that owing to the close connection between the assessee carrying on the eligible business to which this section applies and any other person, or for any other reason, the course of business between them is so arranged that the business transacted between them produces to the assessee more than the ordinary profits which might be expected to arise in such eligible business, the Assessing Officer shall, in computing the profits and gains of such eligible business for the purposes of the deduction under this section, take the amount of profits as may be reasonably deemed to have been derived therefrom.
+(14) Where the arrangement as mentioned in sub- section (13) involves a specified domestic transaction referred to in section 164, the amount of profits from such transaction shall be determined having regard to arm ’ s length price as defined in section173(a).
+(15) The Central Government may, after making such inquiry as it may think fit, direct, by notification, that the exemption conferred by this section shall not apply to any class of industrial undertaking or enterprise with effect from such date as it may specify in the notification.
+(16) For the purposes of this section, —
+(a) “eligible business” means a business carried out by an eligible start-up engaged in innovation, development or improvement of products or
+processes or services or a scalable business model with a high potential of employment generation or wealth creation;
+(b) “eligible start - up” means a company or a limited liability partnership engaged in eligible business which fulfils the following conditions: —
+(i) it is incorporated on or after the 1st April, 2016 but before the 1st April, 2030;
+(ii) the total turnover of its business does not exceed one hundred crore rupees in the tax year relevant to the tax year for which deduction under sub- section (1) is claimed; and
+(iii) it holds a certificate of eligible business from the Inter-Ministerial Board of Certification as may be notified by the Central Government;
+(c) “limited liability partnership” means a partnership referred to in section 2(1)(n) of the Limited Liability Partnership Act, 2008.
+
+=== ITA 2025 s 141: Deduction in respect of profits and gains from certain industrial undertakings.
+In respect of any tax year, where —
+(a) the gross total income of an assessee, includes any profits and gains derived from any business referred to in section 80-IB of the Income-tax Act, 1961; and
+(b) such assessee is eligible to claim a deduction from the profits and
+gains derived from such business for such tax year under the provisions of the said section, as if the said Act had not been repealed, there shall be allowed, in computing the total income of the assessee, a deduction from the profits and gains derived from such business, subject to the conditions that —
+(i) the amount of deduction is calculated as per the provisions of section 80-IB of the Income-tax Act, 1961; and
+(ii) the deduction under this Act shall be allowed only for such tax years, as would have been allowed under section 80-IB of the Income-tax Act, 1961, as if the said Act had not been repealed.
+
+=== ITA 2025 s 142: Deductions in respect of profits and gains from housing projects.
+In respect of any tax year, where —
+(a) the gross total income of an assessee, includes any profits and gains derived from the business of developing and building housing projects or
+rental housing projects referred to in section 80-IBA of the Income-tax Act,1961; and
+(b) such assessee is eligible to claim a deduction from the profits and
+gains derived from such business for such tax year under the provisions of the said section, as if the said Act had not been repealed, there shall be allowed, in computing the total income of the assessee, a deduction from the profits and gains derived from such business, subject to the conditions that —
+(i) the amount of deduction is calculated as per the provisions of section 80-IBA of the Income-tax Act, 1961; and
+(ii) the deduction under this Act shall be allowed only for such tax years, as would have been allowed under section 80-IBA of the Income-tax Act, 1961, as if the said Act had not been repealed.
+
+=== ITA 2025 s 143: Special provisions in respect of certain undertakings in North-Eastern States.
+(1) Where the gross total income of an assessee includes any profits and gains derived by an undertaking, to which this section applies, from any business referred to in sub- section (2), there shall be allowed, in computing the total income of the assessee, a deduction of an amount equal to 100% of the profits and gains derived from such business for ten consecutive tax years commencing with the initial tax year.
+(2) This section applies to any undertaking which during the period beginning on the 1st April, 2007 and ending before the 1st April, 2017, has begun or begins, in any of the North-Eastern States, —
+(a) to manufacture or produce any eligible article or thing; or
+(b) to undertake substantial expansion to manufacture or produce any eligible article or thing; or
+(c) to carry on any eligible business.
+(3) This section applies to any undertaking which fulfils all the following conditions: —
+(a) it is not formed by splitting up, or the reconstruction, of a business already in existence (other than an undertaking which is formed as a result of the re-establishment, reconstruction or revival by the assessee of the business of any such undertaking as is referred to in section 140(4), in the circumstances and within the period specified therein);
+(b) it is not formed by the transfer to a new business of machinery or
+plant previously used for any purpose .
+(4) For the purposes of sub-section (3) (b), the provisions of section 140 (5) and (6) shall apply.
+(5) Irrespective of anything contained in any other provision of this Act, in computing the total income of the assessee, no deduction shall be allowed under any other section contained in this Chapter in relation to the profits and gains of the undertaking.
+(6) Irrespective of anything contained in this Act, no deduction shall be allowed to any undertaking under this section, where the total period of deduction inclusive of the period of deduction under this section or under second proviso to section 80- IB(4) of the Income- tax Act, 1961 exceeds ten tax years.
+(7) The provisions contained in section 140(7) to (15) shall, so far as may be, apply to the eligible undertaking under this section.
+(8) For the purposes of this section, —
+(a) “eligible article or thing” means the article or thing other than the following: —
+(i) goods falling under Chapter 24 of the First Schedule to the Central Excise Tariff Act, 1985, which pertains to tobacco and
+manufactured tobacco substitutes;
+(ii) pan masala as covered under Chapter 21 of the First Schedule to the Central Excise Tariff Act, 1985;
+(iii) plastic carry bags of less than twenty microns as specified by the Ministry of Environment and Forests vide notification numbers S.O. 705(E), dated the 2nd September, 1999 and S.O. 698(E), dated the 17th June, 2003; and
+(iv) goods falling under Chapter 27 of the First Schedule to the Central Excise Tariff Act, 1985, produced by petroleum oil or
+gas refineries;
+(b) “ eligible business ” means the business of —
+(i) hotel (not below two star category);
+(ii) adventure and leisure sports including ropeways;
+(iii) providing medical and health services in the nature of nursing home with a minimum capacity of twenty-five beds;
+(iv) running an old-age home;
+(v) operating vocational training institute for hotel management,
+catering and food craft, entrepreneurship development, nursing and
+para-medical, civil aviation related training, fashion designing and
+industrial training;
+(vi) running information technology related training centre;
+(vii) manufacturing of information technology hardware; and
+(viii) bio-technology;
+(c) “initial tax year” means the tax year in which the undertaking begins to manufacture or produce articles or things, or completes substantial expansion;
+(d) “North - Eastern States” means the States of Arunachal Pradesh,
+Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim and Tripura;
+(e) “substantial expansion” means increase in the investment in the plant and machinery by at least 25% of the book value of plant and machinery (before taking depreciation in any year), as on the first day of the tax year in which the substantial expansion is undertaken.
+
+=== ITA 2025 s 144: Special provisions in respect of newly established Units in Special Economic Zones.
+In respect of any tax year, where —
+(a) in computing the total income of an assessee, being an entrepreneur as referred to in section 2(j) of the Special Economic Zones Act, 2005, who begins to manufacture or produce articles or things or provide any services, as referred to in section 10AA of the Income-tax Act, 1961; and
+(b) such assessee is eligible to claim a deduction from the profits and
+gains derived from the export, of such articles or things or from services for such tax year under the provisions of the said section, if the said Act had not been repealed, there shall be allowed, in computing the total income of the assessee, a deduction from the profits and gains derived from such business, subject to the conditions that —
+(i) the amount of deduction is calculated as per the provisions of section 10AA of the Income-tax Act, 1961; and
+(ii) the deduction under this Act shall be allowed only for such tax years,
+as would have been allowed under section 10AA of the Income-tax Act, 1961,
+as if the said Act had not been repealed.
+
+=== ITA 2025 s 145: Deduction for businesses engaged in collecting and processing of bio-degradable waste.
+(1) If the gross total income of an assessee includes any profits and gains derived from the business of collecting and processing or treating of bio-degradable waste for, —
+(a) generating power; or
+(b) producing bio-fertilizers, bio-pesticides or other biological agents; or
+(c) producing bio-gas; or
+(d) making pellets or briquettes for fuel or organic manure, there shall be allowed a deduction equal to the whole amount of such profits and gains for five consecutive tax years, beginning with the tax year in which such business commences.
+
+=== ITA 2025 s 146: Deduction in respect of additional employee cost.
+(1) Subject to the conditions specified in sub- sections (2) and (3), if the gross total income of an assessee, to whom section 63 applies, includes any profits and gains derived from business, a deduction of an amount equal to 30% of additional employee cost incurred in the course of such business in the tax year shall be allowed .
+(2) The deduction referred to in sub- section (1) shall be allowed for three consecutive tax years, beginning from the tax year in which the employment is provided.
+(3) The deduction under sub- section (1) shall not be allowed, if —
+(a) the business is formed by splitting up, or the reconstruction, of an existing business; or
+(b) the business is acquired by the assessee through transfer from any other person or as a result of any business reorganisation; or
+(c) the assessee does not furnish the report of an accountant, before the specified date as referred to in section 63, giving the particulars in the report,
+as may be prescribed.
+(4) The condition referred to in sub- section (3)(a) shall not apply in respect of an undertaking which is formed as a result of the re-establishment, reconstruction or revival by the assessee of the business of any such undertaking as is referred to in section 140(4), in the circumstances and within the period specified in said section.
+(5) For the purposes of this section, —
+(a) “additional employee cost” means—
+(i) the total emoluments paid or payable to additional employees employed during the tax year; or
+(ii) emoluments paid or payable to employees employed during the tax year, where that year is the first year of a new business, and it shall be nil in the case of an existing business, if —
+(A) there is no increase in the number of employees from the total number employed as on the last day of the preceding tax year; or
+(B) emoluments are paid otherwise than by an account payee cheque or account payee bank draft or by use of electronic clearing system through a bank account or through such other electronic mode,
+as may be prescribed;
+(b) “ additional employee ” means an employee who has been employed during the tax year and whose employment increases the total number of employees employed by the employer as on the last day of the preceding tax year, but does not include any employee —
+(i) whose total emoluments exceed ₹ 25000 per month;
+(ii) for whom the Government pays the entire contribution under the Employees’ Pension Scheme notified as per the provisions of the Employees, Provident Funds and Miscellaneous Provisions Act,1952;
+(iii) employed for less than one hundred and fifty days in case of an assessee who is engaged in the business of manufacturing of apparel or footwear or leather products, except where such employee is employed for said number of days in the immediately succeeding tax year, he shall be deemed as an additional employee of the succeeding tax year and the provisions of this section shall apply accordingly;
+(iv) employed for less than two hundred and forty days during the tax year in case of any other assessee, except where such employee is employed for said number of days in the immediately succeeding tax year, he shall be deemed as an additional employee of the succeeding tax year and the provisions of this section shall apply accordingly; and
+(v) who does not participate in a recognised provident fund;
+(c) “emoluments” means any sum paid or payable to an employee in lieu of his employment, by whatever name called, but does not include —
+(i) employer contributions paid or payable to any pension or
+provident fund or any other fund for the benefit of the employee as mandated by any law; and
+(ii) lump sum payments paid or payable to an employee at the time of termination of his service, superannuation, or voluntary retirement,
+such as gratuity, severance pay, leave encashment, voluntary retrenchment benefits, commutation of pension and the like.
+
+=== ITA 2025 s 147: Deductions for income of Offshore Banking Units and Units of International Financial Services Centre.
+(1) Where the following assessee has any income of the nature referred to in sub- section (3), there shall be allowed a deduction equal to 100% of such income: —
+(a) a scheduled bank, or a bank incorporated under the laws of a country outside India, and having an Offshore Banking Unit in a Special Economic Zone; or
+(b) a unit of an International Financial Services Centre.
+(2) The deduction shall be allowed —
+(a) for ten consecutive tax years beginning from the relevant tax year in the case of an entity mentioned in sub- section (1)(a);
+(b) for ten consecutive tax years out of fifteen years beginning from the relevant tax year, at the option of an assessee, in the case of an entity mentioned in sub- section (1)(b).
+(3) The income referred to in sub-section (1) shall be the income from —
+(a) an Offshore Banking Unit located in a Special Economic Zone; or
+(b) the business activities referred to in section 6(1) of the Banking Regulation Act, 1949, with undertakings in a Special Economic Zone or
+entities that develop, develop and operate, or develop, operate and maintain Special Economic Zone; or
+(c) the approved business activities of any Unit of an International Financial Services Centre set up in a Special Economic Zone; or
+(d) transfer of an asset being, an aircraft or a ship, leased by a unit referred to in clause (c) if such unit commenced its business operations by 31st March, 2030 .
+(4) The deduction under this section shall be allowed only if the assessee submits along with the return of income —
+(a) a report in the form as may be prescribed, from an accountant certifying the correctness of claim of deduction; and
+(b) a copy of the —
+(i) permission obtained under section 23(1)(a) of the Banking Regulation Act, 1949; or
+(ii) permission or registration obtained under the International Financial Services Centres Authority Act, 2019.
+(5) For the purposes of this section, —
+(a) “relevant tax year” shall be , —
+(i) in case of an entity mentioned in sub- section (1)(a), the tax year in which permission under section 23(1)(a) of the Banking Regulation Act, 1949, or permission or registration under the Securities and Exchange Board of India Act, 1992 or any other relevant law was obtained; or
+(ii) in case of an entity mentioned in sub- section (1)(b), the tax year in which permission under section 23(1)(a) of the Banking Regulation Act, 1949, or permission or registration under the Securities and
+Exchange Board of India Act, 1992, or permission or registration under the International Financial Services Centre Authority Act, 2019 was obtained;
+(b) “ Unit ” shall have the same meaning as assigned to it in section 2(zc) of the Special Economic Zones Act, 2005;
+(c) “aircraft” and “ship” shall have the meanings respectively assigned to them in Schedule VI ( Note 3) .
+
+=== ITA 2025 s 148: Deduction in respect of certain inter-corporate dividends.
+(1) If the gross total income of a domestic company in any tax year includes any income by way of dividends from —
+(a) any other domestic company; or
+(b) a foreign company; or
+(c) a business trust, such domestic company shall be allowed a deduction of an amount equal to so much of the income by way of dividends received from the person mentioned in clause (a) or (b) or (c) as does not exceed the amount of dividend distributed by it at least one month before the due date for filing the return of income under section 263(1).
+(2) Where any deduction, in respect of the amount of dividend distributed by the domestic company, has been allowed under sub- section (1) in any tax year, no deduction sha ll be allowed in respect of such amount in any other tax year.
+
+=== ITA 2025 s 149: Deduction in respect of income of co-operative societies.
+(1) If the gross total income of an assessee, being a co-operative society, includes any income referred to in sub- section (2), the sums specified in the said sub-section shall, in accordance with and subject to the provisions of this section, be allowed as deduction in computing the total income of such assessee.
+(2) The sums referred to in sub- section (1) shall be the following: —
+(a) in the case of a co-operative society engaged in —
+(i) carrying on the business of banking or providing credit facilities to its members; or
+(ii) a cottage industry; or
+(iii) the marketing of agricultural produce grown by its members; or
+(iv) the purchase of agricultural implements, seeds, livestock or
+other articles intended for agriculture for the purpose of supplying them to its members; or
+(v) the processing, without the aid of power, of the agricultural produce of its members; or
+(vi) the collective disposal of the labour of its members; or
+(vii) fishing or allied activities, that is to say, the catching, curing,
+processing, preserving, storing or marketing of fish or the purchase of materials and equipment in connection therewith for the purpose of supplying them to its members,
+the whole of the amount of profits and gains of business attributable to any one or more of such activities;
+(b) in the case of a co-operative society, being a primary society engaged in supplying milk, oilseeds, fruits, or vegetables raised or grown by its members to —
+(i) a federal co-operative society, being a society, engaged in the business of supplying milk, oilseeds, fruits or vegetables; or
+(ii) the Government or a local authority; or
+(iii) a Government company, as defined in section 2(45) of the Companies Act, 2013, or a corporation established by or under a Central Act or State Act or Provincial Act, engaged in supplying milk, oilseeds,
+fruits or vegetables, as the case may be, to the public,
+the whole of the amount of profits and gains of such business;
+(c) in the case of a co-operative society engaged in activities other than those specified in clause (a) or (b), (either independently of, or in addition to,
+all or any of the activities so specified), that amount of profits and gains attributable to such activities as does not exceed —
+(i) ₹ 100000, if the society is a consumers’ co -operative society; and
+(ii) ₹ 50000, in any other case;
+(d) in respect of any income by way of interest or dividends derived by the co-operative society from its investments with any other co-operative society, the whole of such income;
+(e) in respect of any income derived by the co-operative society from the letting of godowns or warehouses for storage, processing, or facilitating the marketing of commodities, the whole of such income;
+(f) in the case of a co-operative society, not being —
+(i) a housing society; or
+(ii) an urban consumers ’ society (being a society for the benefit of the consumers within the limits of a municipal corporation, municipality,
+municipal committee, notified area committee, town area, or
+cantonment); or
+(iii) a society carrying on transport business; or
+(iv) a society engaged in performing manufacturing operations with the aid of power,
+where the gross total income does not exceed ₹ 20000, the amount of income by way of interest on securities; any income from house property chargeable under section 20.
+(3) In the case of a co-operative society as referred to in sub- section (2)(a)(vi) or (vii), provisions of sub- section (1) shall only apply when the rules and bye-laws of the society restrict the voting rights to the following classes of its members: —
+(i) the individuals who contribute their labour or carry on fishing or
+allied activities;
+(ii) the co-operative credit societies which provide financial assistance to the society;
+(iii) the State Government .
+(4) The deduction under sub- section (1) in relation to the sums specified in sub-section (2) (a) or (b) or (c) or sub- section (3), shall be allowed with reference to the income referred to in those sub-sections included in the gross total income after reducing the deduction under section 138, if the assessee is also entitled to such deduction.
+(5) The provision of this section shall not apply to any co-operative bank which is not a primary agricultural credit society or a primary co-operative agricul tural and rural development bank.
+
+=== ITA 2025 s 150: Interpretation for purposes of section 149.
+For the purposes of section 149, —
+(a) “consumers’ co - operative society” means a society for the benefit of the consumers;
+(b) “primary agricultural credit society” has the same meaning as assigned to it in Part V of the Banking Regulation Act, 1949; and
+(c) “primary co - operative agricultural and rural development bank” means a society having an area of operation confined to a taluk, the principal object of which is to provide long-term credit for agricultural and rural development activities.
+
+=== ITA 2025 s 151: Deduction in respect of royalty income, etc., of authors of certain books other than text-books.
+(1) Where, in the case of an individual, being an author resident in India, the gross total income includes any income, derived by him in the exercise of his profession, on account of any lump sum consideration for the assignment or grant of any of his interests in the copyright of any book being a work of literary, artistic or scientific nature, or of royalty or copyright fees (whether receivable in lump sum or otherwise) in respect of such book, there shall, as per and subject to the provisions of this section, be allowed, in computing the total income of the assessee, a deduction from such income, computed in the manner specified in sub- section (2).
+(2) The deduction under this section shall be equal to the whole of such income referred to in sub- section (1), or an amount of ₹ 300000, whichever is less.
+(3) Where the income by way of such royalty or the copyright fee is not a lump sum consideration in lieu of all rights of the assessee in the book, so much of the income, before allowing expenses attributable to such income, as is in excess of 15% of the value of such books sold during the tax year shall be ignored for the purposes of deduction under this section.
+(4) In respect of any income earned from any source outside India, so much of the income shall be taken into account for the purpose of this section as is brought into India by, or on behalf of, the assessee in convertible foreign exchange within six months from the end of the tax year in which such income is earned or within such further period as the competent authority may allow in this behalf.
+(5) Deduction under this section shall not be allowed unless the assessee furnishes a certificate in such form and manner, as may be prescribed, duly verified by any person responsible for making such payment to the assessee as referred to in sub-s ection (1), along with the return of income, setting forth such particulars as may be prescribed.
+(6) Deduction under this section shall not be allowed in respect of any income earned from any source outside India, unless the assessee furnishes a certificate, in the prescribed form from the prescribed authority, along with the return of income in the pre scribed manner.
+(7) Where a deduction for any tax year has been claimed and allowed in respect of any income referred to in this section, no deduction in respect of such income shall be allowed under any other provision of this Act in any tax year.
+(8) For the purposes of this section, —
+(a) “ author ” includes a joint author;
+(b) “ books ” shall not include brochures, commentaries, diaries, guides,
+journals, magazines, newspapers, pamphlets, text-books for schools, tracts and
+other publications of similar nature, by whatever name called;
+(c) “ competent authority ” means the Reserve Bank of India or such other authority as is authorised under any law in force for regulating payments and
+dealings in foreign exchange;
+(d) “ lump sum ”, in regard to royalties or copyright fees, includes an advance payment on account of such royalties or copyright fees which is not returnable.
+
+=== ITA 2025 s 152: Deduction in respect of royalty on patents.
+(1) An assessee, being an individual, who is —
+(a) resident in India;
+(b) a patentee;
+(c) in receipt of income by way of royalty in respect of a patent registered on or after the 1st April, 2003 under the Patents Act, 1970; and . ;
+(d) having gross total income for the tax year which includes royalty, shall be allowed a deduction from such income computed in the manner specified in sub- sections (2) to (7).
+(2) The deduction under this section shall be equal to the whole of such income referred to in sub- section (1) or ₹ 300000 , whichever is less.
+(3) Where a compulsory licence is granted in respect of any patent under the Patents Act, 1970, the income by way of royalty for the purpose of allowing deduction under this section shall not exceed the amount of royalty under the terms and conditions of a licence settled by the Controller under that Act.
+(4) In respect of any income earned from any source outside India, so much of the income, shall be taken into account for the purpose of this section as is brought into India by, or on behalf of, the assessee in convertible foreign exchange within six months from the end of the tax year in which such income is earned or within such further period as the competent authority referred to in section 151 (8)(c) may allow in this behalf.
+(5) No deduction under this section shall be allowed unless the assessee furnishes a certificate in the prescribed form, duly signed by the authority as may be prescribed, along with the return of income setting forth such particulars as may be prescribed.
+(6) No deduction under this section shall be allowed in respect of any income earned from any source outside India, unless the assessee furnishes a certificate in such form, from the authority or authorities, as may be prescribed, along with the return of income.
+(7) where a deduction for any tax year has been claimed and allowed in respect of any income referred to in this section, no deduction in respect of such income shall be allowed under any other provision of this Act in any tax year.
+(8) For the purposes of this section, —
+(a) “ Controller ” means the authority as defined in section 2(1)(b) of the Patents Act, 1970;
+(b) “lump sum” includes a non -returnable advance payment for royalties;
+(c) “ patent ” means any patent granted, including a patent of addition,
+under the Patents Act, 1970;
+(d) “ patentee ” means the true and first inventor recorded as the patentee under the Patents Act, 1970, including joint patentees recorded as such true and first inventors;
+(e) “ patent of addition ” shall have the same meaning as assigned to it in section 2(1)(q) of the Patents Act, 1970;
+(f) “ patented article ” and “ patented process ” shall have the same meanings as assigned to them in section 2(1)(o) of the Patents Act, 1970;
+(g) “ royalty ” in respect of a patent, means consideration for —
+(i) the transfer of all or any rights (including the granting of a licence) in respect of a patent; or
+(ii) the imparting of any information concerning the working of, or
+the use of, a patent; or
+(iii) the use of any patent; or
+(iv) the rendering of any services in connection with the activities referred to in sub- clauses (i) to (iii), but does not include any consideration, —
+(A) which would be the income of the recipient chargeable under the head “Capital gains” ; or
+(B) for sale of product manufactured with the use of patented process or of the patented article for commercial use;
+(h) “ true and first inventor ” shall have the same meaning as assigned to it in section 2(1)(y) of the Patents Act, 1970.
+D. — Deductions in respect of other incomes
+
+=== ITA 2025 s 153: Deduction for interest on deposits.
+(1) An assessee who is —
+(a) an individual, not being a senior citizen; or
+(b) an individual, being a senior citizen; or
+(c) a Hindu undivided family, shall be allowed a deduction from the gross total income, subject to conditions specified in sub- section (2), where it includes income by way of interest on deposits with —
+(i) a banking company to which the Banking Regulation Act, 1949,
+applies (including any bank or banking institution referred to in section 51 of that Act); or
+(ii) a co-operative society engaged in carrying on the business of banking (including a co -operative land mortgage bank or a co-operative land development bank); or
+(iii) a Post Office as defined in section 2(d) of the Post Office Act, 2023 .
+(2) The deduction under sub- section (1) shall be allowed for a tax year as follows: —
+(a) in case of an assessee mentioned in sub-section (1) (a) or (c), the whole of the interest up to a maximum amount of ₹ 10000 on deposits in a savings account, excluding time deposits;
+(b) in case of an assessee mentioned in sub- section (1) (b), the whole of the interest up to a maximum amount of ₹ 50000 on deposits in any account,
+including time deposits.
+(3) Where the income referred to in sub- section (2)(a) is derived from any deposit in a savings account held by, or on behalf of, a firm, an association of persons or a body of individuals, no deduction shall be allowed under this section in respect of such income in computing the total income of any partner of the firm or any member of such association or any individual of such body of individuals.
+(4) Where the income referred to in sub- section (2)(b) is derived from any deposit held by, or on behalf of, a firm, an association of persons or a body of individuals, no deduction shall be allowed under this section in respect of such income in computing the total income of any partner of the firm or any member of such association or any individual of such body of individuals.
+(5) F or the purposes of this section, the expression “time deposits” means the deposits repayable on expiry of fixed periods.
+E. — Other deductions
+
+=== ITA 2025 s 154: Deduction in case of a person with disability.
+(1) An individual, being resident in India, who is certified by a medical authority, at any time during the tax year, as a person with disability or person with severe disability, shall be allowed a deduction of ₹ 75000 or ₹ 125000, respectively, while compu ting his total income.
+(2) The deduction under sub- section (1) shall be allowed only if all of the following conditions are fulfilled: —
+(a) the individual furnishes a copy of the certificate issued by the medical authority;
+(b) if the certificate specifies that the disability needs reassessment of its extent after a period stipulated in it, the deduction shall not be allowed for any tax year succeeding the tax year in which the certificate expires, unless a new disability certificate is obtained and furnished; and
+(c) the certificate referred to in clauses (a) and (b) of this sub-section is furnished in the form and manner, as may be prescribed, along with the return of income under section 263 for the tax year in which the dedu ction is claimed.
+(3) For the purposes of this section, “disability”, “medical authority”, “person with disability” or “person with severe disability” shall have the same meanings as provided in section 127.
+A. — Rebates and reliefs
+
+=== ITA 2025 s 155: Rebate to be allowed in computing income- tax.
+(1) In computing income-tax on the total income of an assessee with which he is chargeable for any tax year, there shall be allowed from income- tax (as computed before allowing the deductions under this Part), subject to the provisions of section 156, the deductions specified therein.
+(2) The deduction under section 156, shall not, in any case, exceed income- tax (as computed before allowing the deductions under this Part) on the total income of the assessee with which he is chargeable for any tax year.
+
+=== ITA 2025 s 156: Rebate of income-tax in case of certain individuals.
+(1) An assesse, being an individual resident in India, shall be entitled to a deduction of 100% of income-tax payable or ₹ 12500, whichever is less, from the income- tax (computed before allowing the deduction under this section) chargeable on the total income for any tax year if such total income does not exceed ₹ 500000 .
+(2) Where the total income of a resident individual assessee for any tax year is chargeable to tax under section 202(1), then from income- tax (computed before allowing the deduction under this section) following deductions shall be allowed, if —
+(a) the income does not exceed twelve lakh rupees, 100% of the income-tax payable or ₹ 60000, whichever is less;
+(b) the total income exceeds twelve lakh rupees and the income-tax payable on such total income exceeds the amount by which the total income is in excess of twelve lakh rupees, an amount equal to the amount by which the income-tax payable on such total income is in excess of the amount by which the total income exceeds twelve lakh rupees.
+(3) The deduction under sub- section (2), shall not exceed income-tax payable as per the rates provided in section 202(1).
+
+=== ITA 2025 s 157: Relief when salary, etc., is paid in arrears or in advance.
+(1) Where the total income of an assessee is assessed at a rate higher than the rate at which it would otherwise have been assessed, due to the following receipts, —
+(a) a sum in the nature of arrear or advance salary; or
+(b) salary for more than twelve months in any one tax year; or
+(c) a payment in the nature of “profits in lieu of salary” under section 18(1); or
+(d) arrears of “family pension” as defined in section 93 (1)(d), the Assessing Officer shall on an application made to him by the assessee in this behalf, grant such relief, as may be prescribed.
+(2) No relief shall be granted on any income on which deduction has been claimed by the assessee in section 19(1) (Table: Sl. No. 12) for any amount mentioned therein, for such, or any other, tax year.
+
+=== ITA 2025 s 158: Relief from taxation in income from retirement benefit account maintained in a notified country.
+(1) The income accrued to a specified person in a specified account shall be taxed in such manner and in such tax year, as may be prescribed.
+(2) For the purposes of this section, —
+(a) “ notified country ” means a country as may be notified by the Central Government;
+(b) “specified account” means an account maintained in a notified country by the specified person for his retirement benefits, the income from which is taxed by that notified country at the time of withdrawal or redemption and, not on accrual basis;
+(c) “ specified person ” means a person resident in India having opened a specified account in a notified country while being non-resident in India and
+resident in that country.
+B . — Double taxation relief

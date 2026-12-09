@@ -1,0 +1,67 @@
+import InLaw.Kernel.Basic
+import InLaw.Act.A2016_36.S0
+
+namespace InLaw.Act.A2016_36.Refs0
+open InLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨InLaw.Act.A2016_36.«2», "b", some 1⟩, ⟨InLaw.Act.A2016_36.«14», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«2», "c", some 2⟩, ⟨InLaw.Act.A2016_36.«21», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«2», "f", some 5⟩, ⟨InLaw.Act.A2016_36.«18», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«2», "g", some 6⟩, ⟨InLaw.Act.A2016_36.«23», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«2», "k", some 10⟩, ⟨InLaw.Act.A2016_36.«42», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«2», "l", some 11⟩, ⟨InLaw.Act.A2016_36.«17», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«2», "n", some 13⟩, ⟨InLaw.Act.A2016_36.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«2», "p", some 15⟩, ⟨InLaw.Act.A2016_36.«41», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«3», "2", some 1⟩, ⟨InLaw.Act.A2016_36.«13», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«5», "1/d", some 4⟩, ⟨InLaw.Act.A2016_36.«5», "1/c", some 3⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«10», "1/d", some 4⟩, ⟨InLaw.Act.A2016_36.«10», "1/a", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«10», "1/w", some 23⟩, ⟨InLaw.Act.A2016_36.«7», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«10», "2", some 24⟩, ⟨InLaw.Act.A2016_36.«10», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«20», "", none⟩, ⟨InLaw.Act.A2016_36.«13», "vi", some 5⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«28», "", none⟩, ⟨InLaw.Act.A2016_36.«22», "vii", some 6⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«31», "2", some 1⟩, ⟨InLaw.Act.A2016_36.«31», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«34», "2", some 1⟩, ⟨InLaw.Act.A2016_36.«34», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«34», "3", some 2⟩, ⟨InLaw.Act.A2016_36.«34», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«35», "2", some 3⟩, ⟨InLaw.Act.A2016_36.«22», "vii", some 6⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«37», "", none⟩, ⟨InLaw.Act.A2016_36.«13», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "2", some 1⟩, ⟨InLaw.Act.A2016_36.«41», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/a", some 3⟩, ⟨InLaw.Act.A2016_36.«10», "1/b", some 2⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/b", some 4⟩, ⟨InLaw.Act.A2016_36.«10», "1/d", some 4⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/c", some 5⟩, ⟨InLaw.Act.A2016_36.«10», "1/f", some 6⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/d", some 6⟩, ⟨InLaw.Act.A2016_36.«10», "1/g", some 7⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/e", some 7⟩, ⟨InLaw.Act.A2016_36.«10», "1/h", some 8⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/f", some 8⟩, ⟨InLaw.Act.A2016_36.«10», "1/i", some 9⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/g", some 9⟩, ⟨InLaw.Act.A2016_36.«10», "1/j", some 10⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/h", some 10⟩, ⟨InLaw.Act.A2016_36.«10», "1/k", some 11⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/i", some 11⟩, ⟨InLaw.Act.A2016_36.«10», "1/l", some 12⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/j", some 12⟩, ⟨InLaw.Act.A2016_36.«13», "vi", some 5⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/k", some 13⟩, ⟨InLaw.Act.A2016_36.«14», "2/d", some 5⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/l", some 14⟩, ⟨InLaw.Act.A2016_36.«14», "5", some 8⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/m", some 15⟩, ⟨InLaw.Act.A2016_36.«14», "6", some 9⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/n", some 16⟩, ⟨InLaw.Act.A2016_36.«16», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/o", some 17⟩, ⟨InLaw.Act.A2016_36.«17», "4/g", some 15⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/p", some 18⟩, ⟨InLaw.Act.A2016_36.«17», "5", some 16⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/q", some 19⟩, ⟨InLaw.Act.A2016_36.«18», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/r", some 20⟩, ⟨InLaw.Act.A2016_36.«19», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/s", some 21⟩, ⟨InLaw.Act.A2016_36.«20», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/t", some 22⟩, ⟨InLaw.Act.A2016_36.«21», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/u", some 23⟩, ⟨InLaw.Act.A2016_36.«22», "vii", some 6⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/v", some 24⟩, ⟨InLaw.Act.A2016_36.«23», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/w", some 25⟩, ⟨InLaw.Act.A2016_36.«23», "2/f", some 7⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/x", some 26⟩, ⟨InLaw.Act.A2016_36.«23», "3", some 8⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/y", some 27⟩, ⟨InLaw.Act.A2016_36.«24», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/z", some 28⟩, ⟨InLaw.Act.A2016_36.«41», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/z", some 28⟩, ⟨InLaw.Act.A2016_36.«25», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/za", some 29⟩, ⟨InLaw.Act.A2016_36.«26», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/zb", some 30⟩, ⟨InLaw.Act.A2016_36.«27», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/zc", some 31⟩, ⟨InLaw.Act.A2016_36.«28», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/zd", some 32⟩, ⟨InLaw.Act.A2016_36.«31», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/ze", some 33⟩, ⟨InLaw.Act.A2016_36.«34», "3", some 2⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/zf", some 34⟩, ⟨InLaw.Act.A2016_36.«41», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/zf", some 34⟩, ⟨InLaw.Act.A2016_36.«35», "2", some 3⟩⟩,
+  ⟨⟨InLaw.Act.A2016_36.«41», "3/zg", some 35⟩, ⟨InLaw.Act.A2016_36.«40», "", none⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end InLaw.Act.A2016_36.Refs0

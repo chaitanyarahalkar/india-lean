@@ -1,0 +1,110 @@
+{"id": "564acad2bd32", "verdict": "parse_error", "reason": "Clause (i) \"metro railway\" exists in s 2(1) of the Metro Railways Act; the program nested it under (ha)."}
+{"id": "48bb6db16f7c", "verdict": "parse_error", "reason": "The words cite clause (a) of sub-section (3) of section 3, not of section 6; the program misread the citation."}
+{"id": "32c8eabe1234", "verdict": "parse_error", "reason": "The words cite clause (g) of sub-section (3) of section 3, not of section 6; the program misread the citation."}
+{"id": "09a5631b7707", "verdict": "not_fault", "reason": "Cites clause (45) of section 2 of the Companies Act, not of this Act."}
+{"id": "731e140500f4", "verdict": "fault", "reason": "s 30A(6) (inserted by Act 8 of 2026) speaks of a penalty imposed by the adjudicating officer \"under sub-section (i)\", but s 30A has sub-sections (1) to (6) and no sub-section (i); the adjudicating officer imposes penalties under sub-section (1), so \"sub-section (1)\" was meant.", "kind": "wrongReference"}
+{"id": "33807bc39896", "verdict": "parse_error", "reason": "Clause (e) is in s 5A(1); the program did not label the opening paragraph as sub-section (1) (\"5 ( (1)\") and parsed its clauses at top level."}
+{"id": "75fa6ebbca6d", "verdict": "not_fault", "reason": "The words cite sub-sections (3) to (8) of section 44, not of section 17E."}
+{"id": "b595bc1a5968", "verdict": "not_fault", "reason": "The words cite sub-sections (3) to (8) of section 44, not of section 17E."}
+{"id": "b29e21289536", "verdict": "not_fault", "reason": "\"The said sub-section (1)\" is sub-section (1) of section 3, named in the opening words of s 5A, not a sub-section of s 5A."}
+{"id": "1e068d24cfc1", "verdict": "parse_error", "reason": "Sub-section (1) of s 7 exists; India Code prints its designation as \"(I)\" (capital I for 1), so the program did not recognise it. The citation is sound."}
+{"id": "f52c7fa3fd1f", "verdict": "parse_error", "reason": "Sub-section (1) of s 7 exists; India Code prints its designation as \"(I)\" (capital I for 1), so the program did not recognise it. The citation is sound."}
+{"id": "38a8e790944c", "verdict": "not_fault", "reason": "The section is cited as a section of the Income-tax Act (as applied by s 21), not of the Interest-tax Act."}
+{"id": "6301da6f4b86", "verdict": "not_fault", "reason": "The section is cited as a section of the Income-tax Act (as applied by s 21), not of the Interest-tax Act."}
+{"id": "f4f93df0c8fb", "verdict": "not_fault", "reason": "The section is cited as a section of the Income-tax Act (as applied by s 21), not of the Interest-tax Act."}
+{"id": "dcd81f9387e4", "verdict": "not_fault", "reason": "The section is cited as a section of the Income-tax Act (as applied by s 21), not of the Interest-tax Act."}
+{"id": "3a05f19c0769", "verdict": "not_fault", "reason": "The section is cited as a section of the Income-tax Act (as applied by s 21), not of the Interest-tax Act."}
+{"id": "421867f349b8", "verdict": "fault", "reason": "s 3(2)(b) still excludes \"the safeguard duty referred to in sections 8B and 8C\", but India Code prints section 8C as omitted by the Finance Act, 2016 (28 of 2016), s 140; item (a) of s 3(2) was substituted in 2017 but item (b) was not updated."}
+{"id": "387764a5ffdc", "verdict": "fault", "reason": "s 3(6)(b) still excludes \"the safeguard duty referred to in sections 8B and 8C\", but India Code prints section 8C as omitted by the Finance Act, 2016 (28 of 2016), s 140; item (a) of s 3(6) was substituted in 2017 but item (b) was not updated."}
+{"id": "8ee7581288d1", "verdict": "not_fault", "reason": "Cites clauses (i) to (vi) of sub-section (3) of section 41, not of section 10."}
+{"id": "722ab6b8377c", "verdict": "not_fault", "reason": "Cites clauses (i) to (vi) of sub-section (3) of section 41, not of section 10."}
+{"id": "21855f5ade61", "verdict": "not_fault", "reason": "Not certain: the Delhi Sales Tax Act, 1975 is a pre-GST sales-tax law (superseded in Delhi by its VAT law); its reference to declared goods under CST s 14 reflects the law of its time rather than a live stale citation."}
+{"id": "74c41a9d06a8", "verdict": "not_fault", "reason": "Cites clause (c) of section 50, not of section 56."}
+{"id": "471568e30e53", "verdict": "not_fault", "reason": "Cites clauses (e) to (j) of sub-section (1) of section 53 (\"that sub-section\"), not of section 55."}
+{"id": "85b9ed6f3e01", "verdict": "not_fault", "reason": "Cites clauses (e) to (j) of sub-section (1) of section 53 (\"that sub-section\"), not of section 55."}
+{"id": "98fda7b20c6b", "verdict": "not_fault", "reason": "\"The said sub-section (3)\" is sub-section (3) of section 88, named in the opening words."}
+{"id": "b5323f57079c", "verdict": "not_fault", "reason": "\"The said sub-section (4)\" is sub-section (4) of section 88, named in the opening words."}
+{"id": "8d7d89fccbb8", "verdict": "not_fault", "reason": "Cites sub-sections of section 50, not of section 52."}
+{"id": "c3e0cdb6338d", "verdict": "not_fault", "reason": "Cites sub-sections of section 50, not of section 52."}
+{"id": "aa2d8df3d222", "verdict": "not_fault", "reason": "Cites clauses of sub-section (1) of section 28, not of section 110."}
+{"id": "5299588caa4b", "verdict": "not_fault", "reason": "Cites clauses of sub-section (1) of section 28, not of section 110."}
+{"id": "c71b185df78e", "verdict": "not_fault", "reason": "Cites clauses of sub-section (3) of section 5, not of section 6."}
+{"id": "4748e19bfee2", "verdict": "not_fault", "reason": "Cites clauses of sub-section (3) of section 5, not of section 6."}
+{"id": "7b4ad189cfe2", "verdict": "not_fault", "reason": "Not a fault in the law: the citing words were inserted by the Company Secretaries amendments of Act 12 of 2022, which also added the firms provisions (ss 20A, 20B) and recast s 21; India Code's consolidation of this Act lacks them (s 20 and s 21 print only older text), so the gap is India Code's, not the Act's."}
+{"id": "490bd8daae6c", "verdict": "not_fault", "reason": "Not a fault in the law: the citing words were inserted by the Company Secretaries amendments of Act 12 of 2022, which also added the firms provisions (ss 20A, 20B) and recast s 21; India Code's consolidation of this Act lacks them (s 20 and s 21 print only older text), so the gap is India Code's, not the Act's."}
+{"id": "2029c92256a5", "verdict": "not_fault", "reason": "Not a fault in the law: the citing words were inserted by the Company Secretaries amendments of Act 12 of 2022, which also added the firms provisions (ss 20A, 20B) and recast s 21; India Code's consolidation of this Act lacks them (s 20 and s 21 print only older text), so the gap is India Code's, not the Act's."}
+{"id": "329030436f78", "verdict": "not_fault", "reason": "Not a fault in the law: the citing words were inserted by the Company Secretaries amendments of Act 12 of 2022, which also added the firms provisions (ss 20A, 20B) and recast s 21; India Code's consolidation of this Act lacks them (s 20 and s 21 print only older text), so the gap is India Code's, not the Act's."}
+{"id": "52a2c746f62b", "verdict": "not_fault", "reason": "Cites sub-section (7) of section 21, not of section 38A. (India Code's s 21 shows only the 2006 sub-sections (1)-(5), apparently missing the 2022 recast; not a drafting fault.)"}
+{"id": "2593d4789a7a", "verdict": "not_fault", "reason": "Cites sub-section (7) of section 21A, not of section 38A."}
+{"id": "a105c15c147a", "verdict": "not_fault", "reason": "Cites sub-section (7) of section 21B, not of section 38A."}
+{"id": "5950d4effbb1", "verdict": "not_fault", "reason": "Cites item (i) of sub-clause (II) of clause (e) of section 2, not of section 4."}
+{"id": "ca8b8017b366", "verdict": "not_fault", "reason": "Transitional transfer provision referring to the fund under RBI Act s 46B as it stood before the NABARD Act substituted ss 46A and 46B; reference to the law as it stood."}
+{"id": "8846cc34af6d", "verdict": "not_fault", "reason": "Cites clause (d) of section 48, not of section 49."}
+{"id": "93fbd9ec82c0", "verdict": "not_fault", "reason": "Cites sub-section (1) of section 76, not of section 77."}
+{"id": "b4cf20425b7f", "verdict": "not_fault", "reason": "Cites sub-section (1) of section 8 (or 8A), not of section 10."}
+{"id": "1e1f4c1a40f3", "verdict": "not_fault", "reason": "Cites sub-section (1) of section 3, not of section 4."}
+{"id": "c63d07a06987", "verdict": "not_fault", "reason": "The words are within the quoted new section 111A of the Indian Evidence Act inserted by this amending section; sub-section (1) is that of the quoted s 111A."}
+{"id": "3c2dbec03e7a", "verdict": "not_fault", "reason": "Cites sub-clauses of clause (viiib) of section 2, not of section 27A."}
+{"id": "86a9c67e645a", "verdict": "not_fault", "reason": "Cites sub-clauses of clause (viiib) of section 2, not of section 27A."}
+{"id": "e2216a325114", "verdict": "not_fault", "reason": "Cites clauses (v) and (vi) of section 2, not of section 76."}
+{"id": "dbf8935661c3", "verdict": "not_fault", "reason": "Cites clauses (v) and (vi) of section 2, not of section 76."}
+{"id": "1b7923304b45", "verdict": "not_fault", "reason": "Cites clauses of section 2, not of section 77."}
+{"id": "13bff3b9d64a", "verdict": "not_fault", "reason": "Cites clauses of section 2, not of section 77."}
+{"id": "03fb067b4d04", "verdict": "parse_error", "reason": "Article 239A (creation of local Legislatures or Council of Ministers for certain Union territories, inserted 1962) is in the Constitution; the program's Constitution data lacks it."}
+{"id": "59d14b0a8dac", "verdict": "not_fault", "reason": "Cites clauses (e) to (j) of sub-section (1) of section 47 (\"that sub-section\"), not of section 49."}
+{"id": "e97e0eb77dfe", "verdict": "not_fault", "reason": "Cites clauses (e) to (j) of sub-section (1) of section 47 (\"that sub-section\"), not of section 49."}
+{"id": "e66a528fcef7", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 51, named in s 52(1) and referred to as \"the said clauses\"; not clauses of section 52."}
+{"id": "86474b5224e0", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 51, named in s 52(1) and referred to as \"the said clauses\"; not clauses of section 52."}
+{"id": "e6d0af4c8b40", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 51, named in s 52(1) and referred to as \"the said clauses\"; not clauses of section 52."}
+{"id": "c17034c9ffb7", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 51, named in s 52(1) and referred to as \"the said clauses\"; not clauses of section 52."}
+{"id": "5e0aa963fade", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 51, named in s 52(1) and referred to as \"the said clauses\"; not clauses of section 52."}
+{"id": "8337bedc0824", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 51, named in s 52(1) and referred to as \"the said clauses\"; not clauses of section 52."}
+{"id": "b5d3170de4da", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 51, named in s 52(1) and referred to as \"the said clauses\"; not clauses of section 52."}
+{"id": "41da20013727", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 51, named in s 52(1) and referred to as \"the said clauses\"; not clauses of section 52."}
+{"id": "1c4ca59a3d52", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 51, named in s 52(1) and referred to as \"the said clauses\"; not clauses of section 52."}
+{"id": "75c398411cca", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 51, named in s 52(1) and referred to as \"the said clauses\"; not clauses of section 52."}
+{"id": "ece025fb9112", "verdict": "not_fault", "reason": "\"The said sub-section (4)\" is sub-section (4) of section 96, named in the opening words."}
+{"id": "1297a90fc81a", "verdict": "not_fault", "reason": "\"The said sub-section (5)\" is sub-section (5) of section 96, named in the opening words."}
+{"id": "ab1b516dc4d5", "verdict": "not_fault", "reason": "Cites section 80-IB of the Income-tax Act, not of the Expenditure-tax Act."}
+{"id": "48e2b05f8bb1", "verdict": "parse_error", "reason": "Clause (2) of s 3 (\"incurred in a restaurant before the 1st day of June, 1992\") exists; the program joined it as [cont] to clause (1)."}
+{"id": "2073db39ce52", "verdict": "parse_error", "reason": "Clause (2) of s 3 (\"incurred in a restaurant before the 1st day of June, 1992\") exists; the program joined it as [cont] to clause (1)."}
+{"id": "cc52ec0a2f0a", "verdict": "parse_error", "reason": "Sub-clauses (i) to (iv) of the exclusions in s 5(1) exist; the program nested them under sub-clause (c), so the citation of sub-clauses (ii) and (iv) of clause (1) was not found."}
+{"id": "3dba9501f57c", "verdict": "not_fault", "reason": "Cites sub-clauses (a) to (d) of clause (1) of section 5, not of section 7."}
+{"id": "672ddab9d017", "verdict": "not_fault", "reason": "Sub-clauses (b) and (d) of s 5(1) exist as printed omissions (Act 20 of 2002, w.e.f. 1-6-2002); the Expenditure-tax Act is a spent, period-limited levy and s 7(1)(b) still governs expenditure incurred before the omission, so a live stale reference is not certain."}
+{"id": "4f6d1b4c635f", "verdict": "not_fault", "reason": "Cites sub-section (1) of section 7, not of section 15."}
+{"id": "92979f3065fa", "verdict": "not_fault", "reason": "Cites sub-sections (1), (1A) and (1B) of section 13, not of section 15."}
+{"id": "8e0aa2a74654", "verdict": "not_fault", "reason": "Cites sub-sections (1), (1A) and (1B) of section 13, not of section 15."}
+{"id": "d6184fd5bc7d", "verdict": "not_fault", "reason": "Cites sub-sections (1), (1A) and (1B) of section 13, not of section 15."}
+{"id": "df570b7def24", "verdict": "not_fault", "reason": "Cites sub-section (2) of section 150 (formerly 149), in the closing words of s 170, not of section 170."}
+{"id": "a7be91155b5d", "verdict": "fault", "reason": "s 212(4) still lists notifications issued \"under sub-section (4) of section 163A\", but Act 32 of 2019 (s 51) substituted the whole of Chapter XI, and the Chapter as printed (ss 145 to 164D) has no section 163A; s 212(4) was itself amended in 2019 and 2026 without removing the reference."}
+{"id": "4e0760f8e4ed", "verdict": "not_fault", "reason": "Cites a clause of sub-section (1) of section 13, not of the citing section."}
+{"id": "e2fb2b59bd15", "verdict": "not_fault", "reason": "Cites a clause of sub-section (1) of section 13, not of the citing section."}
+{"id": "e0cc3ff28950", "verdict": "not_fault", "reason": "Cites a clause of sub-section (1) of section 13, not of the citing section."}
+{"id": "c9a1c7f2b118", "verdict": "not_fault", "reason": "s 22 modifies the Code of Criminal Procedure; the cited section is of that Code, not of this Act."}
+{"id": "187cacc9520f", "verdict": "not_fault", "reason": "s 22 modifies the Code of Criminal Procedure; the cited section is of that Code, not of this Act."}
+{"id": "4a9e049e9e1a", "verdict": "not_fault", "reason": "s 22 modifies the Code of Criminal Procedure; the cited section is of that Code, not of this Act."}
+{"id": "51ff6f768fc0", "verdict": "not_fault", "reason": "\"The said sub-section (1)\" is sub-section (1) of section 3, named in the opening words of s 6."}
+{"id": "c895270ae446", "verdict": "not_fault", "reason": "Commencement provision recording when the original sections 3, 5 and 8 came into force; a spent historical statement, not a live reliance on the omitted section 8."}
+{"id": "eeda65a0a1a8", "verdict": "not_fault", "reason": "Cites clause (b) of section 36, not of section 44."}
+{"id": "7658e06a5ce2", "verdict": "not_fault", "reason": "Cites sub-sections of section 72, not of section 73."}
+{"id": "06f1055df0ab", "verdict": "not_fault", "reason": "Cites sub-sections of section 72, not of section 73."}
+{"id": "f34248f66048", "verdict": "not_fault", "reason": "Cites sub-sections of section 72, not of section 73."}
+{"id": "e8e861548706", "verdict": "not_fault", "reason": "Cites sub-clause (iii) of clause (a) of the proviso to sub-section (3) of section 90, not of section 92."}
+{"id": "c6202372e6f3", "verdict": "not_fault", "reason": "Section 360 is of the Code (of Criminal Procedure), not of the Probation of Offenders Act, 1958."}
+{"id": "12af85845d5c", "verdict": "parse_error", "reason": "Sub-section (3) of s 20G exists; the program joined it to the paragraph of sub-section (2) (\"... in accordance with the provisions of this Act. (3) The matters relating to—\")."}
+{"id": "4cbd7c1be01e", "verdict": "not_fault", "reason": "Commencement provision recording when the original sections 3, 6 and 8 came into force; a spent historical statement, not a live reliance on the repealed amending section 8."}
+{"id": "91f5830cf14e", "verdict": "parse_error", "reason": "Sub-section (1) of s 7A exists in the opening paragraph (\"7A. ... (1) The Central Government may ... establish a fund\"); the program did not label it."}
+{"id": "686ce6169a7d", "verdict": "not_fault", "reason": "Cites sub-section (2A) of section 4, which exists; not a sub-section of section 14."}
+{"id": "5077a77ff395", "verdict": "not_fault", "reason": "Cites sub-clauses of clause (1) of article 102 of the Constitution, not of section 15."}
+{"id": "6ea0282279c1", "verdict": "not_fault", "reason": "Cites clauses (f) to (n) of sub-section (1) of section 51 (\"that sub-section\"), not of section 53."}
+{"id": "e110d1aedde9", "verdict": "not_fault", "reason": "Cites clauses (f) to (n) of sub-section (1) of section 51 (\"that sub-section\"), not of section 53."}
+{"id": "619bb63cc3f5", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 56, named in s 57(1); not clauses of section 57."}
+{"id": "b109969f580a", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 56, named in s 57(1); not clauses of section 57."}
+{"id": "31c304f489c2", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 56, named in s 57(1); not clauses of section 57."}
+{"id": "423e9aee0226", "verdict": "not_fault", "reason": "The clauses are those of sub-section (1) of section 56, named in s 57(1); not clauses of section 57."}
+{"id": "b12264b2ea40", "verdict": "not_fault", "reason": "Cites clauses of sub-section (2) of section 61, which has clauses (a) to (i); not clauses of section 63."}
+{"id": "2c07247e89aa", "verdict": "not_fault", "reason": "Cites clauses of sub-section (2) of section 61, which has clauses (a) to (i); not clauses of section 63."}
+{"id": "ccd240c6d0f7", "verdict": "not_fault", "reason": "Cites clauses of sub-section (2) of section 61, which has clauses (a) to (i); not clauses of section 63."}
+{"id": "ca3de18b9b90", "verdict": "not_fault", "reason": "Cites clause (h) of sub-section (1) of section 61, which exists; not of section 67."}
+{"id": "77fa3004cf6d", "verdict": "not_fault", "reason": "\"The said sub-section (4)\" is sub-section (4) of section 111, named in the opening words."}
+{"id": "f6f905e3ccb8", "verdict": "not_fault", "reason": "\"The said sub-section (5)\" is sub-section (5) of section 111, named in the opening words."}

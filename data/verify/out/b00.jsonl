@@ -1,0 +1,110 @@
+{"id": "bc6527a425b9", "verdict": "not_fault", "reason": "'clause (3) of article 16' and 'clause (3) of article 32': the clause belongs to the article named after it, not to art 35."}
+{"id": "7353e69ca781", "verdict": "parse_error", "reason": "Article 239A exists (Creation of local Legislatures...); the program merged it into article 239's text."}
+{"id": "f962a98d4ec4", "verdict": "fault", "reason": "Art 323B(2)(f) excludes 'the matters referred to in article 329 and article 329A', but article 329A was omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s 36 (w.e.f. 20-6-1979) and 323B(2)(f) was not amended to drop the reference.", "kind": "refToInactive"}
+{"id": "7973eb883a38", "verdict": "not_fault", "reason": "Sections 82, 83, 85 are cited 'of the Indian Succession Act (No. X of 1865)', not of the Oudh Estates Act."}
+{"id": "a9c33ef60b69", "verdict": "not_fault", "reason": "Sections 82, 83, 85 are cited 'of the Indian Succession Act (No. X of 1865)', not of the Oudh Estates Act."}
+{"id": "6279a8a59f23", "verdict": "not_fault", "reason": "Sections 82, 83, 85 are cited 'of the Indian Succession Act (No. X of 1865)', not of the Oudh Estates Act."}
+{"id": "532ea89231bd", "verdict": "not_fault", "reason": "Cites 'section 19H, sub-section (4)' (old style), i.e. s 19H(4), not s 19I(4)."}
+{"id": "0b7a6ceaede4", "verdict": "not_fault", "reason": "Cites 'section 19H, sub-section (6)' (old style), i.e. s 19H(6), not s 19J(6)."}
+{"id": "0d6d1f6af1c5", "verdict": "not_fault", "reason": "Cites 'clause (1), clause (2) or clause (3) of section 5', not subdivisions of s 37."}
+{"id": "fa07b8b0b2ae", "verdict": "not_fault", "reason": "Cites 'clause (1), clause (2) or clause (3) of section 5', not subdivisions of s 37."}
+{"id": "a29cc1ca2782", "verdict": "not_fault", "reason": "Cites 'Section 3, clause (w)' (reproduced in footnote), not s 11(w)."}
+{"id": "a9dc4673326f", "verdict": "not_fault", "reason": "Cites 'section fifty-nine, clause (a)', i.e. s 59(a), not s 61(a)."}
+{"id": "d2193c51306b", "verdict": "not_fault", "reason": "Cites 'section ... seventy-seven, clauses (b), (c) and (d)', i.e. s 77, not s 78."}
+{"id": "d4d58533c8c5", "verdict": "not_fault", "reason": "Cites 'section ... seventy-seven, clauses (b), (c) and (d)', i.e. s 77, not s 78."}
+{"id": "75dc71d3110e", "verdict": "not_fault", "reason": "Cites 'section ... seventy-seven, clauses (b), (c) and (d)', i.e. s 77, not s 78."}
+{"id": "1cb3f5be5ceb", "verdict": "not_fault", "reason": "The proviso cites matters 'mentioned in section seventy or section seventy-seven, clause (b), (c) or (d)', i.e. s 77, not s 83."}
+{"id": "3485b5efb737", "verdict": "not_fault", "reason": "The proviso cites matters 'mentioned in section seventy or section seventy-seven, clause (b), (c) or (d)', i.e. s 77, not s 83."}
+{"id": "5dcf8e4f6050", "verdict": "not_fault", "reason": "The proviso cites matters 'mentioned in section seventy or section seventy-seven, clause (b), (c) or (d)', i.e. s 77, not s 83."}
+{"id": "d55ce5774398", "verdict": "not_fault", "reason": "Cites 'section ninety-four, clause (a)', i.e. s 94(a), not s 95(a)."}
+{"id": "d97570a6cbd7", "verdict": "not_fault", "reason": "Cites 'section ninety-four, clause (c)', i.e. s 94(c), not s 98(c)."}
+{"id": "8a8793cba458", "verdict": "not_fault", "reason": "Cites 'section ninety-four, clause (d)', i.e. s 94(d), not s 102(d)."}
+{"id": "746ad6400387", "verdict": "not_fault", "reason": "Cites 'section ninety-four, clauses (c), (d) and (e)', i.e. s 94, not s 107."}
+{"id": "67de3a80932d", "verdict": "not_fault", "reason": "Cites 'section ninety-four, clauses (c), (d) and (e)', i.e. s 94, not s 107."}
+{"id": "5b8d620512dc", "verdict": "not_fault", "reason": "Cites 'section ninety-four, clauses (c), (d) and (e)', i.e. s 94, not s 107."}
+{"id": "5e0ac7059c4c", "verdict": "not_fault", "reason": "'the said section 287' is section 287 of the Code of Civil Procedure named in the lead-in, not of this Act."}
+{"id": "06b73d96b42e", "verdict": "not_fault", "reason": "Cites 'section one hundred and thirty-two, clause (h)', i.e. s 132(h), not s 153(h)."}
+{"id": "682146754778", "verdict": "not_fault", "reason": "Cites 'section 82, clause (c)', i.e. s 82(c), not s 78(c)."}
+{"id": "2ad9a3e05d66", "verdict": "not_fault", "reason": "Section 151 is of the Army Act (44 & 45 Vict., c. 58), not of this Act."}
+{"id": "75139064f00c", "verdict": "fault", "reason": "PSCC Act s 6 deems the Small Cause Court a court subordinate to the High Court 'within the meaning of section 6 of the Legal Practitioners Act, 1879', but that section is printed as repealed by the Advocates Act, 1961, s 50(2) (w.e.f. 1-12-1961); the reference (inserted by Act 1 of 1895) was never removed."}
+{"id": "83f072dc16b6", "verdict": "fault", "reason": "TPA s 3, Explanation 1 refers to an instrument 'registered under sub-section (2) of section 30 of the Indian Registration Act, 1908', but s 30(2) of that Act was omitted by Act 48 of 2001, s 4 (w.e.f. 24-9-2001); s 30 now has only sub-section (1).", "kind": "refToInactive"}
+{"id": "dae9bca26ea8", "verdict": "not_fault", "reason": "Cites 'section 76, clauses (b), (d), (g) and (h)', i.e. s 76, not s 77."}
+{"id": "94d33b0b726e", "verdict": "not_fault", "reason": "Cites 'section 76, clauses (b), (d), (g) and (h)', i.e. s 76, not s 77."}
+{"id": "c91fed615e40", "verdict": "not_fault", "reason": "Cites 'section 76, clauses (b), (d), (g) and (h)', i.e. s 76, not s 77."}
+{"id": "2136953fd02d", "verdict": "not_fault", "reason": "Cites 'section 76, clauses (b), (d), (g) and (h)', i.e. s 76, not s 77."}
+{"id": "97734db46b77", "verdict": "not_fault", "reason": "Cites 'section 111, clause (g)', i.e. s 111(g), not s 112(g)."}
+{"id": "eaf06945a016", "verdict": "not_fault", "reason": "Cites 'section 111, clause (h)', i.e. s 111(h), not s 113(h)."}
+{"id": "9c90168aad3c", "verdict": "not_fault", "reason": "Cites 'section 20, clauses (c), (e), (h), (i)', i.e. s 20, not s 33."}
+{"id": "9e911be4caf4", "verdict": "not_fault", "reason": "Cites 'section 20, clauses (c), (e), (h), (i)', i.e. s 20, not s 33."}
+{"id": "873cd9348df8", "verdict": "not_fault", "reason": "Cites 'section 20, clauses (c), (e), (h), (i)', i.e. s 20, not s 33."}
+{"id": "56eb0b0c1d5b", "verdict": "not_fault", "reason": "Cites 'section 20, clauses (c), (e), (h), (i)', i.e. s 20, not s 33."}
+{"id": "36b72a3e60b4", "verdict": "not_fault", "reason": "Cites 'section 10, clause (c)', i.e. s 10(c), not s 15(c)."}
+{"id": "aa1bb562b3bd", "verdict": "not_fault", "reason": "'the said section 161' is section 161 of the Indian Penal Code named earlier in the sentence."}
+{"id": "6c746737a22b", "verdict": "not_fault", "reason": "The words cite 'section 17, sub-sections (2) and (3)' and 'section 18, sub-section (2)' / 'section 19A, sub-section (2)' in old style; they point at ss 17, 18, 19A, not at s 34(2)."}
+{"id": "c0d06ea730a3", "verdict": "not_fault", "reason": "The words cite 'section 17, sub-sections (2) and (3)' and 'section 18, sub-section (2)' / 'section 19A, sub-section (2)' in old style; they point at ss 17, 18, 19A, not at s 34(2)."}
+{"id": "a52549f9b54c", "verdict": "not_fault", "reason": "Cites 'section 16, sub-sections (3), (4) and (5)' in old style, i.e. s 16, not s 34."}
+{"id": "11dbd99464c0", "verdict": "not_fault", "reason": "Cites 'section 16, sub-sections (3), (4) and (5)' in old style, i.e. s 16, not s 34."}
+{"id": "f918684f20b6", "verdict": "fault", "reason": "S 36(2) (as substituted by the A.O. 1937) says 'Nothing in sections 4, 5, 6, 8, 10 or 11 applies', but s 5 (Number of Munsifs) is printed as repealed by the Decentralization Act, 1914 (4 of 1914), s 2 and Sch Part I, before the 1937 substitution; the list cites a repealed section."}
+{"id": "a11d60ee72aa", "verdict": "not_fault", "reason": "Cites 'sub-section (2), clause (a), of section 31', i.e. s 31(2)(a), not s 33."}
+{"id": "5b0addab6d1e", "verdict": "not_fault", "reason": "Cites 'sub-section (1) of the last foregoing section', i.e. s 34(1), not s 35(1)."}
+{"id": "cf35bea90596", "verdict": "not_fault", "reason": "Cites 'sub-sections (4) and (5) of the last foregoing section', i.e. s 34, not s 35."}
+{"id": "3e80e34a5011", "verdict": "not_fault", "reason": "Cites 'sub-sections (4) and (5) of the last foregoing section', i.e. s 34, not s 35."}
+{"id": "4db5f456ee66", "verdict": "not_fault", "reason": "Cites 'sub-section (3) of the last foregoing section', i.e. s 53(3), not s 54(3)."}
+{"id": "a978d02ba39e", "verdict": "fault", "reason": "S 75 proviso (a) relies on the Court of Wards' jurisdiction 'under the provisions of section 35 of the Punjab Laws Act, 1872, clause (a), (b), (c) or (d)', but that section is printed as repealed by the Punjab Court of Wards Act, 1903 (Punjab Act 2 of 1903), s 2(1); the reference was not updated."}
+{"id": "035f91d47558", "verdict": "not_fault", "reason": "Cites 'section 45, sub-section (5)', i.e. s 45(5), not s 76(5)."}
+{"id": "7758a664b461", "verdict": "not_fault", "reason": "Cites 'section 45, sub-section (5)', i.e. s 45(5), not s 76(5)."}
+{"id": "133a3785a673", "verdict": "not_fault", "reason": "Cites 'section 41, sub-section (3)', i.e. s 41(3), not s 45(3)."}
+{"id": "19ff4a5f8a37", "verdict": "not_fault", "reason": "Cites 'section 9, sub-section (3)', i.e. s 9(3), not s 47(3)."}
+{"id": "d2571e044d33", "verdict": "not_fault", "reason": "Cites 'sub-section (2) or sub-section (3) of section 3', i.e. s 3, not s 3A."}
+{"id": "20062380e914", "verdict": "not_fault", "reason": "Cites 'sub-section (2) or sub-section (3) of section 3', i.e. s 3, not s 3A."}
+{"id": "c4853e2b55d6", "verdict": "not_fault", "reason": "Cites 'sub-section (2) or sub-section (3) of section 3', i.e. s 3, not s 3A."}
+{"id": "8461e0429149", "verdict": "not_fault", "reason": "Cites 'sub-section (2) or sub-section (3) of section 3', i.e. s 3, not s 3A."}
+{"id": "ce2e87ef0acf", "verdict": "not_fault", "reason": "Cites 'clause (1) of the last foregoing section', i.e. s 88, not s 89."}
+{"id": "88a132cae723", "verdict": "not_fault", "reason": "'the said section 161' is section 161 of the Indian Penal Code named earlier in the sentence."}
+{"id": "83e198efd067", "verdict": "not_fault", "reason": "Cites 'section 10, sub-section (1)', i.e. s 10(1), not s 26(1)."}
+{"id": "cf12d3481a4e", "verdict": "not_fault", "reason": "'clause (d) (5)' is s 49(d)(5) (instrument found unfit / spoiled cases), which exists; s 50 is a list of periods for applications under s 49."}
+{"id": "b83f3f8772c1", "verdict": "not_fault", "reason": "Cites 'clause (a) of the first proviso to section 26', not s 56(a)."}
+{"id": "4eda511f8857", "verdict": "not_fault", "reason": "Cites 'section 3, sub-section (2)', i.e. s 3(2), not s 4(2)."}
+{"id": "598ed6c5960c", "verdict": "not_fault", "reason": "Cites 'section 23, sub-section (1), clause (a)', i.e. s 23(1)(a), not s 26."}
+{"id": "d30e8737318a", "verdict": "not_fault", "reason": "Cites 'section 23, sub-section (1), clause (a)', i.e. s 23(1)(a), not s 26."}
+{"id": "61faa50ed41d", "verdict": "not_fault", "reason": "Cites 'section 7, sub-section (1)', i.e. s 7(1), not s 16(1)."}
+{"id": "001ee76fa482", "verdict": "fault", "reason": "CPC s 80(3) as printed on India Code refers to 'the notice referred to in sub-section (I)'; s 80 has sub-sections (1) to (3), so '(I)' is a misprint for sub-section (1) (s 82(1) is likewise printed '(I)')."}
+{"id": "5738718f8ca6", "verdict": "parse_error", "reason": "S 82(1) exists; India Code prints its number as '(I)' (misprint of (1)), which the program did not read as sub-section (1)."}
+{"id": "81bbd2bfa906", "verdict": "not_fault", "reason": "Cites 'section 21, sub-section (2) or sub-section (3)', i.e. s 21, not s 22(3)."}
+{"id": "0b5286f5c652", "verdict": "not_fault", "reason": "Cites 'section 17, sub-section (1), clauses (a)...', i.e. s 17(1), not s 28(1)."}
+{"id": "3cc61d3a2cb8", "verdict": "not_fault", "reason": "Cites 'section 17, sub-section (1), clauses (a), (b), (c)...' and 'section 17, sub-section (2)', i.e. s 17, not s 28."}
+{"id": "e374f948fcd4", "verdict": "not_fault", "reason": "Cites 'section 17, sub-section (1), clauses (a), (b), (c)...' and 'section 17, sub-section (2)', i.e. s 17, not s 28."}
+{"id": "c34bbbd3d0ce", "verdict": "not_fault", "reason": "Cites 'section 17, sub-section (1), clauses (a), (b), (c)...' and 'section 17, sub-section (2)', i.e. s 17, not s 28."}
+{"id": "457dbc233393", "verdict": "not_fault", "reason": "Cites 'section 17, sub-section (1), clauses (a), (b), (c)...' and 'section 17, sub-section (2)', i.e. s 17, not s 28."}
+{"id": "fb5b2a7dee8a", "verdict": "not_fault", "reason": "Cites 'section 18, clauses (a), (b)...', i.e. s 18, not s 28."}
+{"id": "7e61f0452cdc", "verdict": "not_fault", "reason": "Cites 'section 18, clauses (a), (b)...', i.e. s 18, not s 28."}
+{"id": "361e6e40c8fe", "verdict": "not_fault", "reason": "Cites 'clause (b) the section 6' (i.e. clause (b) of section 6), not s 8(b)."}
+{"id": "26d35f5bc31d", "verdict": "fault", "reason": "Indian Succession Act s 370(1) still bars a succession certificate for a debt or security 'to which a right is required by section 212 or section 213 to be established', but s 213 is printed as omitted by the Repealing and Amending Act, 2025 (37 of 2025), s 3 and Sch II (w.e.f. 20-12-2025); s 370(1) was not amended to drop the reference."}
+{"id": "ffbb7b2c8d56", "verdict": "not_fault", "reason": "Cites 'sub-section (3) or sub-section (4) of section 373', not s 375(3)."}
+{"id": "acd3e1c1bf49", "verdict": "not_fault", "reason": "Cites 'clause (b) or clause (c) of sub-section(1) of section 8', not s 11(b)."}
+{"id": "c7d70af86946", "verdict": "not_fault", "reason": "Cites 'clause (b) or clause (c) of sub-section(1) of section 8', not s 11(c)."}
+{"id": "393d5a1973cc", "verdict": "not_fault", "reason": "Cites 'clause (d) or sub-section (1) of section10' (i.e. s 10), not s 12(d)."}
+{"id": "d052155f0a9d", "verdict": "not_fault", "reason": "'clause (c) of section 45-1' is clause (c) of section 45-I (45I); the program read it as section 45."}
+{"id": "dced3c4b2f7c", "verdict": "not_fault", "reason": "Cites clauses (ii) to (v) 'of the proviso to sub-section (1) of section 45ZC', not s 45ZE."}
+{"id": "dfba38460532", "verdict": "not_fault", "reason": "Cites clauses (ii) to (v) 'of the proviso to sub-section (1) of section 45ZC', not s 45ZE."}
+{"id": "135de120a0f0", "verdict": "not_fault", "reason": "Cites clauses (ii) to (v) 'of the proviso to sub-section (1) of section 45ZC', not s 45ZE."}
+{"id": "cbc624b7cc1e", "verdict": "not_fault", "reason": "Cites clauses (ii) to (v) 'of the proviso to sub-section (1) of section 45ZC', not s 45ZE."}
+{"id": "f0288aa76042", "verdict": "fault", "reason": "RBI Act s 45ZL(c) refers to 'the statement of each member ... under sub-section (11) of section 45ZL', but s 45ZL has no sub-sections (only clauses (a) to (c)); the members' statements are required by s 45ZI(11), which is evidently what was meant."}
+{"id": "2c47f7cd55fe", "verdict": "not_fault", "reason": "Not certain: (ga)/(gb) were inserted by Act 18 of 2023 to cite s 5C(1) (inquiry and penalty) and s 5D(1) (appeal), but India Code's text of ss 4 to 5C still shows the pre-2023 imprisonment provisions, so the 2023 amendments appear not to be consolidated; likely an India Code consolidation gap, not a drafting fault."}
+{"id": "c7e056129217", "verdict": "not_fault", "reason": "Not certain: (ga)/(gb) were inserted by Act 18 of 2023 to cite s 5C(1) (inquiry and penalty) and s 5D(1) (appeal), but India Code's text of ss 4 to 5C still shows the pre-2023 imprisonment provisions, so the 2023 amendments appear not to be consolidated; likely an India Code consolidation gap, not a drafting fault."}
+{"id": "b110718f5f49", "verdict": "fault", "reason": "Insurance Act s 21(1)(d) deems an insurer to have failed to comply with 'section 15 ... or section 28 or section 28A or section 28B or section 64V', but sections 28, 28A and 28B were replaced by a single s 28 by Act 5 of 2015, s 27 (w.e.f. 26-12-2014); there is no s 28A. The same 2015 Act amended s 21 (omitting 'or section 16') without removing the reference."}
+{"id": "4dd9e6e43770", "verdict": "fault", "reason": "Insurance Act s 21(1)(d) refers to 'section 28B', but sections 28, 28A and 28B were replaced by a single s 28 by Act 5 of 2015, s 27 (w.e.f. 26-12-2014); there is no s 28B. The same 2015 Act amended s 21 without removing the reference."}
+{"id": "e07c8695caa5", "verdict": "not_fault", "reason": "India Code heads ss 27A to 27D 'Omitted.' but prints their full current text with no omission note; s 27's note says Act 5 of 2015 substituted new provisions for ss 27 to 27D, and s 30 (also substituted in 2015) cites them. The sections are live; the 'Omitted' heading is an India Code labelling error."}
+{"id": "0cab881a6a4f", "verdict": "not_fault", "reason": "India Code heads ss 27A to 27D 'Omitted.' but prints their full current text with no omission note; s 27's note says Act 5 of 2015 substituted new provisions for ss 27 to 27D, and s 30 (also substituted in 2015) cites them. The sections are live; the 'Omitted' heading is an India Code labelling error."}
+{"id": "911a83c86997", "verdict": "not_fault", "reason": "India Code heads ss 27A to 27D 'Omitted.' but prints their full current text with no omission note; s 27's note says Act 5 of 2015 substituted new provisions for ss 27 to 27D, and s 30 (also substituted in 2015) cites them. The sections are live; the 'Omitted' heading is an India Code labelling error."}
+{"id": "251761c5449b", "verdict": "not_fault", "reason": "India Code heads ss 27A to 27D 'Omitted.' but prints their full current text with no omission note; s 27's note says Act 5 of 2015 substituted new provisions for ss 27 to 27D, and s 30 (also substituted in 2015) cites them. The sections are live; the 'Omitted' heading is an India Code labelling error."}
+{"id": "d259d6ea5a7e", "verdict": "fault", "reason": "Insurance Act s 53(1) Explanation defines 'Tribunal' as the NCLT 'constituted under sub-section (1) of section 408 of the Companies Act, 2013', but s 408 of that Act is a single undivided section with no sub-sections; the reference should be to section 408."}
+{"id": "da6547b3dd33", "verdict": "parse_error", "reason": "S 101B(1) cites 'section 101 A' (printed with a space), i.e. s 101A (Re-insurance with Indian re-insurers), which is in force; the program read it as the omitted s 101."}
+{"id": "673a38ed929d", "verdict": "not_fault", "reason": "India Code heads s 27A 'Omitted.' but prints its full current text with no omission note; s 27's note says Act 5 of 2015 substituted new provisions for ss 27 to 27D, and s 104 (itself substituted or inserted in 2015) cites them. The section is live; the 'Omitted' heading is an India Code labelling error."}
+{"id": "c5d68340785e", "verdict": "not_fault", "reason": "India Code heads s 27B 'Omitted.' but prints its full current text with no omission note; s 27's note says Act 5 of 2015 substituted new provisions for ss 27 to 27D, and s 104 (itself substituted or inserted in 2015) cites them. The section is live; the 'Omitted' heading is an India Code labelling error."}
+{"id": "5e8d889b7b73", "verdict": "not_fault", "reason": "India Code heads s 27D 'Omitted.' but prints its full current text with no omission note; s 27's note says Act 5 of 2015 substituted new provisions for ss 27 to 27D, and s 104 (itself substituted or inserted in 2015) cites them. The section is live; the 'Omitted' heading is an India Code labelling error."}
+{"id": "be90f0f50c8c", "verdict": "fault", "reason": "Insurance Act s 114(2)(d) empowers rules on 'the form referred to in clause (d) of sub-section (2) of section 16', but s 16 is printed as omitted by Act 5 of 2015, s 21 (w.e.f. 26-12-2014); the same Act amended s 114(2) (omitting clauses (aa) and (f)) but left clause (d)."}
+{"id": "53489ef7e5ed", "verdict": "fault", "reason": "Insurance Act s 114(2)(h) refers to 'clauses (a) to (f) of sub-section (2) of section 65' (provident societies), but s 65 is printed as omitted by Act 5 of 2015, s 85 (w.e.f. 26-12-2014); the same Act amended s 114(2) but left clause (h)."}
+{"id": "963e3d26cbb8", "verdict": "fault", "reason": "Insurance Act s 114(2)(l) refers to matters prescribed 'under sub-sections (5), (6), (10) and (12) of section 92', but s 92 (Procedure at liquidation) is printed as omitted by Act 5 of 2015, s 85 (w.e.f. 26-12-2014); the same Act amended s 114(2) but left clause (l)."}
+{"id": "faf793782d6c", "verdict": "fault", "reason": "Insurance Act s 114(2)(la) as printed refers to 'sub-section (l) of section 105C'; s 105C has sub-sections (1) to (3), so '(l)' (letter l) is a misprint for sub-section (1).", "kind": "wrongReference"}
+{"id": "55c7d500ab4c", "verdict": "not_fault", "reason": "India Code heads s 27A 'Omitted.' but prints its full current text with no omission note; s 27's note says Act 5 of 2015 substituted new provisions for ss 27 to 27D, and s 114A(2)(i) (itself substituted or inserted in 2015) cites them. The section is live; the 'Omitted' heading is an India Code labelling error."}

@@ -1,0 +1,873 @@
+=== ITA 2025 s 5: Scope of total income.
+(1) Subject to the provisions of this Act, the total income of any tax year of a person, who is a resident, includes all income from whatever source derived, which —
+(a) is received or deemed to be received in India in that year by or on behalf of such person;
+(b) accrues or arises, or is deemed to accrue or arise, to such person in India in that year; or
+(c) accrues or arises to such person outside India in that year, but when such person is “not ordinarily resident” in India under section 6(13), such income shall be included only when it is derived from a business controlled in or a profession set up in India.
+(2) Subject to the provisions of this Act, the total income of a tax year of a person, who is a non-resident, includes all income from whatever source derived, which —
+(a) is received or deemed to be received in India in that year by or on behalf of such person; or
+(b) accrues or arises, or is deemed to accrue or arise, to such person in India in that year.
+(3) Income accruing or arising outside India shall not be deemed to be received in India under this section by reason only of the fact that it is taken into account in a balan ce sheet prepared in India.
+(4) If an income has been included in a person’s total income on the basis that it—
+(a) has accrued or arisen; or
+(b) is deemed to have accrued or arisen, to such person, it shall not again be included on the basis that it is received or deemed to be received by that person in India.
+
+=== ITA 2025 s 6: Residence in India.
+(1) For the purposes of this Act, residential status in India in a tax year of a person shall be determined as per the provisions of this section .
+(2) An individual shall be resident in India in a tax year, if he —
+(a) is in India for a total period of one hundred and eighty-two days or
+more in that tax year; or
+(b) is in India cumulatively for sixty days or more during that year and
+has been in India cumulatively for three hundred and sixty-five days or more in the four years preceding such tax year.
+(3) The provisions of sub- section (2)(b) shall not apply in the case of an individual who is a citizen of India and leaves India in any tax year —
+(a) as a member of the crew of an Indian ship, as defined in section 3(18) of the Merchant Shipping Act, 1958; or
+(b) for the purposes of employment outside India.
+(4) The provisions of sub- section (2)(b) shall not apply, subject to the provisions of sub- section (5), in the case of an individual —
+(a) who is a citizen of India or a person of Indian origin; and
+(b) who being outside India, comes on a visit to India in any tax year.
+(5) Where the person referred to in sub- section (4) has a total income exceeding fifteen lakh rupees during the tax year referred therein (other than the income from foreign sources), sub- section (2)(b) shall apply as if the words “sixty days” had been substituted with “one hundred and twenty days”.
+(6) For the purposes of sub- section (2), if the individual is —
+(a) a citizen of India; and
+(b) a member of the crew of a foreign-bound ship leaving India, the total number of days in India, in respect of that voyage, shall be determined in such manner and subject to such conditions, as may be prescribed.
+(7) Irrespective of the provisions of sub- sections (2) to (6), an individual shall be deemed to be resident in India for a tax year, if he —
+(a) is a citizen of India;
+(b) is not liable to tax in any other country or territory due to his domicile, residence, or similar criteria; and
+(c) has total income exceeding fifteen lakh rupees during such tax year (other than the income from foreign sources).
+(8) Sub- section (7) shall not apply to an individual, who is resident in India for a tax year under sub- sections (2) to (6).
+(9) A Hindu undivided family, firm or other association of persons shall be resident in India in any tax year unless the control and management of its affairs is situated wholly outside India during such tax year.
+(10)(a) A company is said to be a said to be a resident in India in any tax year, if —
+(i) it is an Indian company; or
+(ii) its place of effective management is in India in that tax year;
+(b) for the purposes of this sub- section, “place of effective management” means a place where key management and commercial decisions necessary for the conduct of business of the company as a whole are, in substance, made.
+(11) Every other person is resident in India in any tax year unless during that tax year the control and management of the affairs of such person is situated wholly outside India.
+(12) If a person is resident in India in a tax year for any source of income, he shall be deemed to be resident in India in that tax year for each of his other sources of income.
+(13) A person is not ordinarily resident in India in any tax year, if that person is —
+(a) an individual who has been, or a Hindu undivided family, whose manager has been —
+(i) a non-resident in India in nine out of the ten tax years preceding that year; or
+(ii) in India cumulatively for seven hundred and twenty-nine days or less in seven tax years preceding that year; or
+(b) a citizen of India or a person of Indian origin, —
+(i) whose total income excluding income from foreign sources exceeds fifteen lakh rupees during the tax year, as mentioned in sub-section (5); and
+(ii) who has been in India cumulatively for one hundred and
+twenty days or more but less than one hundred and eighty-two days during the tax year; or
+(c) a citizen of India who is deemed to be resident in India under sub- section (7).
+(14) For the purposes of this section, “income from foreign sources” means the income, which accrues or arises outside India (except income derived from a business controlled in or a profession set up in India) and which is not deemed to accrue or arise in India.
+
+=== ITA 2025 s 7: Income deemed to be received and dividend deemed to be income in a tax year.
+(1) The following incomes shall be deemed to be received in the tax year: —
+(a) the annual accretion in that year to the balance at the credit of an employee participating in a recognised provident fund, to the extent provided in paragraph 6 of Part A of Schedule XI;
+(b) the transferred balance in a recognised provident fund, to the extent provided in paragraph 11(4) and (5) of Part A of Schedule XI;
+(c) the contribution made by the Central Government or any other employer in that year to the account of an employee under a pension scheme mentioned in section 124 .
+(2) For inclusion in the total income of an assessee, —
+(a) any dividend declared by a company or distributed or paid by it within the meaning of section 2(40)(a) to (f) shall be deemed to be the income of the tax year in which it is so declared, distributed or paid, as the case may be;
+(b) any interim dividend shall be deemed to be the income of the tax year in which the amount of such dividend is unconditionally made available by the company to the member who is entitled to it.
+
+=== ITA 2025 s 8: Income on receipt of capital asset or stock-in-trade by specified person from specified entity.
+(1) Where a specified person receives during the tax year any capital asset or stock-in-trade, or both, from a specified entity in connection with the dissolution or reconstitution of such specified entity, then the specified entity shall be deemed to have transferred such capital asset or stock-in-trade, or both, to the specified person in the year in which such capital asset or stock-in-trade, or both, are received by the specified person.
+(2) Any profits and gains arising from the deemed transfer mentioned in sub- section (1) by the specified entity shall be —
+(i) deemed to be the income of such specified entity of the tax year in which such capital asset or stock-in-trade, or both, were received by the specified person; and
+(ii) chargeable to income-tax as income of such specified entity under the head “Profits and gains of business or profession” or under the head “Capital gains”.
+(3) For the purposes of this section, fair market value of the capital asset or stock-in-trade, or both, on the date of its receipt by the specified person shall be deemed to be the full value of the consideration received or accruing as a result of such deemed transfer mentioned in sub- section (1).
+(4) If any difficulty arises in giving effect to the provisions of this section and section 67 (10), the Board may, with the previous approval of the Central Government, issue guidelines for removing the difficulty.
+(5) Every guideline issued by the Board under sub- section (4) shall be laid before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both houses agree in making any modification in such guideline or both Houses agree that the guideline, should not be issued, the guideline shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that guideline.
+(6) For the purposes of this section, —
+(a) “specified entity” means a firm or other association of persons or
+body of individuals (not being a company or a co -operative society);
+(b) “ specified person ” means a person, who is a partner of a firm or
+member of other association of persons or body of individuals (not being a company or a co-operative society) in any tax year;
+(c) “reconstitution of the specified entity” means, where—
+(i) one or more of its partners or members, of such specified entity ceases to be partners or members; or
+(ii) one or more new partners or members are admitted in such specified entity in such circumstances that one or more of the persons who were partners or members, of the specified entity, before the change, continue as partner or partners or member or members after the change; or
+(iii) all the partners or members, of such specified entity continue with a change in their respective share or in the shares of some of them.
+
+=== ITA 2025 s 9: Income deemed to accrue or arise in India.
+(1) The income referred to in sub- sections (2) to (8) shall be deemed to accrue or arise in India.
+(2) The income accruing or arising, directly or indirectly, through or from —
+(a) any asset or source of income in India; or
+(b) any property in India; or
+(c) any business connection in India; or
+(d) the transfer of a capital asset situated in India, shall be deemed to accrue or ari se in India.
+(3) Any income falling under the head “Salaries” shall be deemed to accrue or arise in India, if it is —
+(a) earned in India, and any income payable for, —
+(i) services rendered in India; and
+(ii) the rest period or leave period which is preceded and
+succeeded by services rendered in India and forms part of the service contract of employment,
+shall be regarded as income earned in India;
+(b) payable by the Government to an Indian citizen for services rendered outside India.
+(4) Any dividend paid by an Indian company outside India shall be deemed to accrue or arise in India .
+(5)(a) Income by way of interest payable by —
+(i) the Government;
+(ii) a resident, except where it is payable in respect of any debt incurred, or moneys borrowed and used, for the purpose of —
+(A) a business or profession carried on by such resident outside India; or
+(B) making or earning any income by such resident from any source outside India; or
+(iii) a non-resident, if it is in respect of any debt incurred, or moneys borrowed and used, for the purposes of a business or profession carried on by such non-resident in India, shall be deemed to accrue or arise in India;
+(b) for the purposes of clause (a), —
+(i) any interest payable by the permanent establishment in India of a non-resident person engaged in the business of banking, to the head office or any other permanent establishment or any other part of such non-resident outside India shall be deemed to accrue or arise in India and shall be chargeable to tax in addition to any income attributable to such permanent establishment in India;
+(ii) such permanent establishment in India shall —
+(A) be deemed to be a person separate from, and independent of,
+the non-resident person of which it is a permanent establishment; and
+(B) the provisions of this Act relating to computation of total income, determination of tax and collection and recovery shall apply,
+accordingly;
+(iii) “permanent establishment” shall have the meaning assigned to it in section 173 (c).
+(6)(a) Income by way of royalty payable by —
+(i) the Government;
+(ii) a resident, except where the royalty is payable in respect of any right,
+property or information used or services utilised for the purposes of —
+(A) a business or profession carried on by such resident outside India; or
+(B) making or earning any income by such resident from any source outside India; or
+(iii) a non-resident, if the royalty is payable in respect of any right,
+property or information used or services utilised for the purposes of —
+(A) a business or profession carried on by such non-resident in India; or
+(B) making or earning any income by such non-resident from any source in India, shall be deemed to accrue or arise in India;
+(b) in this sub- section, “royalty” means consideration (including any lump sum consideration but excluding any consideration which would be the income of the recipient chargeable under the head “Capital gains”) for the following—
+(i) the transfer or grant of all or any rights (including the granting of a licence) in respect of a patent, invention, model, design, secret formula or
+process or trade mark or similar property;
+(ii) the imparting of any information concerning the working of, or the use of, a patent, invention, model, design, secret formula or process or trade mark or similar property;
+(iii) the use of any patent, invention, model, design, secret formula or
+process or trade mark or similar property;
+(iv) the imparting of any information concerning technical, industrial,
+commercial or scientific knowledge, experience or skill;
+(v) the use or right to use any industrial, commercial or scientific equipment except the amounts referred in section 61(2) (Table: Sl. No. 5);
+(vi) the transfer or grant of all or any rights (including the granting of a licence) in respect of any copyright, literary, artistic or scientific work including —
+(A) films or video tapes for use in connection with television; or
+(B) tapes for use in connection with radio broadcasting;
+(vii) the rendering of services in connection with the activities referred to in sub- clauses (i) to (vi);
+(c) for the purposes of clause (b), —
+(i) the transfer or grant of all or any rights in respect of any right,
+property or information includes transfer or grant of all or any right for use or right to use a computer software (including granting of a licence) irrespective of the medium through which that right is transferred;
+(ii) royalty includes consideration in respect of any right, property or
+information, whether or not —
+(A) the possession or control of that right, property or
+information is with the payer;
+(B) that right, property or information is used directly by the payer;
+(C) the location of that right, property or information is in India;
+(iii) the expression “process” includes transmission by sa tellite (including up -linking, amplification, conversion for down-linking of any signal), cable, optic fibre or by any other similar technology, whether or not that process is secret;
+(iv) the expression “computer software” means any computer programme recorded on any disc, tape, perforated media or other information storage device and includes any such programme or any customised electronic data.
+(7)(a) Income by way of fees for technical services payable by —
+(i) the Government;
+(ii) a resident, except where it is payable in respect of services utilised for —
+(A) a business or profession carried on by such resident outside India; or
+(B) making or earning any income by such resident from any source outside India; or
+(iii) a non-resident, if it is payable in respect of services utilised for —
+(A) a business or a profession carried on by such non-resident in India; or
+(B) making or earning any income by such non-resident from any source in India, shall be deemed to accrue or arise in India;
+(b) in this sub- section, “fees for technical services” means any consideration (including any lump sum consideration) for the rendering of any managerial, technical or consultancy services (including the provision of services of technical or other personnel) but does not include consideration —
+(i) for any construction, assembly, mining or like project undertaken by the recipient; or
+(ii) which would be income of the recipient chargeable under the head “Salaries”.
+(8) Income arising outside India, in the nature of a sum referred to in section 2(49)(u), paid by a person resident in India, —
+(a) to a non-resident, not being a company, or to a foreign company; or
+(b) to a person not ordinarily resident in India under section 6(13),
+shall be deemed to accrue or arise in India.
+(9)(a) For the purposes of this section, “business connection” in India shall include —
+(i) any business carried out in India in the case of which all or part of operation are carried out in India; or
+(ii) a significant economic presence in India;
+(b) in clause (a), a business carried out in India shall include —
+(i) business activity carried out through a person who, acting on behalf of the non-resident, —
+(A) has and habitually exercises in India, an authority to conclude contracts on behalf of the non-resident or habitually concludes contracts or habitually plays the principal role leading to conclusion of contracts by that non-resident and the contracts are —
+(I) in the name of the non-resident; or
+(II) for the transfer of the ownership of, or for the granting of the right to use, property owned by that non-resident or that non-resident has the right to use; or
+(III) for the provision of services by the non-resident; or
+(B) has no such authority, but habitually maintains in India a stock of goods or merchandise from which he regularly delivers goods or merchandise on behalf of the non-resident; or
+(C) habitually secures orders in India, mainly or wholly for the non-resident, or for that non-resident and other non-residents controlling,
+controlled by, or subject to the same common control, as that non-resident;
+(ii) a business activity carried out through a person who is a broker,
+general commission agent or any other agent, through whom such activity is carried out, and who is working mainly or wholly on behalf of —
+(A) a non- resident (referred to as the principal non -resident); or
+(B) such non-resident and other non-residents who —
+(I) are controlled by the principal non-resident; or
+(II) have a controlling interest in the principal non-resident; or
+(III) are subject to the same common control as the principal non-resident,
+and such person shall not be deemed as having an independent status;
+(c) in clauses (a) and (b), a business carried out in India shall not include any business activity or operations of the non-resident —
+(i) carried out through a broker, general commission agent or any other agent having an independent status, if such broker, general commission agent or any other agent is acting in the ordinary course of his business; or
+(ii) which are confined to any of the following —
+(A) the purchase of goods in India for the purposes of export out of India; or
+(B) the collection of news and views in India for transmission out of India, in the case where such non-resident is engaged in the business of running a news agency or of publishing newspapers,
+magazines or journals; or
+(C) the display of uncut and unassorted diamond in any special zone notified by the Central Government, in the case where such non-resident is a foreign company engaged in the business of mining of diamonds; or
+(D) the shooting of any cinematographic film in India, in the case where such non-resident is a person being —
+(I) an individual who is not an Indian citizen; or
+(II) a firm which does not have a partner who is an Indian citizen or who is resident in India; or
+(III) a company which does not have a shareholder who is an Indian citizen or who is resident in India;
+(d) a non-resident shall have a significant economic presence in India, where there is —
+(i) transaction in respect of any goods, services or property carried out by such non-resident with any person in India including provision of download of data or software in India, if the aggregate of payments arising from such transaction or transactions during the tax year exceeds such amount as may be prescribed; or
+(ii) systematic and continuous soliciting of business activities or engaging in interaction with such number of users in India, as may be prescribed, irrespective of whether the agreement for such transactions or activities is entered in India, or the non-resident has a residence or place of business in India, or the non-resident renders any services in India;
+(e) the provisions of clause (d) shall not apply to the transactions or activities which are confined to the purchase of goods in India for the purpose of export;
+(f) in this section, only the income which is reasonably attributable to —
+(i) operations carried out in India, when all operations of the business are not carried out in India;
+(ii) transactions or activities referred to in clause (d), shall be deemed to accrue or arise in India from any business connection;
+(g) the income attributable to operations of any business or significant economic presence in this section shall also include income from —
+(i) such advertisement which targets a customer who resides in India or a customer who accesses the advertisement through internet protocol address located in India;
+(ii) sale of data collected from a person who resides in India or from a person who uses internet protocol address located in India; and
+(iii) sale of goods or services using data collected from a person who resides in India or from a person who uses internet protocol address located in India.
+(10) In sub- section (2), —
+(a) an asset or a capital asset, being any share of, or interest in, a company or entity registered or incorporated outside India shall be deemed to be situated in India, if the share or interest derives, directly or indirectly,
+its value substantially from the assets (whether tangible or intangible) located in India;
+(b) the share or interest, referred to in clause (a), shall be deemed to derive its value substant ially from the assets (whether tangible or intangible) located in India, if on the specified date, the value of such assets, —
+(i) exceeds the amount of ten crore rupees; and
+(ii) represents at least 50% of the value of all the assets owned by the company or entity, as the case may be;
+(c) the value of an asset shall be the fair market value on the specified date of such asset without reduction of liabilities, if any, in respect of the asset, determined in the manner, as may be prescribed;
+(d) the expressio n “specified date” in clause (c) means —
+(i) the date on which the accounting period of the company or,
+as the case may be, the entity ends preceding the date of transfer of a share or an interest; or
+(ii) the date of transfer, if the book value of the assets of the company or, as the case may be, the entity on the date of transfer exceeds the book value of the assets as on the date referred to in sub- clause (i), by 15%;
+(e) the expression “accounting period” in clause (d) means —
+(i) each period of twelve months ending with the 31st March;
+(ii) each period of twelve months ending with a date other than the 31st March, in a case where a company or an entity, referred to in clause (a), regularly adopts a period of twelve months ending on a day other than the 31st March for —
+(A) complying with the provisions of the tax laws of the territory, of which it is a resident, for tax purposes; or
+(B) reporting to persons holding the share or interest;
+(iii) the period beginning with the date of registration or
+incorporation of a company or entity and ending with the 31st March or
+such other day referred to in sub- clause (ii), in a case where a company or
+entity comes into existence and the later accounting period shall be the successive periods of twelve months; or
+(iv) the period beginning with the 1st April or such other day as applicable in sub- clause (ii) and ending with the date immediately preceding the date on which the company or entity ceases to exist, in a case where the company or the entity ceases to exist before the end of the accounting period;
+(f) in case of assets mentioned in clause (a), if —
+(i) there is a transfer outside India of any share of, or interest in,
+a company or an entity registered or incorporated outside India by a non-resident transferor; and
+(ii) all the assets owned, directly or indirectly, by that company or entity are not located in India,
+then, the income referred to in sub- section (2) shall be only such part of the income as is reasonably attributable to assets located in India and
+determined in the manner, as may be prescribed;
+(g) the income referred to in sub- section (2) shall not include income from transfer, outside India, of any share of, or interest in, a company or an entity registered or incorporated outside India, —
+(i) if such share of, or interest in, a company or an entity registered or incorporated outside India is held by a non-resident by way of investment, directly or indirectly, —
+(A) in Category I or Category II foreign portfolio investor under the Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2014, prior to their repeal, made under the Securities and Exchange Board of India Act, 1992;
+(B) in Category I foreign portfolio investor under the Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019, made under the Securities and
+Exchange Board of India Act, 1992;
+(ii) if such company or entity directly owns the assets situated in India and the transferor (whether individually or along with its associated enterprises), at any time in the twelve months preceding the date of transfer, —
+(A) does not hold the right of management or control in relation to such company or the entity; and
+(B) does not hold voting power or share capital or interest exceeding 5% of the total voting power or total share capital or
+total interest, as the case may be, of such company or entity; or
+(iii) if such company or entity indirectly owns the assets situated in India and the transferor (whether individually or along with its associated enterprises), at any time in the twelve months preceding the date of transfer, —
+(A) does not hold the right of management or control in relation to such company or the entity;
+(B) does not hold any right in, or in relation to, such company or entity which would entitle it to the right of management or control in the company or entity which directly owns the assets situated in India; and
+(C) does not hold such percentage of voting power or share capital or interest in such company or entity which results in holding of (either individually or along with associated enterprises) a voting power or share capital or interest exceeding 5% of the total voting power or total share capital or total interest, as the case may be, of the company or entity, which directly owns the assets situated in India;
+(iv) in this clause , “associated enterprises” shall have the meaning assigned to it in section 162 .
+(11) In sub- sections (5), (6) and (7), income of a non-resident shall be deemed to accrue or arise in India and shall be included in his total income, whether or not, —
+(a) the non-resident has a residence or place of business or business connection in India; or
+(b) the non- resident has rendered services in India.
+(12)(a) In this section, the fund management activity carried out by an eligible investment fund through an eligible fund manager acting on behalf of such fund, shall not constitute business connection in India of that fund;
+(b) the eligible investment fund mentioned in clause (a) shall not be said to be resident in India under section 6 merely because the eligible fund manager, undertaking fund management activities on its behalf, is situated in India;
+(c) nothing contained in this section shall apply to exclude any income from the total income of the eligible investment fund, which would have been so included irrespective of whether the activity of the eligible fund manager constituted the business connection in India of such fund or not;
+(d) nothing contained in this section shall have any effect on the scope of total income or determination of total income in the case of the eligible fund manager;
+(e) the conditions for being an eligible investment fund or an eligible fund manager, or furnishing of requisite statements shall be as per the provisions of Schedule I;
+(f) the Central Government may, by notification, specify that any one or more of the conditions as referred to in clause (e) shall not apply, or shall apply, with such modifications, as specified, in case of an eligible investment fund and its eligible fund manager, if —
+(i) the eligible fund manager is located in an International Financial Services Centre; and
+(ii) has commenced its operations on or before the 31st March, 2030 .
+(13) For the purposes of this section , the expression “through” shall mean and include “by means of”, “in consequence of” or “by reason of”.
+
+=== ITA 2025 s 159: Agreement with foreign countries or specified territories and adoption by Central Government of agreement between specified associations for double taxation relief.
+(1) The Central Government may enter into an agreement with the Government of —
+(a) any other country; or
+(b) any specified territory, for the purposes mentioned in sub- section (3), and may, by notification, make such provisions as necessary for implementing the agreement.
+(2) Any specified association in India may enter into an agreement with any specified association in the specified territory for the purposes mentioned in sub-section (3) and the Central Government may, by notification, make such provisions as may be necessary for adopting and implementing such agreement.
+(3) The agreement mentioned in sub- section (1) or (2) may be entered for —
+(a) the granting of relief in respect of —
+(i) income on which income-tax under this Act and income-tax in that country or specified territory, as the case may be have been paid;
+(ii) income-tax chargeable under this Act and under the corresponding law in force in that country or specified territory, as the case may be, to promote mutual economic relations, trade and
+investment; or
+(b) the avoidance of double taxation of income under this Act and under the corresponding law in force in that country or specified territory, as the case may be, without creating opportunities for non-taxation or reduced taxation through tax evasion or avoidance (including through treaty -shopping arrangements aimed at obtaining reliefs provided in the said agreement for the indirect benefit to residents of any other country or territory);
+(c) exchange of information for —
+(i) the prevention of evasion or avoidance of income-tax chargeable under this Act or under the corresponding law in force in that country or specified territory, as the case may be; or
+(ii) investigation of cases of such evasion or avoidance; or
+(d) recovery of income-tax under this Act and under the corresponding law in force in that country or specified territory, as the case may be.
+(4) Where, —
+(a) the Central Government has entered into an agreement with the Government of any country or specified territory, as the case may be, under sub- section (1); or
+(b) a specified association in India has entered into an agreement with a specified association of any specified territory under sub- section (2) and such agreement has been notified under that sub-section, for granting relief of tax, or avoidance of double taxation, then, in relation to the assessee to whom such agreement applies, the provisions of this Act shall apply to the extent they are more beneficial to that assessee.
+(5) The charge of tax, —
+(a) in respect of a foreign company at a rate higher than the rate at which a domestic company is chargeable; or
+(b) in respect of a company incorporated in the specified territory at a rate higher than the rate at which a domestic company is chargeable, shall not be regarded as less favourable charge or levy of tax in respect of such foreign company or such company incorporated in the specified territory, as the case may be.
+(6) Irrespective of anything contained in sub- section (4), the provisions of Chapter XI shall apply to the assessee, even if such provisions are not beneficial to him.
+(7) Where, any —
+(a) term used in an agreement entered into under sub- section (1) or (2),
+is defined under the said agreement, the said term shall have the same meaning as assigned to it in that agreement and where the term is not defined in that agreement, but defined in this Act, it shall have the same meaning as assigned to it in this Act and the explanation, if any, given to it by the Central Government; or
+(b) term is used but not defined in this Act or in the agreement referred to in sub- section (1) or (2), it shall, unless the context otherwise requires, and is not inconsistent with the provisions of this Act or the said agreement, have the same meaning as assigned to it in the notification issued by the Central Government in this behalf, and the meaning assigned to such term shall be deemed to have effect from the date on which that agreement came into force; or
+(c) term is used in any agreement entered into under sub- section (1) or
+(2), and not defined under the said agreement or this Act, or in any notification issued under clause (b), then, unless the context otherwise requires, it shall have the same meaning as assigned to it —
+(i) in any Act of the Central Government related to taxes; and
+(ii) in any other case, in any other law of the Central Government, and shall be deemed to have effect from the date on which the said agreement came into force.
+(8) An assessee, not being a resident, shall be entitled to claim any relief under an agreement mentioned in sub- section (1) or (2), only when —
+(a) a certificate of his being a resident in any country or specified territory, is obtained by him from the Government of that country or
+Government of that specified territory, as the case may be; and
+(b) he provides such other documents and information, as may be prescribed.
+(9) For the purposes of this section, —
+(a) “ specified association s” means any institution, association or body,
+whether incorporated or not —
+(A) functioning under any law for the time being in force in India or the laws of the specified territory; and
+(B) which may be notified as such by the Central Government for the purposes of this section;
+(b) “ specified territory ” means any area outside India which may be notified as such by the Central Government .
+
+=== ITA 2025 s 160: Countries with which no agreement exists.
+(1) If any person who is resident in India in any tax year proves that, in respect of his income which accrued or arose during that tax year outside India (and which is not deemed to accrue or arise in India), he has paid in any country with which there is no agreement under section 159 for the relief or avoidance of double taxation, income-tax, by deduction or otherwise, under the law in force in that country, he shall be entitled to the deduction from the Indian income-tax payable by him of a sum calculated on such doubly taxed income, —
+(a) at the Indian rate of tax or the rate of tax of the said country, whichever is the lower; or
+(b) at the Indian rate of tax if both the rates are equal.
+(2) If any non-resident person is assessed on his share in the income of a registered firm assessed as resident in India in any tax year and such share includes any income accruing or arising outside India during that tax year (and which is not deemed to accrue or arise in India) in a country with which there is no agreement under section 159 for the relief or avoidance of double taxation and he proves that he has paid income-tax by deduction or otherwise under the law in force in that country in respect of the income so included he shall be entitled to a deduction from the Indian income-tax payable by him of a sum calculated on such doubly taxed income so included, —
+(a) at the Indian rate of tax or the rate of tax of the said country, whichever is the lower; or
+(b) at the Indian rate of tax if both the rates are equal .
+(3) For the purposes of this section, —
+(a) “income - tax” in relation to any country includes any excess profits tax or business profits tax charged on the profits by the Government of any part of that country or a local authority in that country;
+(b) “Indian income - tax” means income -tax charged as per this Act;
+(c) “Indian rate of tax” means the rate determined by dividing Indian income-tax after deduction of any relief due under the provisions of this Act but before deduction of any relief due under this Part, by the total income; and
+(d) “ rate of tax of the said country ” means income-tax and super-tax actually paid in the said country as per the corresponding laws in force in the said country after deduction of all relief due, but before deduction of any relief due in the said country in respect of double taxation, divided by the whole amount of the income as assessed in the said country.
+
+=== ITA 2025 s 161: Computation of income from international transaction and specified domestic transaction having regard to arm ’ s length price.
+(1) Any income arising from an international transaction or a specified domestic transaction shall be determined having regard to the arm ’ s length price.
+(2) Any allowance for any expense or interest arising from an international transaction or a specified domestic transaction shall also be determined having regard to the arm ’ s length price.
+(3) If in an international transaction or specified domestic transaction, two or more associated enterprises enter into a mutual agreement or arrangement for —
+(a) allocation or apportionment of any cost or expense incurred or to be incurred in connection with a benefit, service or facility provided or to be provided to any one or more of such enterprises; or
+(b) any contribution to any cost or expense incurred or to be incurred in connection with a benefit, service or facility provided or to be provided to any one or more of such enterprises, the cost or expense allocated or apportioned to, or, contributed by, any such enterprise shall be determined having regard to the arm ’ s length price of such benefit, service or facility.
+(4) The provisions of this section shall not apply if the determination under sub- section (1) or (2) or (3) has the effect of reducing the income chargeable to tax or increasing the loss, computed on the basis of entries made in the books of account in respect of the tax year in which the international transaction or specified domestic transaction was entered.
+
+=== ITA 2025 s 162: Meaning of associated enterprise.
+(1) For the purposes of this Chapter, the expression “ associated enterprise ”, in relation to another enterprise, means an enterprise —
+(a) which participates, directly or indirectly, or through one or more intermediaries, in the management or control or capital of the other enterprise in the following manner, —
+(i) one or more persons who participate, directly or indirectly, or
+through one or more intermediaries, in management or control or capital of one enterprise, also participate, directly or indirectly, or through one or more intermediaries, in the management or control or capital of the other enterprise; or
+(ii) one enterprise holds, at any time during the tax year, directly or indirectly, shares carrying not less than 26% of the voting power in the other enterprise; or
+(iii) any person or enterprise holds, at any time during the tax year,
+directly or indirectly, shares carrying not less than 26% of the voting power in each of such enterprises; or
+(b) which has advanced a loan to the other enterprise and such loan constitutes not less than 51% of the book value of the total assets of the other enterprise; or
+(c) which guarantees not less than 10% of the total borrowings of the other enterprise; or
+(d) whose more than half of the board of directors or members of the governing board, or one or more executive directors or executive members of the governing board, are appointed by the other enterprise; or
+(e) whose more than half of the directors or members of the governing board, or one or more of the executive directors or members of the governing board, are appointed by the same person or persons, who has or have done so for the other enterprise; or
+(f) in case of which, manufacturing or processing of goods or articles or business carried out by such enterprise is wholly dependent on the use of know-how, patents, copyrights, trademarks, licences, franchises or any other business or commercial rights of similar nature, or any data,
+documentation, drawing or specification relating to any patent, invention,
+model, design, secret formula or process, of which the other enterprise is the owner or in respect of which the other enterprise has exclusive rights; or
+(g) in case of which, 90% or more of the raw materials and consumables required for the manufacture or processing of goods or articles carried out by such enterprise, are supplied by the other enterprise, or by persons specified by the other enterprise, and the prices and other conditions relating to the supply are influenced by such other enterprise; or
+(h) in case of which, the goods or articles manufactured or processed by such enterprise, are sold to the other enterprise or to persons specified by the other enterprise, and the prices and other conditions relating thereto are influenced by such other enterprise; or
+(i) which is controlled by an individual, and the other enterprise is also controlled by such individual or his relative or jointly by such individual and
+relative of such individual; or
+(j) which is controlled by a Hindu undivided family, and the other enterprise is controlled by a member of such Hindu undivided family or by a relative of a member of such Hindu undivided family or jointly by such member and his relative; or
+(k) which is a firm, association of persons or body of individuals, and
+the other enterprise holds not less than 10% interest in such firm, association of persons or body of individuals; or
+(l) which has any relationship of mutual interest with the other enterprise, as may be prescribed.
+(2) In relation to a specified domestic transaction entered into by an assessee, associated enterprise shall also include —
+(a) other units or undertakings or businesses of such assessee in respect of a transaction referred to in section 122 or 140 (9);
+(b) any other person referred to in section 140 (13) or 205 (4) in respect of a transaction referred to therein; and
+(c) other units, undertakings, enterprises or business of such assessee, or
+other person referred to in section 140 (13) in respect of a transaction referred to in section 144 or the transactions referred to in Chapter VIII to which the provisions of section 140 (9) or (13) of this Act or section 80- IA(8) or (10) of the Income-tax Act, 1961 are applicable.
+
+=== ITA 2025 s 163: Meaning of international transaction.
+(1) For the purposes of this Chapter, the expression “ international transaction ” means a transaction between two or more associated enterprises, one of which is necessarily a non-resident, and includes —
+(a) the purchase, sale, transfer, lease or use of tangible property,
+including building, transportation vehicle, machinery, equipment, tools, plant,
+furniture, commodity or any other article, product or thing;
+(b) the purchase, sale, transfer, lease or use of intangible property,
+including the transfer of ownership or the provision of use of rights regarding land use, copyrights, patents, trademarks, licences, franchises, customer list,
+marketing channel, brand, commercial secret, know-how, industrial property right, exterior design or practical and new design or any other business or
+commercial rights of similar nature;
+(c) capital financing, lending or borrowing of money, including, —
+(i) any type of long-term or short-term borrowing, lending or
+guarantee; or
+(ii) purchase or sale of marketable securities; or
+(iii) any type of advance, payments or deferred payment or
+receivable or any other debt arising during the course of business;
+(d) provision of services, including provision of market research, market development, marketing management, administration, technical service,
+repairs, design, consultation, agency, scientific research, legal or accounting service;
+(e) a transaction of business restructuring or reorganisation, entered into by an enterprise with an associated enterprise, irrespective of the fact that it has any bearing on the profit, income, losses or assets of such enterprises at the time of the transaction or at any future date;
+(f) a mutual agreement or arrangement between two or more associated enterprises for the allocation or apportionment of, or any contribution to, any cost or expense incurred or to be incurred in connection with a benefit,
+service or facility provided or to be provided to any one or more of such enterprises;
+(g) any other transaction having a bearing on the profits, income, losses or assets of such enterprises.
+(2) A transaction entered into by an enterprise with a person other than an associated enterprise ( “other person”) shall, for sub - section (1), be deemed to be an international transaction entered into between two associated enterprises, if —
+(a) there exists a prior agreement in relation to the relevant transaction between such other person and the associated enterprise; or
+(b) the terms of the relevant transaction are determined, in substance,
+between such other person and the associated enterprise, and the enterprise or the associated enterprise or both of them are non-residents, irrespective of whether the other person is a non- resident or not.
+(3) The expression “ intangible property ” shall include: —
+(a) marketing related intangible assets, such as, trademarks, trade names,
+brand names, logos;
+(b) technology related intangible assets, such as, process patents, patent applications, technical documentation such as laboratory notebooks, technical know-how;
+(c) artistic related intangible assets, such as, literary works and
+copyrights, musical compositions, copyrights, maps, engravings;
+(d) data processing related intangible assets, such as, proprietary computer software, software copyrights, automated databases, and integrated circuit masks and masters;
+(e) engineering related intangible assets, such as, industrial design,
+product patents, trade secrets, engineering drawing and schematics, blueprints,
+proprietary documentation;
+(f) customer related intangible assets, such as, customer lists, customer contracts, customer relationship, open purchase orders;
+(g) contract related intangible assets, such as, favourable supplier, contracts,
+licence agreements, franchise agreements, non-compete agreements;
+(h) human capital related intangible assets, such as, trained and
+organised work force, employment agreements, union contracts;
+(i) location related intangible assets, such as, leasehold interest, mineral exploitation rights, easements, air rights, water rights;
+(j) goodwill related intangible assets, such as, institutional goodwill,
+professional practice goodwill, personal goodwill of professional, celebrity goodwill, general business going concern value;
+(k) methods, programmes, systems, procedures, campaigns, surveys,
+studies, forecasts, estimates, customer lists, or technical data;
+(l) any other similar item that derives its value from its intellectual content rather than its physical attributes.
+
+=== ITA 2025 s 164: Meaning of specified domestic transaction.
+For the purposes of this Chapter, the expression “ specified domestic transaction ” in case of an assessee means any of the following transactions ( not being an international transaction), —
+(a) any transaction referred to in section 122;
+(b) any transfer of goods or services referred to in section 140 (9);
+(c) any business transacted between the assessee and other person as referred to in section 140 (13);
+(d) any transaction, referred to in any other section under Chapter VIII or section 144, to which provisions of section 140(9) or (13) of this Act or
+section 80- IA(8) or (10) of the Income-tax Act, 1961 are applicable;
+(e) any business transacted between the persons referred to in section 205(4);
+(f) any other transaction as may be prescribed, and where the aggregate of such transactions entered into by the assessee in a tax year exceeds a sum of twenty crore rupees .
+
+=== ITA 2025 s 165: Determination of arm ’ s length price.
+(1) The arm’s length price in relation to an international transaction or specified domestic transaction shall be determined by any of the following methods, being the most appropriate method —
+(a) comparable uncontrolled price method;
+(b) resale price method;
+(c) cost plus method;
+(d) profit split method;
+(e) transactional net margin method;
+(f) such other method as may be prescribed by the Board.
+(2) The most appropriate method referred to in sub- section (1) shall be, —
+(a) selected having regard to the nature of transaction or class of transaction or class of associated enterprise or functions performed by such enterprises or such other relevant factors as the Board may prescribe;
+(b) applied for determination of arm’s length price in such manner as may be prescribed.
+(3) The arm’s length price shall be—
+(a) in case, only one price is determined by the most appropriate method, —
+(i) the price determined by that method; or
+(ii) the price at which the international transaction or specified domestic transaction has actually been undertaken, if the variation between the arm ’ s length price so determined and price at which the international transaction or specified domestic transaction has actually been undertaken does not exceed such percentage not exceeding 3% of the latter, notified by the Central Government in this behalf; or
+(b) in case, more than one price is determined by the most appropriate method, the price determined in such manner as may be prescribed.
+(4) The Assessing Officer, during the course of any proceeding for the assessment of income, may proceed to determine the arm ’ s length price in relation to an international transaction or specified domestic transaction as per sub- sections (1), (2) and (3) if, on the basis of material or information or document in his possession, he is of the opinion that —
+(a) the price charged or paid in an international transaction or specified domestic transaction has not been determined as per sub- sections (1), (2) and (3); or
+(b) any information and document relating to an international transaction or specified domestic transaction has not been kept and maintained by the assessee as per section 171 (1); or
+(c) the information or data used in determination of the arm ’ s length price by the assessee is not reliable or correct; or
+(d) the assessee has failed to furnish, within the specified time, any information or document which he was required to furnish by a notice issued under section 171 (2) and (3) .
+(5) The Assessing Officer, before determining the arm’s length price under sub- section (4), shall issue a notice calling upon the assessee to show cause, on the date and time to be specified in the notice, why the arm ’ s length price should not be determined on the basis of material or information or document in the possession of the Assessing Officer .
+(6) The Assessing Officer, on determination of arm ’ s length price under sub- section (4), may compute the total income of the assessee having regard to the arm ’ s length price so determined.
+(7) No deduction shall be allowed under section 144 or under Chapter VIII in respect of income by which the total income of the assessee is enhanced after computation of income under sub- section (6).
+(8) When the total income of an associated enterprise is computed under sub- section (6) on determination of the arm ’ s length price paid to another associated enterprise from which tax has been deducted or was deductible under the provisions of Chapter XIX-B, the income of the other associated enterprise shall not be recomputed by reason of such determination of arm ’ s length price in the case of the first mentioned enterprise.
+
+=== ITA 2025 s 166: Reference to Transfer Pricing Officer.
+(1) Where, —
+(a) the assessee has entered into an international transaction or specified domestic transaction in any tax year; and
+(b) the Assessing Officer considers it necessary or expedient so to do, he may refer the determination of the arm’s length price in relation to such transaction to the Transfer Pricing Officer, with the previous approval of the Principal Commissioner or Commissioner.
+(2) No reference under sub- section (1) for computation of the arm ’ s length price in relation to an international transaction or a specified domestic transaction shall be made, if the Transfer Pricing Officer has declared that option exercised by the assessee in sub- section (9) in relation to such transaction is valid for such tax year.
+(3) If any reference for an international transaction or a specified domestic transaction under sub- section (1), in respect of a tax year, for which the option is declared valid under sub- section (9) is made before or after such declaration by the Transfer Pricing Officer, the provisions of sub- section (1) shall have the effect as if no reference is made for such transaction.
+(4) Where a reference is made under sub- section (1), the Transfer Pricing Officer shall serve a notice on the assessee requiring him to produce or cause to be produced on a date specified therein, any evidence on which the assessee may rely in support of the determination made by him of the arm’s length price in relation to such transaction.
+(5) Where, —
+(a) any international transaction or specified domestic transaction, other than an international transaction or a specified domestic transaction referred under sub- section (1); or
+(b) any international transaction or a specified domestic transaction that the assessee has not included in the report under section 172, comes to the notice of the Transfer Pricing Officer during the course of the proceedings before him, the provisions of this Chapter shall apply as if such transaction is a transaction referred to him under sub- section (1).
+(6) On the date specified in the notice under sub- section (4), or as soon thereafter as may be, —
+(a) after hearing such evidence as the assessee may produce, including any information or documents referred to in section 171 (2);
+(b) after considering such evidence as the Transfer Pricing Officer may require on any specified points; and
+(c) after taking into account all relevant materials which he has gathered, the Transfer Pricing Officer shall, by order in writing, determine the arm ’ s length price in relation to the international transaction or specified domestic transaction as per section 165 (4) and send a copy of his order to the Assessing Officer and to the assessee.
+(7) Where a reference was made under sub- section (1), an order under sub- section (6) may be made at any time sixty days before the expiry of the limitation period referred to in section 286 or 296, for making the order of assessment or reassessment or recomputation or fresh assessment.
+(8) If the period of limitation available to the Transfer Pricing Officer for making an order under sub- section (6) is less than sixty days in the circumstances referred to in section 286 (3) (b) or (h),such remaining period shall be extended to sixty days and the aforesaid period of limitation shall be deemed to have been extended accordingly.
+(9) The arm’s length price, being determined in relation to the international transaction or the specified domestic transaction under sub- section (6) for any tax year shall apply to similar international transaction or specified domestic transaction for the two consecutive tax years immediately following such tax year, on fulfilment of the following conditions namely: —
+(a) the assessee exercises an option or options to the above effect for the said two consecutive tax years;
+(b) such option or options are exercised in such form, manner and within such period as may be prescribed; and
+(c) the Transfer Pricing Officer shall, within one month from the end of the month in which such option or options are exercised, by an order in writing, declare that such option or options are valid subject to the conditions,
+as may be prescribed.
+(10) The provisions of sub- section (9) shall not apply to any proceedings under Chapter XVI- B.
+(11) On receipt of the order under sub- section (6), the Assessing Officer shall compute the total income of the assessee under section 165 (6) in conformity with the arm ’ s length price as so determined by the Transfer Pricing Officer.
+(12) Irrespective of anything contained in sub- section (11), where the Transfer Pricing Officer has declared an option exercised by the assessee as valid option under sub- section (9), he shall examine and d etermine the arm’s length price in relation to such similar transaction for two consecutive tax years immediately following such tax year, in the order referred to in sub- section (6) and on receipt of such order, the Assessing Officer shall proceed to recompute the total income of the assessee for the said two consecutive tax years as per the provisions of section 288 (2) .
+(13) For rectifying any mistake apparent from the record, the Transfer Pricing Officer, —
+(a) may amend any order passed by him under sub- section (6), and the provisions of section 287 shall, so far as may be, apply accordingly; and
+(b) shall send a copy of such order to the Assessing Officer who shall thereafter amend the order of assessment in conformity with such order of the Transfer Pricing Officer.
+(14) The Transfer Pricing Officer may exercise all or any of the powers specified in section 246 (1)(a) to (d) or 252 (1)(a) or 253 for the purposes of determining the arm’s length price under this section.
+(15) If any difficulty arises in giving effect to the provisions of sub- sections (9) and (12), the Board may, with the prior approval of the Central Government, issue guidelines for the purpose of removing such difficulty.
+(16) Every guideline issued by the Board under sub- section (15) shall be laid before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both houses agree in making any modification in such guideline or both Houses agree that the guideline, should not be issued, the guideline shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prej udice to the validity of anything previously done under that guideline.
+(17) For the purposes of this section, “ Transfer Pricing Officer ” means a Joint Commissioner or Deputy Commissioner or Assistant Commissioner authorised by the Board to perform all or any of the functions of an Assessing Officer specified in sections 165 and 171 in respect of any person or class of persons.
+
+=== ITA 2025 s 167: Power of Board to make safe harbour rules.
+(1) The determination of —
+(a) income referred to in section 9(2); or
+(b) arm ’ s length price under section 165 or 166, shall be subject to safe harbour rules.
+(2) For the purposes of sub- section (1), the Board may make rules for safe harbour.
+(3) For the purposes of this section, “ safe harbour ” means circumstances in which the income-tax authorities shall accept, —
+(a) the transfer price; or
+(b) the income, deemed to accrue or arise under section 9(2),
+declared by the assessee.
+
+=== ITA 2025 s 168: Advance pricing agreement.
+(1) The Board, with the approval of the Central Government, may enter into an advance pricing agreement with any person, determining the —
+(a) arm’s length price or specifying the manner in which the arm’s length price is to be determined, in relation to an international transaction to be entered into by that person;
+(b) income referred to in section 9(2), or specifying the manner in which the said income is to be determined, as is reasonably attributable to the operations carried out in India by or on behalf of that person, being a non- resident.
+(2) The manner of determination of the arm ’ s length price referred to in sub- section (1)(a) or the income referred to in sub-section 1(b) may include, respectively, —
+(a) the methods referred to in section 165 (1); or
+(b) the methods provided by rules made under this Act, with such adjustments or variations, as may be necessary or expedient so to do.
+(3) Irrespective of anything contained in section 165 or 166 or the methods provided by rules made under this Act, —
+(a) the arm ’ s length price of any international transaction; or
+(b) the income referred to in sub- section (1)(b), in respect of which the advance pricing agreement has been entered into, shall be determined as per the advance pricing agreement so entered.
+(4) The agreement referred to in sub- section (1) shall be valid for such period not exceeding five consecutive tax years as specified in the agreement.
+(5) The advance pricing agreement entered into shall be binding —
+(a) on the person in whose case, and in respect of the transaction in relation to which, the agreement has been entered into; and
+(b) on the Principal Commissioner or Commissioner, and the income-tax authorities subordinate to him, in respect of the said person and the said transaction
+(6) The agreement referred to in sub- section (1) shall not be binding if there is a change in law or facts having bearing on the agr eement so entered.
+(7) The Board may, with the approval of the Central Government, by an order, declare an agreement to be void ab initio , if it finds that the agreement has been obtained by the person by fraud or misrepresentation of facts.
+(8) Upon declaring the agreement void ab initio , —
+(a) all the provisions of this Act shall apply to the person as if such agreement had never been entered into; and
+(b) irrespective of anything contained in the Act, the period beginning with the date of such agreement and ending on the date of order under sub- section (7) shall be excluded for the purpose of computing any period of limitation under this Act and if immediately after the exclusion of the aforesaid period, the period of limitation, referred to in any provision of this Act, is less than sixty days, such remaining period shall be extended to sixty days and the aforesaid period of limitation shall be deemed to be extended accordingly.
+(9) The agreement referred to in sub- section (1), may, subject to such conditions, procedure and manner as may be prescribed, also provide for determining the —
+(a) arm’s length price or specify the manner in which the arm’s length price shall be determined in relation to the international transaction entered into by the person;
+(b) income referred to in section 9(2), or specifying the manner in which the said income is to be determined, as is reasonably attributable to the operations, transactions and activities carried out in India by or on behalf of that non-resident person, during any period not exceeding four tax years preceding the first of the tax years referred to in sub- section (4) and the arm’s length price of such international transaction or the income of such person shall be determined in accordance with the said agreement.
+(10) Where an application is made by a person for entering into an agreement referred to in sub- section (1), the proceedings shall be deemed to be pending in the case of the person for the purposes of this Act till such agreement is entered into, or such proceedings are closed as may be prescribed.
+(11) For the purposes of this section, the Board may prescribe a scheme specifying therein the manner, form, procedure and any other matter in respect of the adva nce pricing agreement.
+
+=== ITA 2025 s 169: Effect to advance pricing agreement.
+(1) If a return of income for any tax year covered by an advance pricing agreement has been furnished by any person, before the date of entering into the said agreement, he shall, irrespective of anything to the contrary contained in section 263, furnish a modified return, in accordance with and limited to the agreement, in respect of such tax years, within three months from the end of the month in which the agreement was entered into.
+(2) Except as provided in this section, all other provisions of this Act shall apply accordingly as if the modified return is a return furnished under section 263 .
+(3) Where a modified return is furnished under sub- section (1), and assessment or reassessment proceedings, in respect of a tax year to which the agreement applies, were initiated before the filing of such return then, —
+(a) if such proceedings have been completed before the filing of such return, the Assessing Officer shall pass an order modifying the total income of the relevant tax year; or
+(b) if such proceedings are pending on the date of filing of modified return, the Assessing Officer shall proceed to complete them, as per the agreement after taking into consi deration the modified return so furnished.
+(4) Irrespective of anything contained in section 275 or 286 or 296, —
+(a) the order in respect of a case falling under sub- section (3)(a) shall be passed within one year from the end of the financial year in which the modified return under sub- section (1) is furnished;
+(b) in respect of a case falling under sub- section (3)(b), the period of limitation as provided in section 275 or 286 or section 296 for completion of pending assessment or reassessment proceed ings shall be extended by twelve months.
+(5) For the purposes of this section, —
+(a) “ agreement ” means an agreement referred to in section 168(1);
+(b) the assessment or reassessment proceedings for a tax year shall be deemed to have been completed where —
+(i) an assessment or reassessment order has been passed; or
+(ii) no notice has been issued under section 270 (8) till the expiry of the limitation period provided under the said section.
+
+=== ITA 2025 s 170: Secondary adjustment in certain cases.
+(1) An assessee shall make a secondary adjustment in every case where primary adjustment of one crore rupees or more to the transfer price —
+(a) has been made by the assessee on his own in his return of income;
+(b) made by the Assessing Officer has been accepted by him;
+(c) is determined by an advance pricing agreement entered into by him under section 168;
+(d) is made as per the safe harbour rules made under section 167; or
+(e) is arising as a result of resolution of an assessment by way of the mutual agreement procedure under an agreement entered into under section 159 for avoidance of double taxation.
+(2) The excess money or part thereof available with its associated enterprise shall be deemed to be an advance made by the assessee to such associated enterprise if —
+(a) as a result of primary adjustment to the transfer price, there is an increase in the total income or reduction in the loss, as the case may be, of the assessee; and
+(b) such excess money or part thereof is not repatriated to India within the time as may be prescribed.
+(3) The excess money or part thereof referred to in sub- section (2) may be repatriated from any of the associated enterprises of the assessee which is not a resident in India.
+(4) The interest on advance as referred to in sub- section (2) shall be computed in such manner as may be prescribed.
+(5) Without prejudice to the provisions of sub-section (2), where the excess money or part thereof has not been repatriated within the prescribed time, the assessee may, at his option, pay additional income-tax at the rate of 18% on such excess money or part thereof, as the case may be.
+(6) The tax on the excess money or part thereof so paid by the assessee under sub- section (5) shall be treated as the final payment of tax in respect of the excess money or part thereof not repatriated and no further credit thereof shall be claimed by the assessee or by any ot her person in respect of tax so paid.
+(7) Deduction under any other provision of this Act shall not be allowed to the assessee in respect of the amount on which tax has been paid as per sub- section (5).
+(8) In a case where the additional income-tax referred to in sub- section (5) is paid by the assessee, he shall not be required to make secondary adjustment under sub- section (1) and compute interest under sub- section (4) from the date of payment of such tax.
+(9) For the purposes of this section, —
+(a) “arm’s length price” shall have the meaning assigned to it in section 173(a);
+(b) “excess money” means the difference between the arm’s length price determined in primary adjustment and the price at which the international transaction has actually been undertaken;
+(c) “primary adjustment” to a transfer price, means the determination of transfer price as per the arm’s length principle resulting in an increase in the total income or reduction in the loss, as the case may be, of the assessee;
+(d) “secondary adjustment” means an adjustment in the books of account of the assessee and its associated enterprise to reflect that the actual allocation of profits between the assessee and its associated enterprise are consistent with the transfer price determined as a result of primary adjustment, thereby removing the imbalance between cash account and
+actual profit of the assessee.
+
+=== ITA 2025 s 171: Maintenance, keeping and furnishing of information and document by certain persons.
+(1) Every person, who —
+(a) has entered into an international transaction or specified domestic transaction; or
+(b) is a constituent entity of an international group, shall keep and maintain such information and document in respect thereof and for such period and in such manner, as may be prescribed.
+(2) The Assessing Officer or the Commissioner (Appeals) may, during any proceeding under this Act, require any person referred to in sub- section (1)(a) to furnish any information or document referred therein within ten days from the date of r eceipt of a notice issued in this regard.
+(3) For the purposes of sub- section (2), the Assessing Officer or the Commissioner (Appeals) may, on an application made by such person, extend the period of ten days by a further period not exceeding thirty days.
+(4) Every person referred to in sub- section (1)(b) shall furnish the information and document referred to in sub- section (1) to the authority prescribed under section 511(1), in such manner, on or before such date, as may be prescribed.
+(5) For the purposes of this section, —
+(a) “constituent entity” shall have the meaning assigned to it in section 511(10)(d);
+(b) “international group” shall have the meaning assigned to it in section 511(10)(g).
+
+=== ITA 2025 s 172: Report from an accountant to be furnished by persons entering into international transaction or specified domestic transaction.
+Every person who has entered into an international transaction or specified domestic transaction during a tax year shall obtain a report from an accountant and furnish such report on or before the specified date in the prescribed form duly signed and verified in the manner as may be prescribed by such accountant and setting forth such particulars as may be prescribed.
+
+=== ITA 2025 s 173: Definitions of certain terms relevant to determination of arm ’ s length price, etc.
+For the purposes of this section and sections 161, 162, 163, 165, 171 and 172, unless the context otherwise requires, —
+(a) “arm’s length price” means a price which is applied or proposed to be applied in a transaction between persons other than associated enterprises,
+in uncontrolled conditions;
+(b) “enterprise” means a person (including a permanent establishment of such person) who is, or has been, or is proposed to be, engaged in any activity relating to —
+(i) the production, storage, supply, distribution, acquisition or
+control of articles or goods; or
+(ii) know-how, patents, copyrights, trade-marks, licences, franchises or any other business or commercial rights of similar nature; or
+(iii) any data, documentation, drawing or specification relating to any patent, invention, model, design, secret formula or process of which the other enterprise is the owner or in respect of which the other enterprise has exclusive rights; or
+(iv) provision of services of any kind; or
+(v) carrying out any work in pursuance of a contract; or
+(vi) investment or providing loan; or
+(vii) business of acquiring, holding, underwriting or dealing with shares, debentures or other securities of any other body corporate,
+whether such activity or business is carried on, directly or through one or more of its units or divisions or subsidiaries, or whether such unit or division or
+subsidiary is located at the same place where the enterprise is located or at a different place or places;
+(c) “permanent establishment”, referred to in clause (b), includes a fixed place of business through which the business of the enterprise is wholly or
+partly carried on;
+(d) “specified date” means the date one month before the due date for furnishing the return of income under section 263 (1) for the relevant tax year;
+(e) “transaction” includes an arrangement, understanding or action in concert, —
+(i) whether or not such arrangement, understanding or action is formal or in writing; or
+(ii) whether or not such arrangement, understanding or action is intended to be enforceable by legal proceeding.
+
+=== ITA 2025 s 207: Tax on dividends, royalty and fees for technical service in case of foreign companies.
+(1) The income-tax payable on the total income of a non- resident (not being a company) or of a foreign company, which includes any income specified in the column B of the Table below, shall be the aggregate of income-tax computed at the rate specified in the column C applied on the corresponding income specified in column B .
+Table
+Table: Sl. No. | Income | Rate of Income- tax payable
+Table: A | B | C
+Table: 1. | Dividend [other than dividends specified against serial number 2]. | 20%
+Table: 2. | Dividend received from a unit in an International Financial Services Centre. | 10%
+Table: 3. | Interest received from Government or an Indian concern on moneys borrowed or debt incurred by Government or the Indian concern in foreign currency not being interest referred to against serial numbers 4 and 5. | 20%
+Table: 4. | Interest received from an infrastructure debt fund referred to in Schedule VII (Table: Sl. No. 46). | 5%
+Table: 5. | Interest of the nature and extent referred to in section 393(2) (Table: Sl. Nos. 2, 3 and 4). | Rates specified in section 393(2) (Table: Sl. Nos. 2, 3 and 4).
+Table: 6. | Distributed income being interest referred to in section 393(2) (Table: Sl. No. 6). | Rate specified in section 393(2) (Table: Sl. No. 6).
+Table: 7. | Income received in respect of units, purchased in foreign currency, of a Mutual Fund specified in Schedule VII (Table: Sl. No. 20 or 21) or of the Unit Trust of India. | 20%
+Table: 8. | Total income as reduced by income referred to against serial numbers 1 to 7. | Rates in force.
+(2) Where the total income of a non- resident (not being a company) or of a foreign company, includes any income by way of royalty or fees for technical services received from Government or an Indian concern in pursuance of an agreement made with Government or an Indian concern after the 31st March, 1976, other than income referred to in section 59(1), and —
+(a) the agreement is approved by the Central Government where such agreement is with an Indian concern; or
+(b) where the agreement relates to a matter included in the industrial policy, for the time being in force, of the Government of India, it is as per that policy, then, subject to the provisions of sub- section (3), the income-tax payable shall be the aggregate of income-tax computed at the rate specified in the column C applied on the corresponding income specified in column B of the Table below: —
+Table
+Table: Sl. No. | Income | Rates of income-tax payable
+Table: A | B | C
+Table: 1. | Royalty other than income referred to in section 59(1). | 20%
+Table: 2. | Fees for technical services other than income referred to in section 59(1). | 20%
+Table: 3. | Total income as reduced by income referred to against serial numbers 1 and 2. | Rates in force.
+(3) Where the royalty referred to in sub- section (2) is in consideration for the transfer or grant of all or any rights (including the granting of a licence) —
+(a) in respect of copyright in any book to an Indian concern; or
+(b) in respect of any computer software to a person resident in India, then the provisions of sub- section (2) shall apply in relation to such royalty without application of provisions of clause (a) or (b) of that sub- section.
+(4) For the purposes of this section, —
+(a) “ computer software ” means any computer programme recorded on any disc, tape, perforated media or other information storage device; or any customised electronic data or any product or service of similar nature as may be notified by the Board, which is transmitted or exported from India to a place outside India by any means;
+(b) “fees for technical services” shall have the meaning assigned to it in section 9;
+(c) “royalty” shall have the meaning assigned to it in section 9 .
+(5) No deduction in respect of any expenditure or allowance shall be allowed under sections 28 to 58, 60 and 61 and section 93 for computing income referred to in sub- sections (1) and (2).
+(6) Where the gross total income of an assessee —
+(a) consists only of the income referred to in sub- section (1) (Table: Sl.
+No. 1 to 7), no deduction shall be allowed under Chapter VIII and
+Schedule XV;
+(b) includes any income referred to in sub- section (1) (Table: Sl. No. 1 to 7), the gross total income shall be reduced by such income and the deduction under Chapter VIII shall be allowed as if such reduced amount were the gross total income of the assessee .
+(7) The provisions of sub- section (6) shall not apply to a deduction allowed to Unit of an International Financial Services Centre under section 147 .
+(8) It shall not be necessary for an assessee to furnish a return of income under section 263 (1), if —
+(a) the total income during the tax year consisted only of income referred to in sub- section (1) (Table: Sl. Nos. 1 to 7) and sub-section (2) (Table: Sl. Nos. 1 and 2); and
+(b) the tax deductible at source under the provisions of Chapter XIX-B has been deducted from such income at a rate not less than the rate specified in sub- sections (1) and (2).
+
+=== ITA 2025 s 208: Tax on income from units purchased in foreign currency or capital gains arising from their transfer.
+(1) The income-tax payable on the total income of an assessee, being an overseas financial organisation (herein referred to as Offshore Fund), which includes income specified in column B of the Table below, shall be the aggregate of income-tax computed at the rate specified in the column C applied on the corresponding income specified in c olumn B.
+Table
+Table: Sl. No. | Income | Rate of income-tax payable
+Table: A | B | C
+Table: 1. | Income received in respect of units purchased in foreign currency. | 10 %
+Table: 2. | Long-term capital gains arising from the transfer of units purchased in foreign currency. | 12.5%
+Table: 3. | Total income as reduced by income referred against serial numbers 1 and 2. | Rates in force.
+(2) Where the gross total income of the Offshore Fund —
+(a) consists only of income from units or income by way of long-term capital gains arising from the transfer of units, or both, no deduction shall be allowed to the assessee under sections 28 to 58, 60 and 61 or section 93(1)(a) or (e) or under Chapter VIII;
+(b) includes any income referred to in clause (a), —
+(i) the gross total income shall be reduced by such income; and
+(ii) the deduction under Chapter VIII shall be allowed as if the gross total income so reduced were the gross total income of the assessee.
+(3) For the purposes of this section, —
+(a) “overseas financial organisation” means any fund, institution,
+association or body, whether incorporated or not, established under the laws of a country outside India, —
+(i) which has entered into an arrangement for investment in India with any public sector bank or public financial institution or a mutual fund specified in Schedule VII (Table: Sl. No. 20 or 21); and
+(ii) such arrangement is approved by the Securities and Exchange Board of India, established under the Securities and Exchange Board of India Act, 1992, for this purpose;
+(b) “public financial institution” shall have the same meaning as assigned to it in section 2(72) of the Companies Act, 2013;
+(c) “unit” mean s unit of, —
+(i) a mutual fund specified in Schedule VII (Table: Sl. No. 20 or 21); or
+(ii) the Unit Trust of India .
+
+=== ITA 2025 s 209: Tax on income from bonds or Global Depository Receipts purchased in foreign currency or capital gains arising from their transfer.
+(1) The income-tax payable, on the total income of an assessee, being a non-resident, which includes income specified in column B of the Table below, shall be the aggregate of income-tax computed at the rate specified in the column C applied on the corresponding income specified in c olumn B.
+Table
+Table: Sl. No. | Income | Rate of income-tax payable
+Table: A | B | C
+Table: 1. | From interest on— (a) bonds of an Indian company issued as per such scheme as may be notified by the Central Government; or (b) bonds of a public sector company sold by the Government, and purchased in foreign currency. | 10%
+Table: 2. | From dividends on Global Depository Receipts— (a) issued as per such scheme as may be notified by the Central Government against the initial issue of shares of an Indian company and purchased in foreign currency through an approved intermediary; or (b) issued against the shares of a public sector company sold by the Government and purchased by him in foreign currency through an approved intermediary; or (c) issued or re-issued as per a scheme as may be notified by the Central Government, against the existing shares of an Indian company purchased in foreign currency through an approved intermediary. | 10%
+Table: 3. | Long-term capital gains arising from the transfer of bonds referred to against serial number 1 or Global Depository Receipts referred to against serial number 2. | 12.5%
+Table: 4. | Total income as reduced by income referred to against serial numbers 1 to 3. | Rates in force.
+(2) Where the gross total income of the non-resident —
+(a) consists only of income by way of interest or dividends in respect of —
+(i) bonds referred to in sub- section (1) (Table: Sl. No. 1); or
+(ii) Global Depository Receipts referred to in sub- section (1) (Table: Sl. No. 2), no deduction shall be allowed under sections 28 to 58, 60 and 61 or section 93(1)(a) or (e) or under Chapter VIII;
+(b) includes any income referred to in sub- section (1) (Table: Sl. No. 1) to (Table: Sl. No. 3), —
+(i) the gross total income shall be reduced by the such income;
+and
+(ii) the deduction under Chapter VIII shall be allowed as if the gross total income so reduced, were the gross total income of the assessee.
+(3) The provisions of section 72(6) shall not apply for computation of long-term capital gains arising out of the transfer of long-term capital asset being bonds or Global Depository Receipts referred to in sub- section (1) (Table: Sl. No. 3).
+(4) It shall not be necessary for a non-resident to furnish a return of his income under section 263 (1), if —
+(a) his total income during the tax year consisted only of income referred to in sub-section (1) (Table: Sl. No. 1) and (Table: Sl. No. 2); and
+(b) the tax deductible at source under the provisions of Chapter XIX-B has been deducted from such income.
+(5) Where the assessee acquired Global Depository Receipts or bonds in an amalgamated or resulting company by virtue of his holding Global Depository Receipts or bonds in the amalgamating or demerged company, as the case may be, as per the provisions of sub- section (1), the provisions of that sub-section shall apply to such Global Depository Receipts or bonds.
+(6) For the purposes of this section, —
+(a) “approved intermediary” means a n intermediary which is approved as per a scheme as may be notified by the Central Government; and
+(b) “Global Depository Receipts” shall have the meaning assigned to it in section 193 (4)(a).
+
+=== ITA 2025 s 210: Tax on income of Foreign Institutional Investors from securities or capital gains arising from their transfer.
+(1) The income-tax payable on the total income of an assessee, being a specified fund or Foreign Institutional Investor, which includes income referred to in column B of the Table below, shall be the aggregate of income-tax computed at the rate specified in the column C applied on the corresponding income specified in column B .
+Table
+Table: Sl. No. | Income | Rate of Income- tax payable
+Table: A | B | C
+Table: 1. | Income in respect of securities other than units referred to in section 208. | (a) 20% in case of Foreign Institutional Investor; (b) 10 % in case of specified fund.
+Table: 2. | Short-term capital gains (not being short-term capital gains referred to in section 196) arising from the transfer of such securities. | 30%
+Table: 3. | Short-term capital gains referred to in section 196 arising from the transfer of such securities. | 20%
+Table: 4. | Long-term capital gains (not being long-term capital gains referred to in section 198 arising from the transfer of such securities). | 12.5%
+Table: A | B | C
+Table: 5. | Long-term capital gains referred to in section 198 arising from the transfer of such securities which exceeds ₹ 125000. | 12.5 %
+Table: 6. | Total income as reduced by income referred to against serial numbers 1 to 5. | Rates in force.
+(2) In case of specified fund, provisions of this section shall apply only to the extent of income that is attributable to units held by non- resident (not being a permanent establishment of such non-resident in India) calculated in the manner as may be prescribed, irrespective of the provisions of sub- section (1).
+(3) Irrespective of anything contained in sub- section (1), where the specified fund is an investment division of an offshore banking unit, the provisions of this section shall apply to the extent of income that is attributable to such investment division referred to in clause (g)(ii) of Note 1 of the Table in Schedule VI as a Category-I portfolio investor under the Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 201 9 made under the Securities and Exchange Board of India Act, 1992, calculated in such manner as may be prescribed.
+(4) Where the gross total income of the specified fund or Foreign Institutional Investor —
+(a) consists only of income in respect of securities referred in sub- section (1) (Table: Sl. No. 1) , no deduction shall be allowed to it under sections 28 to 58, 60 and to 61 or section 93(1)(a) or (e) or under Chapter VIII;
+(b) includes any income referred to in sub- section (1) (Table: Sl. No. 1) to (Table: Sl. No. 5) , —
+(i) the gross total income shall be reduced by the amount of such income; and
+(ii) the deduction under Chapter VIII shall be allowed as if the gross total income as so reduced, were the gross total income of the specified fund or Foreign Institutional Investor.
+(5) The provisions of section 72(6) shall not apply for the computation of capital gains arising out of the transfer of securities referred to in sub- section (1) (Table: Sl. No. 2) to (Table: Sl. No. 5).
+(6) For the purposes of this section, —
+(a) “Foreign Institutional Investor” means such investor as specified in a notification by the Central Government;
+(b) “permanent establishment” shall have the meaning assign ed to it in section 173 (c);
+(c) “securities” shall have the same meaning as assigned to it in section 2(h) of the Securities Contracts (Regulation) Act, 1956;
+(d) “specified fund” shall have the meaning assigned to it in Schedule VI [Note 1 ].
+
+=== ITA 2025 s 211: Tax on non- resident sportsmen or sports associations.
+(1) Where the total income of an assessee, —
+(a) being a sportsman (including an athlete), who is not a citizen of India and is a non-resident, includes any income received or receivable by way of —
+(i) participation in India in any game [other than a game the winnings from which are taxable as specified in section 194 (1) (Table:
+Sl. No. 1)] or sport; or
+(ii) advertisement; or
+(iii) contribution of articles relating to any game or sport in India in newspapers, magazines or journals; or
+(b) being a non-resident sports association or institution, includes any amount guaranteed to be paid or payable to such association or
+institution in relation to any game, other than a game the winnings from which are taxable as specified in section 194(1) (Table: Sl. No. 1) or sport played in India; or
+(c) being an entertainer, who is not a citizen of India and is a non-resident, includes any income received or receivable from his performance in India, then, the aggregate of income-tax payable by the assessee shall be computed at the rate specified in the column C applied on the corresponding income specified in column B: —
+Table
+Table: Sl. No. | Income | Rate of Income-tax payable
+Table: A | B | C
+Table: 1. | Income referred to in clause (a) or (b) or (c). | 20%
+Table: 2. | Total income as reduced by income referred to in clause (a) or (b) or (c). | Rates in force.
+(2) No deduction in respect of any expenditure or allowance shall be allowed under any provision of this Act in computing the income referred to in sub- section (1).
+(3) It shall not be necessary for the assessee to furnish a return of his income under section 263 (1), if —
+(a) his total income during the tax year consisted only of income referred to in sub- section (1); and
+(b) the tax deductible at source under the provisions of Chapter XIX-B has been deducted from such income.
+
+=== ITA 2025 s 212: Interpretation.
+In sections 213 to 218, —
+(a) “ foreign exchange asset ” means any specified asset which the assessee has acquired or purchased with, or subscribed to in, convertible foreign exchange;
+(b) “ investment income ” means any income derived from a foreign exchange asset;
+(c) “ long-term capital gains ” means income chargeable under the head “ Capital gains ” relating to a capital asset, being a foreign exchange asset which is not a short-term capital asset;
+(d) “non - resident Indian” means an individual, who is not a resident and is —
+(i) a citizen of India; or
+(ii) a person of Indian origin;
+(e) “ specified asset ” means any of the following assets: —
+(i) shares in an Indian company; or
+(ii) debentures issued by an Indian company which is not a private company as defined in the Companies Act, 2013; or
+(iii) deposits with an Indian company which is not a private company as defined in the Companies Act, 2013; or
+(iv) any security of the Central Government as defined in section 2(f) of the Government Securities Act, 2006; or
+(v) such other assets as the Central Government may specify in this behalf by notification.
+
+=== ITA 2025 s 213: Special provision for computation of total income of non- residents.
+(1) No deduction in respect of any expenditure or allowance shall be allowed under any provision of this Act in computing the investment income of a non- resident Indian.
+(2) In the case of an assessee, being a non-resident Indian, where —
+(a) the gross total income consists only of investment income or income by way of long-term capital gains or both, then no deduction shall be allowed under Chapter VIII;
+(b) the gross total income includes any income referred to in clause (a), —
+(i) the gross total income shall be reduced by such income; and
+(ii) the deductions under Chapter VIII shall be allowed as if the gross total income as so reduced was the gross total income of the assessee.
+
+=== ITA 2025 s 214: Tax on investment income and long-term capital gains.
+The income -tax payable on the total income of an assessee, being a non-resident Indian, which includes income specified in column B of the Table below, shall be the aggregate of income-tax computed at the rate specified in the column C applied on the corresponding income specified in column B .
+Table
+Table: Sl. No. | Income | Rate of Income-tax payable
+Table: A | B | C
+Table: 1. | Income from investment. | 20%
+Table: 2. | Income from long-term capital gains on specified asset. | 12.5%
+Table: 3. | Total income as reduced by income referred to against serial numbers 1 and 2. | Rates in force.
+
+=== ITA 2025 s 215: Capital gains on transfer of foreign exchange assets not to be charged in certain cases.
+(1) Where, in case of an assessee, being a non-resident Indian, —
+(a) any long-term capital gains arises from the transfer of a foreign exchange asset (here in referred to as original asset); and
+(b) within six months after the date of such transfer, he has invested the whole or any part of the net consideration in any specified asset (here in referred to as new asset), then the capital gains shall be dealt with in the following manner: —
+(i) if the cost of the new asset is not less than the net consideration in respect of the original asset, the whole of such capital gain shall not be charged under section 67;
+(ii) if the cost of the new asset is less than the net consideration in respect of the original asset, then the capital gain computed by the following formula shall not be charged under section 67: —
+A=B×C D Where,
+A = the capital gains not to be charged under section 67;
+B = whole of the capital gain;
+C = cost of acquisition of the new asset;
+D = net consideration in respect of the original asset.
+(2) For the purposes of sub- section (1), —
+(a) “cost”, in relation to any new asset, being a deposit referred to in section 212(e)(iii) or (v), means the amount of such deposit;
+(b) “net consideration” in relation to the transfer of the original asset, means the full value of the consideration received or accruing as a result of the transfer of such asset as reduced by any expenditure incurred wholly and exclusively in connection with such transfer.
+(3) Where the new asset is transferred or converted (otherwise than by transfer) into money, within three years from date of its acquisition, the capital gain arising from transfer of original asset not so charged under section 67 on the basis of the cost of such new asset as provided in sub-section (1)(i) or (ii), shall be deemed to be income by way of capital gains relating to capital assets other than short-term capital assets of the tax year in which the new asset is transferred or converted (otherwise than by transfer) into money.
+
+=== ITA 2025 s 216: Return of income not to be furnished in certain cases.
+It shall not be necessary for a non-resident Indian to furnish a return of his income under section 263(1), if —
+(a) his total income during the tax year consisted only of investment income or income by way of long-term capital gains or both; and
+(b) the tax deductible at source under the provisions of Chapter XIX- B has been deducted from such income.
+
+=== ITA 2025 s 217: Benefit under Chapter to be available in certain cases even after assessee becomes resident.
+Where a non -resident Indian in any tax year, —
+(a) becomes assessable as a resident in India in respect of total income in a subsequent year; and
+(b) furnishes a declaration in writing to the Assessing Officer along with his return of income under section 263 for the tax year for which he is so assessable, to the effect that provisions of sections 212 to 218 shall continue to apply to him in relation to the investment income derived from any foreign exchange asset referred to in section 212(e) other than shares in an Indian company, then the provisions of sections 212 to 218 shall continue to apply in relation to such income for that tax year and every subsequent tax year until the transfer or conversion (otherwise than by transfer) of such assets into money.
+
+=== ITA 2025 s 218: Chapter not to apply if the assessee so chooses.
+A non -resident Indian may choose not to be governed by the provisions of sections 212 to 217 for any tax year by declaring it in his return of income under section 263 for such tax year, and if he does so, —
+(a) the provisions of sections 212 to 217 shall not apply to him for that tax year, and
+(b) his total income for that tax year shall be computed and charged to tax according to the other provisions of t his Act.
+
+=== ITA 2025 s 219: Conversion of an Indian branch of foreign company into subsidiary Indian company.
+(1) Where a foreign company is engaged in the business of banking in India through its branch situated in India and such branch is converted into a subsidiary Indian company as per the scheme framed by the Reserve Bank of India, then, irrespective of anything contained in this Act and subject to the conditions as may be notified by the Central Government, —
+(a) the capital gains arising from such conversion shall not be chargeable to tax in the tax year in which such conversion takes place; and
+(b) the provisions of this Act relating to —
+(i) treatment of unabsorbed depreciation, set off or carry forward and set off of losses;
+(ii) tax credit in respect of tax paid on deemed income relating to certain companies; and
+(iii) computation of income of the foreign company and
+subsidiary Indian company, shall apply with such exceptions, modifications and adaptations as specified in that notification.
+(2) In case of failure to comply with any of the conditions specified in the scheme or in the notification issued under sub- section (1), all the provisions of this Act shall apply to the foreign company and the said subsidiary Indian company without any benefit, exemption or relief under the said sub- section.
+(3) Where, in a tax year, any benefit, exemption or relief has been claimed and granted as per the provisions of sub- section (1) and, subsequently, there is failure to comply with any of the conditions specified in the scheme or in the notification issued under the said sub-section then, —
+(a) such benefit, exemption or relief shall be deemed to have been wrongly allowed;
+(b) the Assessing Officer may, irrespective of anything in this Act,
+re-compute the total income of the assessee for the said tax year and make the necessary amendment; and
+(c) the provisions of section 287 shall, so far as may be, apply thereto and the period of four years specified in sub- section (8) of that section being reckoned from the end of the tax year in which the failure to comply with the condition referred to in sub- section (1) takes place.
+(4) Every notification issued under this section shall be laid before each House of Parliament.
+
+=== ITA 2025 s 220: Foreign company said to be resident in India.
+(1) Where a foreign company is said to be a resident in India in any tax year and such company has not been a resident in India in earlier tax years, then, irrespective of anything in this Act and subject to the conditions as may be notified by the Central Government in this behalf, the provisions of this Act relating to —
+(a) the computation of total income;
+(b) treatment of unabsorbed depreciation;
+(c) set off or carry forward and set off of losses;
+(d) collection and recovery; and
+(e) special provisions relating to avoidance of tax, shall apply with such exceptions, modifications and adaptations as specified in that notification for such tax year .
+(2) Where the determination regarding foreign company to be resident in India has been made in the assessment proceedings for any tax year, then, the provisions of sub- section (1) shall also apply to any other tax year succeeding such tax year, which ends on or before the date of completion of such assessment proceeding.
+(3) Where, in a tax year, any benefit, exemption or relief has been claimed and granted to the foreign company as per the provisions of sub- section (1), and, subsequently, there is failure to comply with any of the conditions specified in the notification issued under the said sub-section, then, —
+(a) such benefit, exemption or relief shall be deemed to have been wrongly allowed;
+(b) the Assessing Officer may, irrespective of anything in this Act,
+re-compute the total income of the assessee for the said tax year and make the necessary amendment as if the exceptions, modifications and adaptation referred to in sub- section (1) did not apply; and
+(c) the provisions of section 287 shall, so far as may be, apply thereto and the period of four years specified in sub- section (8) of that section being reckoned from the end of the tax year in which the failure to comply with the condition referred to in sub- section (1) takes place.
+(4) Every notification issued under this section shall be laid before each House of Parliament.
+F. — Special provisions relating to pass-through entities
+
+=== ITA 2025 s 221: Tax on income from securitisation trusts.
+(1) Irrespective of anything contained in this Act, where a person being an investor of a securitisation trust, receives any income or any income accrues or arises to him, out of investments made in the securitisation trust, such income shall be chargeable to income-tax in the same manner as if it were the income accruing or arising to, or received by, such person, had the investments by the securitisation trust been made directly by him.
+(2) The income paid or credited by the securitisation trust shall be deemed to be of the same nature and in the same proportion in the hands of the person referred to in sub- section (1), as if it had been received by, or had accrued or arisen to, the securitisation trust during the tax year.
+(3) The income accruing or arising to, or received by, the securitisation trust during a tax year, if not paid or credited to the person referred to in sub- section (1), shall be deemed to have been credited to the account of the said person —
+(a) on the last day of the tax year; and
+(b) in the same proportion in which such person would have been entitled to receive the income had it been paid in the tax year.
+(4) The person responsible for crediting or making payment of the income on behalf of securitisation trust, and the securitisation trust, shall furnish, within such period, as may be prescribed, to the person who is liable to tax in respect of such income and to the prescribed income-tax authority, a statement in such form and verified in such manner, giving details of the nature of the income paid or credited during the tax year and such other relevant details, as may be prescribed.
+(5) Any income which has been included in the total income of the person referred to in sub- section (1) in a tax year, on account of it having accrued or arisen in the said tax year, shall not be included in the total income of such person in the tax year in which such income is actually paid to him by the securitisation trust.
+(6) For the purposes of this section, —
+(a) “investor” means a person who is holder of any securitised debt instrument or securities or security receipt issued by the securitisation trust;
+(b) “securities” means debt securities issued by a Special Purpose Vehicle as referred to in the guidelines on securitisation of standard assets issued by the Reserve Bank of India;
+(c) “securitised debt instrument” shall have the same meaning as assigned to it in regulation 2(1)(s) of the Securities and Exchange Board of India (Public Offer and Listing of Securitised Debt Instruments) Regulations,
+2008 made under the Securities and Exchange Board of India Act, 1992 and
+the Securities Contracts (Regulation) Act, 1956;
+(d) “securitisation trust” means a trust, being a—
+(i) “special purpose distinct entity” as defined in regulation 2(1)(u) of the Securities and Exchange Board of India (Public Offer and Listing of Securitised Debt Instruments) Regulations, 2008 made under the Securities and Exchange Board of India Act, 1992 and the Securities Contracts (Regulation) Act, 1956 and regulated under the said regulations; or
+(ii) “Special Purpose Vehicle” as defined in, and regulated by,
+the guidelines on securitisation of standard assets issued by the Reserve Bank of India; or
+(iii) trust set-up by a securitisation company or a reconstruction company formed, for the purposes of the Securitisation and
+Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002, or in pursuance of any guidelines or directions issued for the said purposes by the Reserve Bank of India,
+which fulfils such conditions, as may be prescribed;
+(e) “security receipt” shall have the same meaning as assigned to it in section 2(1)(zg) of the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002.
+
+=== ITA 2025 s 222: Tax on income in case of venture capital undertakings.
+(1) Irrespective of anything contained in any other provision of this Act, where a person, out of investments made in a venture capital company or
+venture capital fund, receives any income, or any income accrues or arises to him, such income shall be chargeable to income-tax in the same manner as if it were the income accruing or arising to, or received by, such person, had he made investments directly in the ventur e capital undertaking.
+(2) The person responsible for crediting or making payment of the income on behalf of a venture capital company or a venture capital fund and the venture capital company or venture capital fund shall furnish, within such time, as may be prescribed, to the person who is liable to tax in respect of such income and to the prescribed income-tax authority, a statement in the prescribed form and verified in the prescribed manner, giving details of the nature of the income paid or credited during the tax year and such other relevant details, as may be prescribed.
+(3) The income paid or credited by the venture capital company and the venture capital fund shall be deemed to be of the same nature and in the same proportion in the hands of the person referred to in sub- section (1) as it had been received by, or had accrued or arisen to, the venture capital company or the venture capital fund, as the case may be, during the tax year.
+(4) The provisions of Chapter XIX-B shall not apply to the income paid by a venture capital company or venture capital fund under this Chapter.
+(5) The income accruing or arising to or received by the venture capital company or venture capital fund during a tax year from investments made in venture capital undertaking, if not paid or credited to the person referred to in sub- section (1), shall be deemed to have been credited to the account of the said person —
+(a) on the last day of the tax year; and
+(b) in the same proportion in which such person would have been en titled to receive the income had it been paid in the tax year.
+(6) Any income which has been included in total income of the person referred to in sub- section (1) in a tax year, on account of it having accrued or
+arisen in the said tax year, shall not be included in the total income of such person in the tax year in which such income is actually paid to him by the venture capital company or the venture capital fund.
+(7) Nothing contained in this section shall apply in respect of any income accruing or arising to, or received by, a person from investments made in a venture capital company or venture capital fund, being an investment fund specified in section 224(10)(a).
+(8) For the purposes of this section , “venture capital company”, “venture capital fund” and “venture capital undertaking” shall have the meanings respectively assigned to them in Schedule V ( Note 4) .
+
+=== ITA 2025 s 223: Tax on income of unit holder and business trust.
+(1) Irrespective of anything contained in any other provisions of this Act, any income distributed by a business trust to its unit holders shall be deemed to be of the same nature and in the same proportion in the hands of the unit holder as it had been received by, or accrued to, the business trust.
+(2) Subject to the provisions of sections 196, 197 and 198, the total income of a business trust shall be charged to t ax at the maximum marginal rate.
+(3) If in any tax year, the distributed income or any part thereof, received by a unit holder from the business trust is of the nature as referred to in Schedule V (Table: Sl. No. 3) or (Table: Sl. No. 4) , then, such distributed income or part thereof shall be deemed to be income of such unit holder and shall be charged to tax as income of the tax year.
+(4) The provisions of sub- section (1) shall not apply in respect of any sum referred to in section 92(2)(k) received by a unit holder from a business trust.
+(5) Any person responsible for making payment of the income distributed on behalf of a business trust to a unit holder, shall furnish a statement to the unit holder and the prescribed authority, within such time and in such form and
+manner, as may be prescribed, giving the details of the nature of the income paid during the tax year and such other details, as may be prescribed.
+
+=== ITA 2025 s 224: Tax on income of investment fund and its unit holders.
+(1) Irrespective of anything contained in any other provision of this Act and subject to the provisions of this section, where a person, being a unit holder of an investment fund, out of investments made in the investment fund,
+receives any income or any income accrues or arises to him, such income shall be chargeable to income-tax in the same manner as if, it were the income accruing or arising to, or received by, such person, had the investments made by the investment fund been made directly by him.
+(2) Where in any tax year, the net result of computation of total income of the investment fund, without giving effect to the provisions of Schedule V (Table: Sl. No. 1), is a loss under any head of income and such loss cannot be or is not wholly set off against income under any other head of income of the said tax year, then out of such loss, —
+(a) the loss arising to the investment fund as a result of the computation under the head “Profits and gains of business or profession”,
+if any, shall be —
+(i) allowed to be carried forward and it shall be set off by the investment fund as per the provisions of Chapter VII; and
+(ii) ignored for the purposes of sub- section (1);
+(b) the loss other than the loss referred to in clause (a), if any, shall also be ignored for the purposes of sub- section (1), if such loss has arisen in respect of a unit which has not been held by the unit holder for at least twelve months.
+(3) The loss other than the loss under the head “Profits and gains of business or profession”, if any, accumulated at the level of investment fund as on the 31st March, 2019, shall be —
+(a) deemed to be the loss of a unit holder who held the unit on the 31st March, 2019 in respect of the investments made by him in the investment fund, in the same manner as provided in sub- section (1); and
+(b) allowed to be carried forward by such unit holder for the remaining period calculated from the year in which the loss had occurred for the first time taking that year as the first year and shall be set off by him as per the provisions of Chapter VII.
+(4) The loss so deemed under sub- section (3) shall not be available to the investment fund on or after the 1st April, 2019.
+(5) The income paid or credited by the investment fund shall be deemed to be of the same nature and in the same proportion in the hands of the person referred to in sub- section (1), as if it had been received by, or had accrued or arisen to, the investment fund during the tax year subject to the provisions of sub-section (2).
+(6) The total income of the investment fund shall be charged to tax —
+(a) at the rate or rates as specified in the Finance Act of the relevant year, where such fund is a company or a firm; or
+(b) at maximum marginal rate, in any other case.
+(7) The income accruing or arising to, or received by, the investment fund, during a tax year, if not paid or credited to the person referred to in sub- section (1), shall subject to the provisions of sub- section (2), be deemed to have been credited to the account of the said person on the last day of the tax year in the same proportion in which such person would have been entitled to receive the income had it been paid in the tax year.
+(8) Any income, which has been included in total income of the person referred to in sub- section (1) in a tax year, on account of it having accrued or arisen in the said tax year, shall not be included in the total income of such person in the tax year in which such income is actually paid to him by the investment fund.
+(9) The person responsible for crediting or making payment of the income on behalf of an investment fund and the investment fund shall furnish, within such time, as may be prescribed, to the person who is liable to tax in respect of such income and to the prescribed income-tax authority, a statement in the prescribed form and verified in such manner, giving details of the nature of the income paid or credited during the tax year and such other relevant details, as may be pres cribed.
+(10) For the purposes of this section, —
+(a) “investment fund” means any fund established or incorporated in India in the form of a trust or a company or a limited liability partnership or a body corporate which has been granted a certificate of registration as a Category I or a Category II Alternative Investment Fund and is regulated under the —
+(i) Securities and Exchange Board of India (Alternative Investment Funds) Regulations, 2012 made under Securities and
+Exchange Board of India Act, 1992; or
+(ii) International Financial Services Centres Authority (Fund Management) Regulations, 2022 made under the International Financial Services Centres Authority Act, 2019;
+(b) “trust” means a trust established under the Indian Trusts Act, 1882 or under any other law in force; and
+(c) “unit” means beneficial interest of an investor in the investment fund or a scheme of the investment fund and shall include shares or
+partnership interests.
+G. — Special provisions relating to income of shipping companies

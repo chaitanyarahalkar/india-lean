@@ -1,0 +1,88 @@
+import InLaw.Kernel.Basic
+import InLaw.Act.A1897_10.S0
+import InLaw.Act.A1985_82.S0
+import InLaw.Act.A2021_1.S0
+import InLaw.Act.A2023_46.S0
+import InLaw.Act.A2025_20.S0
+
+namespace InLaw.Act.A2025_20.Refs0
+open InLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨InLaw.Act.A2025_20.«2», "1/c", some 5⟩, ⟨InLaw.Act.A2025_20.«8», "3", some 10⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«2», "1/f", some 8⟩, ⟨InLaw.Act.A2025_20.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«2», "1/f", some 8⟩, ⟨InLaw.Act.A2025_20.«11», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«2», "1/h", some 10⟩, ⟨InLaw.Act.A2025_20.«9», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«2», "1/m", some 15⟩, ⟨InLaw.Act.A2025_20.«8», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«3», "1", some 0⟩, ⟨InLaw.Act.A2025_20.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«3», "2", some 2⟩, ⟨InLaw.Act.A2025_20.«3», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«4», "2/i", some 10⟩, ⟨InLaw.Act.A2025_20.«8», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«5», "1", some 0⟩, ⟨InLaw.Act.A2025_20.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«5», "1/c", some 3⟩, ⟨InLaw.Act.A2025_20.«35», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«5», "2", some 6⟩, ⟨InLaw.Act.A2025_20.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«5», "2", some 6⟩, ⟨InLaw.Act.A2025_20.«5», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«5», "3", some 7⟩, ⟨InLaw.Act.A2025_20.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«5», "4", some 8⟩, ⟨InLaw.Act.A2025_20.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«7», "1", some 0⟩, ⟨InLaw.Act.A2025_20.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«8», "3/b", some 12⟩, ⟨InLaw.Act.A1985_82.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«8», "3/c", some 13⟩, ⟨InLaw.Act.A2021_1.«3», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«9», "2/a", some 2⟩, ⟨InLaw.Act.A2025_20.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«9», "2/b", some 3⟩, ⟨InLaw.Act.A2025_20.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«9», "2/e", some 6⟩, ⟨InLaw.Act.A2025_20.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«9», "2/f", some 7⟩, ⟨InLaw.Act.A2025_20.«5», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«9», "2/g", some 8⟩, ⟨InLaw.Act.A2025_20.«6», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«12», "1", some 0⟩, ⟨InLaw.Act.A2025_20.«11», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«12», "2", some 2⟩, ⟨InLaw.Act.A2025_20.«11», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«13», "", none⟩, ⟨InLaw.Act.A2025_20.«11», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«15», "", none⟩, ⟨InLaw.Act.A2025_20.«3», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«15», "", none⟩, ⟨InLaw.Act.A2025_20.«29», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«16», "", none⟩, ⟨InLaw.Act.A2025_20.«5», "4/b", some 10⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«16», "", none⟩, ⟨InLaw.Act.A2025_20.«29», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«17», "", none⟩, ⟨InLaw.Act.A2025_20.«11», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«17», "", none⟩, ⟨InLaw.Act.A2025_20.«29», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«18», "", none⟩, ⟨InLaw.Act.A2025_20.«35», "2", some 11⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«18», "b", some 1⟩, ⟨InLaw.Act.A2025_20.«29», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«19», "", none⟩, ⟨InLaw.Act.A2025_20.«29», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«20», "", none⟩, ⟨InLaw.Act.A2025_20.«29», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«21», "", none⟩, ⟨InLaw.Act.A2025_20.«6», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«22», "", none⟩, ⟨InLaw.Act.A2025_20.«4», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«22», "", none⟩, ⟨InLaw.Act.A2025_20.«11», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«22», "", none⟩, ⟨InLaw.Act.A2025_20.«29», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«23», "", none⟩, ⟨InLaw.Act.A2025_20.«35», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«23», "", none⟩, ⟨InLaw.Act.A2025_20.«29», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«24», "", none⟩, ⟨InLaw.Act.A2025_20.«29», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«26», "2", some 3⟩, ⟨InLaw.Act.A2025_20.«26», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«26», "5", some 6⟩, ⟨InLaw.Act.A2025_20.«26», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«26», "6", some 7⟩, ⟨InLaw.Act.A2025_20.«26», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«27», "", none⟩, ⟨InLaw.Act.A2023_46.«23», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«28», "2", some 2⟩, ⟨InLaw.Act.A2025_20.«28», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«30», "1", some 0⟩, ⟨InLaw.Act.A2025_20.«16», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«30», "1", some 0⟩, ⟨InLaw.Act.A2025_20.«18», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«30», "1", some 0⟩, ⟨InLaw.Act.A2025_20.«21», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«30», "1", some 0⟩, ⟨InLaw.Act.A2025_20.«25», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«30», "2", some 1⟩, ⟨InLaw.Act.A2025_20.«30», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«30», "3", some 2⟩, ⟨InLaw.Act.A2025_20.«30», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«30», "5", some 4⟩, ⟨InLaw.Act.A2025_20.«21», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«30», "5", some 4⟩, ⟨InLaw.Act.A2025_20.«25», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«37», "b", some 1⟩, ⟨InLaw.Act.A2025_20.«11», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/a", some 2⟩, ⟨InLaw.Act.A2025_20.«4», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/b", some 3⟩, ⟨InLaw.Act.A2025_20.«4», "3", some 15⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/c", some 4⟩, ⟨InLaw.Act.A2025_20.«4», "4", some 17⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/d", some 5⟩, ⟨InLaw.Act.A2025_20.«5», "3", some 7⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/e", some 6⟩, ⟨InLaw.Act.A2025_20.«6», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/f", some 7⟩, ⟨InLaw.Act.A2025_20.«8», "2/h", some 9⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/g", some 8⟩, ⟨InLaw.Act.A2025_20.«8», "4", some 19⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/h", some 9⟩, ⟨InLaw.Act.A2025_20.«9», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/i", some 10⟩, ⟨InLaw.Act.A2025_20.«11», "3", some 5⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/j", some 11⟩, ⟨InLaw.Act.A2025_20.«11», "4", some 6⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/k", some 12⟩, ⟨InLaw.Act.A2025_20.«12», "2", some 2⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/l", some 13⟩, ⟨InLaw.Act.A2025_20.«26», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/m", some 14⟩, ⟨InLaw.Act.A2025_20.«26», "3", some 4⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/n", some 15⟩, ⟨InLaw.Act.A2025_20.«30», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/o", some 16⟩, ⟨InLaw.Act.A2025_20.«31», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«39», "2/p", some 17⟩, ⟨InLaw.Act.A2025_20.«35», "2", some 11⟩⟩,
+  ⟨⟨InLaw.Act.A2025_20.«42», "3", some 10⟩, ⟨InLaw.Act.A1897_10.«6», "", none⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end InLaw.Act.A2025_20.Refs0

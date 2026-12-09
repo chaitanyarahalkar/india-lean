@@ -1,0 +1,746 @@
+=== ITA 2025 s 15: Salaries.
+(1) The following income shall be chargeable to income-tax under the head “Salaries”:—
+(a) any salary due from an employer to an assessee in the tax year,
+whether paid or not;
+(b) any salary paid or allowed to him in the tax year by or on behalf of an employer though not due or before it became due to him;
+(c) any arrears of salary paid or allowed to him in the tax year by or
+on behalf of an employer, if not charged to income-tax for any earlier tax year.
+(2) For the purposes of sub- section (1), employer includes former employer.
+(3) If any salary paid in advance is included in the total income of any person for any tax year, it shall not be included again in the total income of such person when the salary bec omes due.
+(4) Any salary, bonus, commission or remuneration, by whatever name called, due to, or received by, a partner of a firm from the firm shall not be regarded as salary for the purposes of this section.
+
+=== ITA 2025 s 16: Income from s alary.
+For the purposes of this Part, “salary” includes—
+(a) wages;
+(b) any annuity or pension;
+(c) any gratuity;
+(d) any fees or commission;
+(e) perquisites;
+(f) profits in lieu of, or in addition to, any salary or wages;
+(g) any advance of salary;
+(h) any payment received by an employee in respect of any period of leave not availed of by him;
+(i) the annual accretion to the balance at the credit of an employee participating in a recognised provident fund, to the extent to which it is chargeable to tax as per paragraph 6 of Part A of Schedule XI;
+(j) the aggregate of all sums that are comprised in the transferred balance as referred to in paragraph 11(2) of Part A of Schedule XI of an employee participating in a recognised provident fund, to the extent to which it is chargeable to tax under sub- paragraphs (4) and (5) thereof;
+(k) the contribution made by the Central Government or any other employer in any tax year, to the account of an employee under a pension scheme referred to in section 124; and
+(l) the contribution made by the Central Government in any tax year,
+to the Agniveer Corpus Fund account of an individual enrolled in the Agnipath Scheme referred to in section 125 .
+
+=== ITA 2025 s 17: Perquisite.
+(1) For the purposes of this Part, “perquisite” includes—
+(a) the value of rent-free accommodation provided to the assessee by his employer computed in such manner as may be prescribed;
+(b) the value of any accommodation, computed in such manner as may be prescribed, provided to the assessee by his employer at a concessional rate which is in excess of rent recoverable from or payable by the assessee;
+(c) the value of any benefit or amenity granted or provided free of cost or at concessional rate in the following cases: —
+(i) by a company to an employee, who is a director thereof or
+who has a substantial interest in the company;
+(ii) by any employer (including a company) to an employee [other than employee referred in sub- clause (i)] whose income under the head “Salaries” by way of monetary payment (from one or more employers) exceeds such amount as may be prescribed;
+(d) the value of any specified security or sweat equity shares allotted or transferred, directly or indirectly, by the current employer, or former employer, free of cost or at concessional rate to the assessee;
+(e) the value of any other benefit or amenity, as may be prescribed;
+(f) any sum paid by the employer in respect of any obligation which,
+but for such payment, would have been payable by the assessee;
+(g) any sum payable by the employer to effect an assurance on the life of the assessee or to effect a contract for an annuity, whether directly or
+through a fund, other than —
+(i) a recognised provident fund; or
+(ii) an approved superannuation fund; or
+(iii) a Deposit-linked Insurance Fund established under —
+(A) section 3G of the Coal Mines Provident Fund and
+Miscellaneous Provisions Act, 1948; or
+(B) section 6C of the Employees’ Provident Funds and
+Miscellaneous Provisions Act, 1952;
+(h) aggregate amount of any contribution, in excess of ₹ 750000 in a tax year, made to the account of the assessee by the employer —
+(i) in a recognised provident fund;
+(ii) in the scheme referred to in section 124 (1); and
+(iii) in an approved superannuation fund;
+(i) the annual accretion by way of interest, dividend or any other amount of similar nature during the tax year to the balance at the credit of the fund or scheme referred to in clause (h), computed in such manner, as may be prescribed (to the extent it relates to the contribution referred to in the said clause in any tax year).
+(2) Nothing in sub- section (1) shall apply to —
+(a) the value of any medical treatment provided to an employee or any member of his family in any hospital maintained by the employer;
+(b) any sum paid by the employer in respect of any expenditure actually incurred by the employee on his medical treatment or treatment of any member of his family —
+(i) in any hospital maintained by the Government, or any local authority, or any other hospital approved by the Government for the purposes of medical treatment of its employees;
+(ii) in respect of the prescribed diseases or ailments, in any hospital approved by the Principal Chief Commissioner or Chief Commissioner having regard to such guidelines as may be issued in this behalf;
+(c) any portion of the premium paid by an employer in relation to an employee, to effect or to keep in force an insurance on the health of such employee under any scheme approved, for the purposes of section 30(c),
+by the —
+(i) Central Government; or
+(ii) Insurance Regulatory and Development Authority established under section 3(1) of the Insurance Regulatory and Development Authority Act, 1999;
+(d) any sum paid by the employer in respect of any premium paid by the employee to effect or to keep in force an insurance on his health or the health of any member of his family under any scheme, approved for the purposes of section 126, by the —
+(i) Central Government; or
+(ii) Insurance Regulatory and Development Authority established under section 3(1) of the Insurance Regulatory and Development Authority Act, 1999;
+(e) any expenditure incurred by the employer for the use of any vehicle for journey by the assessee from his residence to his office or other place of work, or from such office or place to his residence;
+(f) any expenditure incurred by the employer, or any sum paid by the employer in respect of any expenditure actually incurred by the employee, on —
+(i) medical treatment of the employee or any family member of such employee outside India;
+(ii) travel and stay abroad for the employee or any member of the family of such employee for medical treatment;
+(iii) travel and stay abroad of one attendant who accompanies the patient in connection with such treatment.
+(3) For the purposes of sub- section (2)(f), —
+(a) the expenditure on medical treatment and stay abroad shall be excluded from the perquisite only to the extent permitted by the Reserve Bank of India; and
+(b) the expenditure on travel shall be excluded from perquisite only in the case of an employee whose gross total income, as computed before including therein the said expenditure, does not exceed such amount as may be prescribed .
+(4) For the purposes of this section, —
+(a) “fair market value” means the value determined in accordance with the method, as may be prescribed;
+(b) “family”, in relation to an individual, shall have the meaning assigned to it in Schedule III (Note 2);
+(c) “gross total income” shall have the meaning assigned to it in section 122 (10);
+(d) “hospital” includes a dispensary or a clinic or a nursing home;
+(e) “option” means a right but not an obligation, granted to an employee to apply for the specified security or sweat equity shares at a predetermined price;
+(f) “specified security” means the securities as defined in section 2(h) of the Securities Contracts ( Regulation) Act, 1956 and, where employees’ stock option has been granted under any plan or scheme therefor, includes the securities offered under such plan or scheme;
+(g) “sweat equity shares” means equity shares issued by a company to its employees or directors at a discount or for consideration other than cash for providing know-how or making available rights in the nature of intellectual property rights or value additions, by whatever name called;
+(h) the value of any specified security or sweat equity shares shall be the fair market value of the specified security or sweat equity shares, on the date on which the option is exercised by the assessee, as reduced by the amount actually paid by, or recovered from, the assessee in respect of such secur ity or shares.
+
+=== ITA 2025 s 18: Profits in lieu of salary.
+(1) For the purposes of this P art, “profits in lieu of salary” includes,—
+(a) the amount of any compensation due to, or received by, an assessee from his employer or former employer at or in connection with the —
+(i) termination of his employment; or
+(ii) modification of the terms and conditions relating thereto;
+(b) any amount due to, or received, whether in lump sum or otherwise,
+by any assessee from any person —
+(i) before his joining any employment with that person; or
+(ii) after cessation of his employment with that person;
+(c) any payment due to or received by an assessee —
+(i) from an employer or a former employer; or
+(ii) from a provident or other fund, to the extent to which it does not consist of contributions by the assessee or interest on such contributions; or
+(iii) any sum received under a Keyman insurance policy as defined in Schedule II ( Note 1), including the sum allocated by way of bonus on such policy.
+(2) The payment referred in sub- section (1)(c) shall not include any payment referred to in —
+(a) Schedule II (Table: Sl. No. 3);
+(b) Schedule II (Table: Sl. No. 4);
+(c) Schedule II (Table: Sl. No. 8); and
+(d) Schedule III (Table: Sl. No. 11).
+
+=== ITA 2025 s 19: Deductions from salaries.
+(1) The income chargeable under the head “Salaries” shall be computed after making the deductions in respect of sums of the nature mentioned in column B of the following Table, not exceeding the amount as mentioned in column C thereof: —
+Table
+Table: Sl. No. | Nature of sum | Amount of deduction
+Table: A | B | C
+Table: 1. | Sum paid by the assessee as a tax on employment as per article 276(2) of the Constitution, leviable by or under any law. | Entire amount.
+Table: 2. | Standard deduction. | (a) ₹ 75000 or the salary, whichever is less, where income-tax is computed under section 202(1); (b) ₹ 50000 or the salary, whichever is less, in any other case.
+Table: 3. | Death-cum-retirement gratuity received as referred to in sub-section (2)(g). | Entire amount.
+Table: 4. | Payment of retiring gratuity received under the Pension Code or Regulations applicable to the members of the defence services. | Entire amount.
+Table: 5. | Gratuity received under the Payment of Gratuity Act, 1972 (39 of 1972). | Amount received, as restricted to the amount calculated as per the provisions of section 4(2) and (3) of the said Act.
+Table: 6. | Any other gratuity received by an employee— (i) on his retirement; or (ii) on his becoming incapacitated before such retirement; or (iii) on termination of his employment. | Amount being minimum of— (a) actual gratuity received; (b) amount specified by the Central Government, by notification, having regard to the limit applicable in this behalf to the employees of the Central Government; and
+Table: A | B | C
+Table: | | (c) half month’s salary for each completed year of service, calculated as under:— 1 Amount = (A x B) 2 where,— A = average salary for ten months immediately preceding the month when any such event occurs; B = number of such completed years.
+Table: 7. | Payment in commutation of pension received— (a) under the Civil Pensions (Commutation) Rules of the Central Government; or (b) under any similar scheme applicable to— (i) the members of the civil services of the Union or holders of posts connected with defence or of civil posts under the Union, [such members or holders not covered under (a)]; (ii) the members of the all-India services; (iii) the members of the defence services; (iv) the members of the civil services of a State, or the holders of civil posts under a State; or (v) the employees of a local authority or a corporation established by a Central Act or State Act or Provincial Act. | Entire amount.
+Table: 8. | Payment in commutation of pension is received under any scheme from any other employer. | The commuted value shall be determined having regard to the age of the recipient, the state of his health, the rate of interest and officially recognised tables of mortality, and— (a) where the employee has received gratuity, the commuted value of one-third of the pension, which he is normally entitled to receive; and
+Table: 1
+Table: 2
+Table: A | B | C
+Table: | | (b) in any other case, the commuted value of one-half of such pension.
+Table: 9. | Payment in commutation of pension received from a fund as specified in Schedule VII (Table: Sl. No. 3). | Entire amount.
+Table: 10. | Compensation received by a workman at the time of his retrenchment— (a) under the Industrial Disputes Act, 1947 (14 of 1947); or (b) under any other Act or rules, orders or notifications issued thereunder; or (c) under any standing orders; or (d) under any award, contract of service or otherwise. | Minimum of— (a) compensation received; (b) amount calculated as per provisions of section 25F(b) of the Industrial Disputes Act, 1947 (14 of 1947); (c) such amount, not being less than ₹50000, as may be notified by the Central Government.
+Table: 11. | In case of compensation referred to in Sl. No. 10, where such compensation received is in accordance with any scheme which the Central Government may approve in this behalf, having regard to— (a) the need for extending special protection to the workmen in the undertaking to which such scheme applies; and (b) other relevant circumstances. | Compensation received.
+Table: 12. | Amount received or receivable on voluntary retirement or termination of service under a scheme or schemes of voluntary retirement, by an employee as referred to in sub-section (2)(h). | Minimum of— (a) compensation received; and (b) ₹ 500000.
+Table: 13. | Payment received by an employee of the Central Government or a State Government as the cash equivalent of the leave salary in respect of the period of earned leave at his credit at the time of his retirement whether on superannuation or otherwise. | Entire amount.
+Table: A | B | C
+Table: 14. | Payment of the nature referred against serial number 13 received by an employee who is not a Central Government or State Government employee. | Amount being minimum of— (a) the cash equivalent of the leave salary in respect of the period of earned leave at his credit at the time of his retirement, whether on superannuation or otherwise (entitlement of earned leave shall not exceed thirty days for every year of actual service); (b) amount “A”, where,— A =10×B; B = average monthly salary for the ten months immediately preceding his retirement whether on superannuation or otherwise; (c) amount as the Central Government may, by notification, specify in this behalf having regard to the limit applicable in this behalf to the employees of that Government; and (d) actual payment received.
+(2) For the purposes of the Table referred to in sub- section (1), —
+(a) in respect of the entries against serial number 6 thereof, if gratuity or gratuities was or were received from one or more than one employer in the same tax year (whether or not any gratuity or gratuities was or were received in any earlier tax year), the aggregate amount of deduction shall not exceed —
+where, —
+A = the limit specified by the Central Government, by notification; and
+B = the aggregate amount of gratuity or gratuities which was or
+were received in any one or more earlier tax years and allowed as an exemption or a deduction (whether whole or part) from the total income of any such tax year or years;
+(b) in respect of the entries against serial numbers 6 and 14 thereof,
+“ Salary ” includes dearness allowance, if the terms of employment so provide, but excludes all other allowances and perquisites;
+(c) in respect of the entries against serial numbers 10 and 11 thereof,
+the following amounts shall be deemed to be compensation received at the time of retrenchment: —
+(i) compensation received by a workman at the time of the closing down of the undertaking in which he is employed;
+(ii) compensation received by a workman, at the time of the transfer (whether by agreement or by operation of law) of the ownership or management of the undertaking in which he is employed,
+from the employer in relation to that undertaking to a new employer, if —
+(A) the service of the workman has been interrupted by such transfer; or
+(B) the terms and conditions of service applicable to the workman after such transfer are in any way less favourable to the workman than those applicable to him immediately before such transfer; or
+(C) the new employer is, under the terms of such transfer or otherwise, legally not liable to pay to the workman, in the event of his retrenchment or compensation on the basis that his service has been continuous and has not been interrupted by such transfer;
+(d) in respect of the entries against serial numbers 10 and 11 thereof,
+the expressions “ employer ” and “ workman ” shall have the same meanings as respectively assigned to them in the Industrial Disputes Act, 1947;
+(e) the provisions of the entries against serial number 12 thereof shall be subject to the following conditions: —
+(i) the applicable schemes of the said companies or authorities or
+societies or Universities or the institutes referred to in clauses (h) (vii) and (x), governing the payment of such amount are made as per such guidelines (including , inter alia , criteria of economic viability) as may be issued in this behalf;
+(ii) where deduction has been allowed to an employee in respect of the said item for any tax year, no deduction thereunder shall be allowed to him in relation to any other tax year; and
+(iii) where any relief under section 157 has been allowed to an assessee for any tax year in respect of any amount referred to in the said item, such amount shall not be allowed as a deduction from the compensation received or receivable in any tax year;
+(f) in respect of the entries against serial number 14 thereof, if any payment on account of cash equivalent of leave salary is received from one or more than one employer in the same tax year (whether or not any such payment or payments was or were received in any earlier tax year), the aggregate amount of deduction shall not exceed —
+where, —
+A = the limit specified by the Central Government, by notification; and
+B = the aggregate amount of payment or payments which was received in any one or more earlier tax years and allowed as an exemption or a deduction (whether whole or part) from total income of any such tax year or years;
+(g) the death- cum -retirement gratuity referred to in sub-section (1) (Table: Sl. No. 3) shall be as —
+(A) received under the revised pension rules of the Central Government, or the Central Civil Services (Pension) Rules, 2021; or
+(B) received under any similar scheme applicable —
+(i) to the members of the civil services of the Union or
+holders of posts connected with defence or of civil posts under the Union (such members or holders being persons not governed by the said rules);
+(ii) to the members of the all-India services;
+(iii) to the members of the civil services of a State or
+holders of civil posts under a State; or
+(iv) to the employees of a local authority;
+(h) the schemes of voluntary retirement or termination of service as referred to in sub-section (1) (Table: Sl. No. 12) shall be for the employees of —
+(i) a public sector company (under a scheme of voluntary separation); or
+(ii) any other company; or
+(iii) an authority established under a Central Act or State Act or
+Provincial Act; or
+(iv) a local authority; or
+(v) a co-operative society; or
+(vi) a University established or incorporated by or under a Central Act or State Act or Provincial Act and an institution declared to be a University under section 3 of the University Grants Commission Act, 1956; or
+(vii) an Indian Institute of Technology within the meaning of section 3(g) of the Institutes of Technology Act, 1961; or
+(viii) the Central or any State Government; or
+(ix) an institution, having importance throughout India or in any State or States, as the Central Government may, by notification,
+specify in this behalf; or
+(x) such institute of management, as the Central Government may, by notification, specify in this behalf.
+C. — Income from house property
+
+=== ITA 2025 s 20: Income from house property.
+(1) The annual value of property consisting of any buildings or lands appurtenant thereto, owned by the assessee shall be chargeable to income-tax under the head “Income from house property”.
+(2) The provisions of sub- section (1) shall not apply to such portions of the property, as the assessee may occupy for his business or profession, the profits of which are chargeable to income- tax.
+
+=== ITA 2025 s 21: Determination of annual value.
+(1) For the purposes of section 20, the annual value of any property shall be deemed to be the higher of the following: —
+(a) the sum for which it might reasonably be expected to let from year to year; or
+(b) the actual rent received or receivable by the owner, if the property or any part of it is let.
+(2) If the property or any part of it is let and was vacant for the whole or any part of the tax year and owing to such vacancy the actual rent received or receivable by the owner in respect thereof is less than the sum referred to in sub- section (1)(a), the annual value of such property shall be deemed to be the amount so received or receivable .
+(3) The annual value of the property shall be reduced by the taxes (inc luding service taxes) levied by a local authority in respect of such property, actually paid during the tax year by the owner, irrespective of when such taxes became payable.
+(4) The rent which cannot be realised by the owner shall not be included in computing the actual rent received or receivable, subject to the rules as may be made in this behalf.
+(5) Where a property is held as stock-in-trade and is not let wholly or partly at any time during the tax year, the annual value of such property or part thereof shall be nil for two years from the end of the financial year in which the certificate for completion of construction is obtained from the competent authority.
+(6) The annual value of the property consisting of a house or any part thereof shall be taken as nil , if the owner occupies it for his own residence or cannot actually occupy it due to any reason.
+(7) The provisions of sub- section (6) —
+(a) shall apply only in respect of two of such houses as specified by the assessee in this behalf;
+(b) shall not apply, if the house or any part thereof is actually let during any time of the tax year, or if the owner derives any other benefit from it.
+
+=== ITA 2025 s 22: Deductions from income from house property.
+(1) The income under the head “Income from house property” shall be computed after making the following deductions: —
+(a) 30% of the annual value as determined under section 21;
+(b) where the property has been acquired, constructed, repaired,
+renewed or reconstructed with borrowed capital, the amount of any interest payable on such capital;
+(c) where the capital referred to in clause (b) is borrowed during any period prior to the tax year in which the property has been acquired or
+constructed, the amount of any interest payable for the said prior period in five equal instalments for the said tax year and for each of the four immediately succeeding tax years.
+(2) In case of property or properties referred to in section 21(6), the aggregate amount of deduction under sub- section (1)(b) shall not exceed —
+(a) ₹ 200000, subject to the following conditions: —
+(i) the property has been acquired or constructed with borrowed capital and such acquisition or construction is completed within five years from the end of tax year in which capital was borrowed;
+(ii) the assessee furnishes a certificate from the person to whom interest is payable on such capital; and
+(b) ₹ 30000 in any other case.
+(3) The deduction under section 22(1)(c) shall be computed after reducing the interest referred to in the said section by any amount already allowed as a deduction under any other provisions of this Act.
+(4) The certificate referred to in sub- section (2) shall specify —
+(a) the amount of interest payable on capital borrowed; and
+(b) the interest payable on any new loan, where subsequent to the capital borrowed, the assessee has taken any such loan for repayment of whole or any part of such capital.
+(5) The aggregate of the amounts of deduction under sub- section (2) in respect of properties of the nature referred to in section 21(6) shall not exceed ₹ 200000 .
+(6) Any interest chargeable under this Act which is payable outside India shall not be allowed as a deduction under this section, if —
+(a) tax has not been paid or deducted on such interest under Chapter XIX-B; and
+(b) in respect of such interest, there is no agent in India as per section 306 .
+
+=== ITA 2025 s 23: and unrealised rent received subsequently.
+(1) The amount of arrears of rent received by an assessee from a tenant, or the unrealised rent realised subsequently from a tenant, shall be deemed to be the income from house property in respect of the tax year in which such rent is received or realised.
+(2) The amount deemed to be income from house property under sub- section (1) shall be included in the total income of the assessee under the head “Income from house property”, whether the assessee is the owner of the property or not in that tax year.
+(3) A sum equal to 30% of the arrears of rent or the unrealised rent referred to in sub- section (1) shall be allowed as deduction.
+
+=== ITA 2025 s 24: by co- owners.
+(1) For property co-owned with definite and ascertainable share, the co-owners shall not be assessed as an association of persons and their income computed separately under this Part as per their respective share shall be included in their total income.
+(2) The relief available under section 21(6) shall be provided as if each co- owner is individually entitled to the said relief.
+
+=== ITA 2025 s 25: Interpretation.
+For the purposes of sections 20 to 24, the “owner” in relation to a property or any part thereof shall include —
+(a) an individual who transfers without adequate consideration, any property to the spouse (except under an agreement to live apart), or to a minor child (other than a married daughter);
+(b) the holder of an impartible estate, and he shall be deemed to be an individual owner in respect of all the properties comprised in the estate;
+(c) a member of a co-operative society, company or other association of persons to whom a building or part thereof is allotted or leased under a house building scheme of the society, company or association;
+(d) a person who is allowed to take or retain possession of any building or part thereof in part performance of a contract of the nature referred to in section 53A of the Transfer of Property Act, 1882;
+(e) a person who acquires any rights (e xcluding any rights by way of a lease from month to month or for a period not exceeding one year) in or with respect to any building or its part —
+(i) by virtue of transfer of such property by way of sale or
+exchange or original or extendible lease for a term of not less than twelve years; or
+(ii) accruing or arising from any transaction (whether by way of becoming a member of, or acquiring shares in, a co-operative society, company or other association of persons or by way of any agreement or any arrangement of whatever nature), not being a transaction by way of sale, exchange or lease which has the effect of enabling the enjoyment of such property.
+D. — Profits and gains of business or profession
+
+=== ITA 2025 s 190: Determination of tax where total income includes income on which no tax is payable.
+Where there is included in the total income of an assessee any income on which no income-tax is payable under the provisions of this Act, the assessee shall be entitled to a deduction, from income-tax with which he is chargeable on his total income, of an amount equal to the income-tax calculated at the average rate of income-tax on the amount on which no income- tax is payable.
+
+=== ITA 2025 s 191: \ Tax on accumulated balance of recognised provident fund.
+Where the accumulated balance due to an employee participating in a recognised provident fund is included in his total income, owing to the provisions of paragraph 8 of Part A of Schedule XI not being applicable, the Assessing Officer shall calculate the total of the various sums of tax as per the provisions of paragraph 9 thereof.
+
+=== ITA 2025 s 192: Tax in case of block assessment of search cases.
+(1) Irrespective of anything contained in any other provisions of this Act, the total undisclosed income of the block period, determined under section 294 shall be chargeable to tax at the rate of 60%.
+(2) The tax chargeable under sub- section (1) shall be increased by a surcharge, if any, levied by any Central Act.
+
+=== ITA 2025 s 193: Tax on income from Global Depository Receipts purchased in foreign currency or capital gains arising from their transfer.
+(1) Where the total income of an assessee, being an individual, who is a resident and an employee of an Indian company engaged in specified knowledge based industry or service or an employee of its subsidiary engaged in specified knowledge based industry or service (hereafter in this section referred to as the resident employee), includes income specified in column B of the Table below, the income-tax payable shall be the aggregate of income-tax computed at the rate specified in the column C applied on the corresponding income specified in c olumn B.
+Table
+Table: Sl. No. | Income | Rate of Income-tax payable
+Table: A | B | C
+Table: 1. | Income from dividend on Global Depository Receipts of an Indian company engaged in specified knowledge based industry or service, issued as per such Employees’ Stock Option Scheme as the Central Government may, by notification, specify in this behalf and purchased by him in foreign currency. | 10%
+Table: 2. | Income from long-term capital gains arising from the transfer of Global Depository Receipts referred to in serial number 1. | 12.5%
+Table: 3. | Total income as reduced by income referred to in serial numbers 1 and 2. | Rates in force.
+(2) Where the gross total income of the resident employee —
+(a) consists only of income by way of dividends in respect of Global Depository Receipts referred to in sub- section (1) (Table: Sl. No. 1) , no deduction shall be allowed to him under any other provision of this Act;
+(b) includes any income referred to in sub- section (1) (Table: Sl. No. 1 or 2), —
+(i) the gross total income shall be reduced by such income; and
+(ii) the deduction under any provision of this Act shall be allowed as if the gross total income as so reduced were the gross total income of the assessee.
+(3) The section 72(6) shall not apply for computation of long-term capital gains arising out of the transfer of long-term capital asset, being Global Depository Receipts referred to in sub- section (1) (Table: Sl. No. 2 ) .
+(4) For the purposes of this section, —
+(a) “ Global Depository Receipts ” means any instrument in the form of a depository receipt or certif icate (by whatever name called) created by the Overseas Depository Bank outside India or in an International Financial Services Centre and issued to investors against the issue of, —
+(i) ordinary shares of issuing company, being a company listed on a recognised stock exchange in India; or
+(ii) foreign currency convertible bonds of issuing company; or
+(iii) ordinary shares of issuing company, being a company incorporated outside India, if such depository receipt or certificate is listed and traded on any International Financial Services Centre;
+(b) “ information technology service ” means any service which results from the use of any information technology software over a system of information technology products for realising value addition;
+(c) “ information technology software ” means any representation of instructions, data, sound or image, including source code and object code,
+recorded in a machine readable form and capable of being manipulated or
+providing inter-activity to a user, by means of an automatic data processing machine falling under heading information technology products but does not include non-information technology products;
+(d) “Overseas Depository Bank” means a bank authorised by the issuing company to issue Global Depository Receipts against issue of Foreign Currency Convertible Bonds or ordinary shares of the issuing company;
+(e) “ specified knowledge based industry or service ” means —
+(i) information technology software; or
+(ii) information technology service; or
+(iii) entertainment service; or
+(iv) pharmaceutical industry; or
+(v) bio-technology industry; or
+(vi) any other industry or service, as specified by the Central Government, by notification;
+(f) “ subsidiary ” shall have the same meaning as assigned to it in section 2(87) of the Companies Act, 2013 and includes subsidiary incorporated outside India.
+
+=== ITA 2025 s 194: Tax on certain incomes.
+(1) Irrespective of anything contained in any other provision of this Act, where the total income of an assessee as mentioned in column B of the Table below, includes income of the nature specified in column C of the said Table, the income-tax payable by such assessee, for a tax year, shall be the aggregate of —
+(a) income-tax calculated on income mentioned in column C, at the rate mentioned in column D, subject to the conditions specified in column E; and
+(b) income-tax with which the assessee would have been chargeable had his total income been reduced by income mentioned in column C thereof.
+Table
+Table: Sl.No. | Assessee | Income | Rate of tax | Conditions
+Table: A | B | C | D | E
+Table: 1. | Any person. | Winnings (other than from any online game) from— (a) lottery; or (b) crossword puzzle; or (c) race including horse race (not being income from the activity of owning and maintaining race horses); or (d) card game and other game of any sort; or (e) gambling or betting of any form or nature. | 30% | Nil.
+Table: 2. | A person, resident in India and who is a patentee (herein referred to as an eligible assessee). | Royalty in respect of a patent developed and registered in India. | 10% | (a) No deduction in respect of any expenditure or allowance shall be allowed to the eligible assessee under any provision of this Act in computing his income referred to in column C; (b) an option for taxation of income by way of royalty in respect of a patent developed and registered in India is exercised in the prescribed manner, on or before the due date specified under section 263(1) for furnishing the return of income for the relevant tax year; (c) where an option is exercised under clause (b) and the eligible assessee.
+Table: A | B | C | D | E
+Table: | | | | does not offer its income for taxation as per the provisions of columns C and D for any of the five tax years, succeeding such tax year, then such assessee shall not be eligible to claim the benefit of the provisions of columns C and D for five tax years subsequent to the tax year in which such income has not been offered to tax as per such provisions.
+Table: 3. | Any person. | Income by way of transfer of carbon credits. | 10% | No deduction in respect of any expenditure or allowance shall be allowed to the assessee under any provision of this Act in computing his income referred to column C.
+Table: 4. | Any person. | Any income from the transfer of any virtual digital asset. | 30% | (a) No deduction in respect of any expenditure (other than cost of acquisition, if any) or allowance or set off of any loss shall be allowed to the assessee under any provision of this Act in computing the income referred to in column C; and (b) no set off of loss from transfer of the virtual digital asset computed herein shall be allowed against income computed under any provision of this Act to the assessee and such loss shall not be allowed to be carried forward to succeeding tax years.
+Table: A | B | C | D | E
+Table: 5. | Any person. | Any income by way of net winnings from any online game, computed in the manner, as may be prescribed. | 30% | Nil.
+Table: 6. | Any person. | Any profits and gains from life insurance business. | 12.5% | Nil.
+(2) For the purposes of this section, —
+(a) “carbon credit”, in respect of one unit, means reduction of one tonne of carbon dioxide emissions or emissions of its equivalent gases which is validated by the United Nations Framework on Climate Change and which can be traded in market at its prevailing market price;
+(b) “computer resource” shall have the same meaning as assigned to it in section 2(1)(k) of the Information Technology Act, 2000;
+(c) “developed” means at least 75% of the expenditure incurred in India by the eligible assessee for any invention in respect of which patent is granted under the Patents Act, 1970 (herein referred to as the Patents Act);
+(d) “horse race” shall have the meaning assigned to it in section 94(6);
+(e) “internet” means the combination of computer facilities and
+electromagnetic transmission media including related equipment and
+software, comprising the interconnected worldwide network of computer networks that transmits information based on a protocol for controlling such transmission;
+(f) “invention” shall have t he same meaning as assigned to it in section 2(1)(j) of the Patents Act;
+(g) “lump sum” includes an advance payment on account of such royalties which is not returnable;
+(h) “online game” means a game that is offered on the internet and is accessible by a user through a computer resource including any telecommunication device;
+(i) “patent” shall have the same meaning as assigned to it in section 2(1)(m) of the Patents Act;
+(j) “patented article” and “patented process” s hall have the same meanings as respectively assigned to them in section 2(1)(o) of the Patents Act;
+(k) “patentee” means the person, being the true and first inventor of the invention, whose name is entered in the patent register as the patentee, as per the Patents Act, and includes every such person, being the true and first inventor of the invention, where more than one person is registered as patentee under that Act in respect of that patent;
+(l) “royalty”, in respect of a patent, means consideration (including any lump sum consideration but excluding any consideration which would be the income of the recipient chargeable under the head “Capital gains” or
+consideration for sale of product manufactured with the use of patented process or the patented article for commercial use) for the —
+(i) transfer of all or any rights (including the granting of a licence) in respect of a patent; or
+(ii) imparting of any information concerning the working of, or the use of, a patent; or
+(iii) use of any patent; or
+(iv) rendering of any services in connection with the activities referred to in sub- clauses (i) to (iii);
+(m) “true and first inventor” shall have the same meaning as assigned to it in section 2(1)(y) of the Patents Act; and
+(n) for the purposes of sub- section (1) (Table: Sl. No. 4) , the term “transfer” as de fined in section 2(109), shall apply to any virtual digital asset,
+whether capital asset or not.
+
+=== ITA 2025 s 195: Tax on income referred to in sections 102 to 106.
+(1) Where the total income of an assessee —
+(a) includes any income referred to in section 102 or 103 or 104 or 105 or 106 and reflected in the return of income furnished under section 263; or
+(b) determined by the Assessing Officer includes any income referred to in any of the said section 102 or 103 or 104 or 105 or 106, if such income is not covered under clause (a), the income-tax payable shall be the aggregate of —
+(i) income- tax calculated on the income referred to in clauses (a) and
+(b), at the rate of 60%; and
+(ii) income-tax with which the assessee would have been chargeable had his total income been reduced by i ncome referred to in clause (i).
+(2) Irrespective of anything contained in this Act, no deduction in respect of any expenditure or allowance or set off of any loss shall be allowed to the assessee under any provision of this Act in computing his income referred to in sub- section (1) (a) and (b) .
+B. — Special provisions relating to tax on capital gains
+
+=== ITA 2025 s 196: Tax on short- term capital gains in certain cases.
+(1) Where the total income of an assessee includes any income chargeable under the head “Capital gains”, arising from the transfer o f a short-term capital asset —
+(a) being an equity share in a company or a unit of an equity oriented fund or a unit of a business trust; and
+(b) the transaction of sale of such equity share or unit is chargeable to securities transaction tax under Chapter VII of the Finance (No. 2) Act, 2004, then, the tax payable by the assessee on the total income, subject to the provisions of sub- section (2), shall be the aggregate of —
+(i) income-tax calculated on such short-term capital gains at the rate of 20%;
+(ii) income-tax payable on the balance amount of the total income as if such balance amount were the total income of the assessee.
+(2) In the case of an individual or a Hindu undivided family, being a resident, where the total income, as reduced by short-term capital gains computed under sub- section (1), is below the maximum amount which is not chargeable to income-tax, then, —
+(a) such short-term capital gains shall be reduced by the amount by which the total income as so reduced falls short of the maximum amount which is not chargeable to income-tax; and
+(b) the tax on the balance of such short-term capital gains shall be computed at the rate as applicable in sub- section (1) (i) .
+(3) The provisions of sub- section (1) (b) shall not apply to a transaction undertaken on a recognised stock exchange located in any International Financial Services Centre and where the consideration for such transaction is paid or payable in foreign currency.
+(4) Where the gross total income of an assessee includes any short-term capital gains referred to in sub- section (1), the deduction under Chapter VIII shall be allowed from the gross total income as reduced by such capital gains.
+(5) For the purposes of this section, the expression “equity oriented fund” shall have the meaning assigned to it in section 198.
+
+=== ITA 2025 s 197: Tax on long-term capital gains.
+(1) Where the total income of an assessee includes any income arising from the transfer of a long-term capital asset which is chargeable under the head “Capital gains”, the tax payab le by the assessee on the total income, subject to sub- sections (2), (3) and (4), shall be the aggregate of —
+(a) income-tax payable on the total income as reduced by such long-term capital gains, had the total income, as so reduced, been his total income; and
+(b) income-tax calculated on such long-term capital gains at the rate of 12.5%.
+(2) In the case of an individual or a Hindu undivided family, being a resident, where the total income as reduced by long-term capital gains computed under sub- section (1) is below the maximum amount which is not chargeable to income-tax, then, —
+(a) such long-term capital gains shall be reduced by the amount by which the total income as so reduced falls short of the maximum amount which is not chargeable to income-tax; and
+(b) the tax on the balance of such long-term capital gains shall be computed at the rate as referred in sub-sec tion (1).
+(3) In the case of an individual or a Hindu undivided family, being a resident, in the case of transfer of a long-term capital asset, being land or building, or both, which was acquired before the 23rd July, 2024, the excess income-tax computed as per the following formula shall be ignored: —
+E = A — B where —
+E = excess income-tax to be ignored;
+A = income-tax computed under sub- section (1) (b);
+B = income-tax computed under sub- section (1) (b) taking the rate as 20% and the capital gains is computed by taking the cost of acquisition as “ indexed cost of acquisition ” and the cost of improvement as “ indexed cost of improvement ” .
+(4) In the case of an assessee being a non- resident (not being a comp any) or a foreign company, the long term capital gains arising from the transfer of a capital asset, being unlisted securities or shares of a company not being a company in which the public are substantially interested, shall be computed without giving effect to the provisions under section 72(6).
+(5) Where the gross total income of an assessee includes any income arising from the transfer of a long-term capital asset, the gross total income shall be reduced by such income and the deduction under Chapter VIII shall be allowed as if the gross total income as so reduced were the gross total income of the assessee.
+(6) For the purposes of this section, —
+(a) “securities” shall have the same meaning as assigned to it in section 2(h) of the Securities Contracts (Regulation) Act, 1956;
+(b) “listed securities” means the securities which are listed on any recognised stock exchange in India;
+(c) “unlisted securities” means securities other than listed securities ;
+(d) “indexed cost of acquisition” and “indexed cost of improvement” shall have the meanings respectively assigned to them in section 72 .
+
+=== ITA 2025 s 198: Tax on long- term capital gains in certain cases.
+(1) Irrespective of anything contained in section 197, the tax payable by an assessee on his total income shall be determined as per the provisions of sub- section (2), if —
+(a) the total income includes any income chargeable under the head “Capital gains”;
+(b) the capital gains arise from the transfer of a long-term capital asset being an equity share in a company or a unit of an equity oriented fund or a unit of a business trust;
+(c) securities transaction tax under Chapter VII of the Finance (No. 2) Act, 2004 has —
+(i) in a case where the long-term capital asset is in the nature of an equity share in a company, been paid on acquisition and transfer of such capital asset; or
+(ii) in a case where the long-term capital asset is in the nature of a unit of an equity oriented fund or a unit of a business trust, been paid on transfer of such capital asset.
+(2) The tax payable by the assessee on the total income referred to in sub- section (1) shall be the aggregate of —
+(a) income-tax calculated on such long-term capital gains exceeding ₹ 125000 at the rate of 12.5%; and
+(b) income-tax payable on the total income as reduced by long-term capital gains referred to in sub- section (1) as if the total income so reduced were the total income of the assessee.
+(3) In the case of an individual or a Hindu undivided family, being a resident, where the total income as reduced by long-term capital gains computed under sub- section (1) is below the maximum amount which is not chargeable to income-tax, then, —
+(a) such long-term capital gains shall be reduced by the amount by which the total income as so reduced falls short of the maximum amount which is not chargeable to income-tax; and
+(b) the tax on the balance of such long-term capital gains shall be computed at the rate as referred to in sub- section (2).
+(4) The condition specified in sub- section (1)(c) shall not apply to a transfer undertaken on a recognised stock exchange located in any International Financial Services Centre and where the consideration for such transfer is received or receivable in foreign currency.
+(5) The Central Government may, by notification, specify the nature of acquisition in respect of which the provisions of sub- section (1)(c)(i) shall not apply.
+(6) Where the gross total income of an assessee includes any long-term capital gains referred to in sub- section (1), the deduction under Chapter VIII shall be allowed from the gross total income as reduced by such capital gains.
+(7) Where the total income of an assessee includes any long-term capital gains referred to in sub- section (1), the rebate under section 156 shall be allowed from the income-tax on the total income as reduced by tax payable on such capital gains.
+(8) For the purposes of this section, the expression “equity oriented fund” means a fund set up under a scheme of a mutual fund specified in Schedule VII (Table: Sl. No. 20 or 21) or under a scheme of an insurance company comprising unit linked insurance policies to which exemption in Schedule II (Table: Sl. No. 2) does not apply and —
+(i) in a case where the fund invests in the units of another fund which is traded on a recognised stock exchange, —
+(A) a minimum of 90% of the total proceeds of such fund is invested in the units of such other fund; and
+(B) such other fund also invests a minimum of 90% of its total proceeds in the equity shares of domestic companies listed on a recognised stock exchange; and
+(ii) in any other case, a minimum of 65% of the total proceeds of such fund is invested in the equity shares of domestic companies listed on a recognised stock exchange, and, for the purposes of this clause, —
+(I) the percentage of equity shareholding or unit held in respect of the fund, shall be computed with reference to the annual average of the monthly averages of the opening and closing figures;
+(II) in case of a scheme of an insurance company comprising unit linked insurance policies to which exemption in Schedule II (Table: Sl. No. 2) does not apply, the minimum requirement of 90% or
+65%, as the case may be, is required to be satisfied throughout the term of such insurance policy.
+C. — New tax regime
+
+=== ITA 2025 s 199: Tax on income of certain manufacturing domestic companies.
+(1) Irrespective of anything contained in this Act, but subject to the provisions of Parts A, B, E and this Part ( other than sections 200 and 201) of this Chapter, the income-tax payable in respect of the total income of a person, being a domestic company, for any tax year, shall, at the option of such person, be computed at the rate of 25% subject to the following conditions: —
+(a) the company has been set-up and registered on or after the 1st March, 2016;
+(b) the company is not engaged in any business other than the business of manufacture or production of any article or thing and research in relation to, or distribution of, such article or thing manufactured or produced by it; and
+(c) the total income of the company has been computed, —
+(i) without any deduction under —
+(A) section 45(2) or 47 (1)(b); or
+(B) Chapter VIII-C, other than the provisions of section 146; or
+(C) sections specified in section 205(1) (a) to (g);
+(ii) without set off of any loss carried forward from any earlier tax year, if such loss is attributable to any of the deductions referred to in sub- clause (i) .
+(2) The loss referred to in sub- section (1)(c)(ii) shall be deemed to have been given full effect to and no further deduction for such loss shall be allowed for any subsequent year.
+(3) The provisions of this section shall not apply unless an option is exercised by the person in the manner as may be prescribed on or before the due date specified under section 263 (1) for furnishing the first of the returns of income which such person is required to furnish and such option once exercised, shall apply to subsequent tax years.
+(4) Once the option under sub- section (3) has been exercised for any tax year, it cannot be subsequently withdrawn for the same or any other tax year, except where the person exercises option under section 200 .
+
+=== ITA 2025 s 200: Tax on income of certain domestic companies.
+(1) Irrespective of anything contained in this Act but subject to the provisions of Parts A, B, E and this Part ( other than sections 199 and 201) of this Chapter, the income-tax payable for a tax year shall be at the rate of 22%, at the option of a person being a domestic company, in respect of the total income of such person computed in the following manner: —
+(a) without any deduction under —
+(i) section 45 (2) or 47(1) (b); or
+(ii) Chapter VIII other than provisions of section 146 or 148; or
+(iii) sections specified in section 205(1) (a) to (g);
+(b) without set off of any loss carried forward or depreciation from any earlier tax year, if such loss or depreciation is attributable to any of the deductions referred to in clause (a);
+(c) without set off of any loss or allowance for unabsorbed depreciation deemed so under section 116, if such loss or depreciation is attributable to any of the deductions referred to in clause (a) .
+(2) Where the person fails to satisfy the requirements contained in sub- section (1) in any tax year, the option shall become invalid in respect of the said tax year and subsequent years and other provisions of the Act shall apply, as if the option had not been exercised for such tax year and for subsequent years.
+(3) The loss and depreciation referred to in sub- section (1) (b) and (c) shall be deemed to have been given full effect to and no further deduction for such loss or depreciation shall be allowed for any subsequent year.
+(4) In case of a person, having a Unit in the International Financial Services Centre, which has exercised option under sub- section (5), the requirements contained in sub- section (1) shall be modified to the extent that the deduction as referred to in section 147 shall be available to such Unit subject to fulfilment of the conditions contained in that section.
+(5) The provisions of this section shall not apply unless the option is exercised by the person in such manner as may be prescribed on or before the due date specified under section 263 (1) for furnishing the return of income and such option once exercised, shall apply to subsequent tax years.
+(6) Once the option under this section has been exercised for any tax year, it shall not be subsequently withdrawn for the same or any other tax year.
+(7) In case of a person, being a domestic company, where the option exercised by it under section 201, has been rendered invalid due to violation of the conditions contained in section 205(2)(b) or (c) or (d), such person may ex ercise the option under this section.
+
+=== ITA 2025 s 201: Tax on income of new manufacturing domestic companies.
+(1) Irrespective of anything contained in this Act, but subject to the provisions of Parts A, B, E and this Part ( other than sections 199 and 200) of this Chapter, the income-tax payable in respect of the total income of an assessee, being a domestic company, specified in column B of the Table below, shall, at the option of such assessee, be computed at the rates specified in column C, if the conditions contained in column D thereof are fulfilled.
+Table
+Table: Sl. No. | Assessee | Total income and rate of tax | Conditions
+Table: A | B | C | D
+Table: 1. | A domestic company engaged in business of manufacture or production of any article or thing. | (a) 15% on the total income other than the income mentioned in clauses (b), (c) and (d); (b) 22% (without any deduction or allowance in respect of any expenditure or allowance) on such income,— (i) which has neither been derived from nor is incidental to manufacturing or production of an article or thing; and | Such domestic company— (a) exercises the option in the manner provided in sub-section (2); (b) has been set-up and registered on or after the 1st October, 2019; (c) has commenced manufacturing or production of an article or thing on or before the 31st March, 2024;
+Table: A | B | C | D
+Table: | | (ii) in respect of which no specific rate of tax has been provided separately under Parts A, B, E and this Part of this Chapter; (c) 22% on short-term capital gains derived from transfer of a capital asset on which no depreciation is allowable under this Act; (d) 30% on the income deemed so under section 205(4). | (d) the total income of which is computed as per the provisions of sub-section (3); and (e) fulfils all the conditions provided in sub-section (5) of this section and section 205(2).
+(2) The option under this section shall be exercised by the assessee in the manner prescribed subject to the following conditions: —
+(a) it shall be exercised on or before the due date specified under section 263 (1) for furnishing first of the returns of income for any tax year;
+(b) such option, once exercised, shall apply to subsequent tax years;
+(c) once the option has been exercised for any tax year, it shall not be subsequently withdrawn for the same or any other tax year; and
+(d) where the assessee fails to fulfil the conditions contained in sub- section (1) (Table: Sl. No. 1.D) in any tax year, —
+(i) the option shall become invalid in respect of such tax year and
+subsequent tax years; and
+(ii) the other provisions of this Act shall apply, as if the option had not been exercised for that tax year and subsequent tax years.
+(3) For the purposes of sub- section (1), the total income of the assessee shall be computed, —
+(a) without any deduction under —
+(i) section 45 (2) or 47(1) (b); or
+(ii) Chapter VIII other than section 146 or 148; or
+(iii) sections specified in 205(1) (a) to (g);
+(b) without set off of any loss or allowance for unabsorbed depreciation deemed so under section 116, if such loss or depreciation is attributable to any of the deductions referred to in clause (a) .
+(4) While computing the income of the assessee, the loss and depreciation, or both, as specified in sub- section (3) (b) shall be deemed to have been given full effect to and no further deduction for such loss or depreciation, or both, shall be allowed for any subsequent year.
+(5) In case of an amalgamation, option under this section shall remain valid in case of the amalgamated company only and if the conditions contained in sub- section (1) (Table: Sl. No. 1.D) are continued to be fulfilled by such company.
+
+=== ITA 2025 s 202: New tax regime for individuals, Hindu undivided family and others.
+(1) Irrespective of anything contained in this Act other than Chapter XVII-B but subject to Parts A, B, E and this Part of this Chapter, the income-tax payable by a person, being —
+(a) an individual; or
+(b) a Hindu undivided family; or
+(c) an association of persons (other than a co -operative society); or
+(d) a body of individuals, whether incorporated or not; or
+(e) an artificial juridical person referred to in section 2(77)(g), in respect of the total income for a tax year, shall, unless the person exercises the option in the manner provided under sub- section (4), be computed at the rate of tax given in the following Table: —
+Table
+Table: Sl. No. | Total income | Rate of tax
+Table: A | B | C
+Table: 1. | Upto ₹400000 | Nil
+Table: 2. | From ₹400001 to ₹800000 | 5%
+Table: 3. | From ₹800001 to ₹1200000 | 10%
+Table: 4. | From ₹1200001 to ₹1600000 | 15%
+Table: 5. | From ₹1600001 to ₹2000000 | 20%
+Table: 6. | From ₹2000001 to ₹2400000 | 25%
+Table: 7. | Above ₹2400000 | 30%
+(2) For the purposes of sub- section (1), the total income of the assessee shall be computed —
+(a) without any exemption or deduction under —
+(i) Schedule III (Table: Sl. No. 5 or 6 or 7 or 8 or 11 or 17);
+(ii) Schedule III (Table: Sl. No. 12 or 13) (other than those as may be prescribed for this purpose);
+(iii) section 144;
+(iv) section 19(1) (Table: Sl. No. 1);
+(v) section 22(1)(b), in respect of properties referred to in section 21(6);
+(vi) section 33(8);
+(vii) section 48;
+(viii) section 49;
+(ix) section 45(3)(a) or (b) or (c);
+(x) section 46;
+(xi) section 47(1)(a); and
+(xii) Chapter VIII other than the provisions of sections 124(1) and
+124(2), or 125(2) or 146; and
+(b) without set off of —
+(i) any loss carried forward or depreciation from any earlier tax year, if such loss or depreciation is attributable to any of the deductions referred to in clause (a); or
+(ii) any loss under the head “Income from house property” with any other head of income; and
+(c) without any exemption or deduction for allowances or perquisite,
+called by any name, provided under any other law in force.
+(3) The loss and depreciation referred to in sub- section (2) (b) shall be deemed to have been given full effect to and no further deduction for such loss or depreciation shall be allowed for any subsequent year.
+(4) Nothing contained in sub- section (1) shall apply to a person, where an option is exercised by such person under this section, in such manner as may be prescribed, for any tax year, and such option is exercised, —
+(a) in case of a person having income from business or profession, —
+(i) on or before the due date specified under section 263(1) for furnishing the returns of income for such tax year;
+(ii) such option, once exercised, shall apply to subsequent tax years;
+(iii) such option, once exercised, may be withdrawn only once for a tax year other than the tax year for which it was exercised; and
+(iv) after such withdrawal, the person shall never be eligible to exercise the option under this sub-section, except where such person ceases to have any income from business or profession, and in such a case the option under clause (b) shall be available;
+(b) in case of a person not having income from business or profession,
+along with the return of income to be furnished under section 263(1) for the tax year.
+(5) In case of a person, having a Unit in the International Financial Services Centre, the provisions of sub- section (2) shall be modified to the extent that deduction under section 147 shall be available to such Unit subject to fulfilment of the conditions contained in that section.
+
+=== ITA 2025 s 203: Tax on income of certain resident co- operative societies.
+(1) Irrespective of anything contained in this Act but subject to the provisions of Part A, B, E and this Part ( other than section 204) of this Chapter, the income-tax payable for a tax year shall be at the rate of 22%, at the option of a person being a co-operative society resident in India, in respect of the total income of such person computed in the following manner: —
+(a) without any deduction under —
+(i) Chapter VIII other than the provisions of section 146; or
+(ii) sections specified in section 205(1) (a) to (g);
+(b) without set off of any loss carried forward or depreciation from any earlier tax year, if such loss or depreciation is attributable to any of the deductions referred to in clause (a) .
+(2) Where a person fails to satisfy the requirements contained in sub- section (1) in any tax year, the option shall become invalid in respect of the said tax year and subsequent tax years and other provisions of the Act shall apply, as if the option had not been exercised for such tax year and for subsequent tax years.
+(3) The loss an d depreciation referred to in clause (b) of sub- section (1) shall be deemed to have been given full effect to and no further deduction for such loss or depreciation shall be allowed for any subsequent tax year.
+(4) In case of a person, having a Unit in the International Financial Services Centre, which has exercised option under sub- section (5), the requirements contained in sub- section (1) shall be modified to the extent that the deduction under section 147 shall be available to such Unit subject to fulfilment of the conditions contained in the said section.
+(5) The provisions of this section shall not apply unless the option is exercised by the person in the prescribed manner on or before the due date specified under section 263(1) for furnishing the return of income and such option once exercised shall apply to subsequent tax years.
+(6) Once the option under this section has been exercised for any tax year, it shall not be subsequently withdrawn for the same or any other tax year.
+
+=== ITA 2025 s 204: Tax on income of certain new manufacturing co-operative societies.
+(1) Irrespective of anything contained in this Act but subject to the provisions of Part A, B, E and this Part ( other than section 203) of this Chapter, the income-tax payable in respect of the total income of an assessee, being a co-operative society, resident in India, engaged in the business of manufacture or production of any article or thing, shall at the option of such assessee, be computed at the rates specified in column A of the said Table, if the conditions contained in column B thereof are fulfilled.
+Table
+Table: Total income and rate of tax | Conditions
+Table: A | B
+Table: (a) 15% on the total income other than the income mentioned in clauses (b), (c) and (d); (b) 22% (without any deduction or allowance in respect of any expenditure or allowance) on such income,— (i) which has neither been derived from nor is incidental to manufacturing or production of an article or thing; and (ii) in respect of which no specific rate of tax has been provided separately under this Part; (c) 22% on short-term capital gains derived from transfer of a capital asset on which no depreciation is allowable under this Act; (d) 30% on the income deemed so under section 205 (4). | Such co-operative society— (a) exercises the option in the manner provided in sub-section (2); (b) has been set-up and registered on or after the 1st April, 2023; (c) has commenced manufacturing or production of an article or thing on or before the 31st March, 2024; (d) the total income of which is computed as per the provisions of sub-section (3); and (e) fulfils all the conditions provided in section 205(2).
+(2) The option under this section shall be exercised by the assessee in the manner as may be prescribed subject to the following conditions: —
+(a) it shall be exercised on or before the due date specified under section 263(1) for furnishing the first of the returns of income for any tax year; and
+(b) such option, once exercised, shall apply to subsequent tax years;
+(c) once the option has been exercised for any tax year, it shall not be subsequently withdrawn for the same or any other tax year;
+(d) where the assessee fails to fulfil the conditions contained in sub- section (1) (Table: Sl. No. 1. B) in any tax year, —
+(i) the option shall become invalid in respect of such tax year and
+subsequent tax years; and
+(ii) the other provisions of this Act shall apply, as if the option had not been exercised for that tax year and subsequent tax years.
+(3) For the purposes of sub- section (1), the total income of the assessee shall be computed, —
+(a) without any deduction under —
+(i) Chapter VIII other than the provisions of section 146; or
+(ii) sections specified in 205(1) (a) to (g);
+(b) without set off of any loss carried forward or depreciation from earlier tax year, if such loss or depreciation is attributable to any of the deductions referred to in clause (a) .
+(4) While computing the income of the assessee, the loss and depreciation, or both, as specified in sub- section (3) (b) shall be deemed to have been given full effect to and no further deduction for such loss or depreciation, or both, shall be allowed for any subsequent year.
+
+=== ITA 2025 s 205: Conditions for tax on income of certain companies and co-operative societies.
+(1) For the purposes of sections 199 (1)(c)(i)(C), 200(1)(a)(iii),
+201 (3)(a)(iii), 203 (1)(a)(ii) and 204 (3)(a)(ii), the total income shall be computed without any deduction or exemption, under the following provisions: —
+(a) section 33(8);
+(b) s ection 45(3)(a) or (b) or (c);
+(c) section 46;
+(d) section 47(1)(a);
+(e) section 48;
+(f) section 49; and
+(g) section 144 .
+(2) For the purposes of section 201 or 204, the following conditions shall apply to the assessee: —
+(a) its business is not formed by splitting up, or the reconstruction, of a business already in existence, unless it is formed as a result of the re-establishment, reconstruction or revival of the business of any such undertaking as is referred to in section 140(4) in the circumstances and within the period specified in the said section;
+(b) it does not use any machinery or plant, previously used for any purpose, other than —
+(i) permitted machinery or plant used outside India;
+(ii) machinery or plant or any part thereof previously used for any purpose and the total value of such machinery or plant or any part thereof put to use by the assessee does not exceed 20% of the total value of the machinery or plant used by such assessee;
+(c) in case of a domestic company, it does not use any building previously used as a hotel or a convention centre, in respect of which deduction under section 80-ID of the Income-tax Act, 1961 has been claimed and allowed;
+(d) it is not engaged in any business other than the business of manufacture or production of any article or thing and research in relation to,
+or distribution of, such article or thing manufactured or produced by it, and, if any difficulty arises in fulfilling any of the conditio ns contained in clause (b) or (c) or (d), the Board may, with the previous approval of the Central Government, issue guidelines for the purpose of removing the difficulty and to promote manufacturing or production of article or thing using new plant and ma chinery.
+(3) Every guideline issued by the Board under sub- section (2) shall be laid before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both houses agree in making any modification in such guideline or both Houses agree that the guideline, should not be issued, the guideline shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that guideline.
+(4) For the purposes of sections 201 and 204, —
+(a) where it appears to the Assessing Officer that, owing to the close connection between the person to which the said section applies and any other person, or for any other reason, the course of business between them is so arranged that the business transacted between them produces to the assessee more than the ordinary profits which might be expected to arise in such business, then the Assessing Officer shall, in computing the profits and gains of such business for the purposes of this section, take profits as may be reasonably deemed to have been derived therefrom, and where the said arrangement involves a specified domestic transaction referred to in section 164, profits from such transaction shall be determined having regard to the arm ’ s length price as defined in section 173 (a); and
+(b) the amount, being profits in excess of the profits determined by the Assessing Officer under clause (a), shall be deemed to be the income of the person and shall be chargeable at the rates specified in section 201(1) [Table: Sl. No. 1. C (d)] or 204 (1) [Table: Sl. No. 1. A (d)] , as the case may be.
+(5) For the purposes of this Part, —
+(a) the business of manufacture or production of any article or thing shall include the business of generation of electricity but shall not include business of —
+(i) development of computer software in any form or in any media; or
+(ii) mining; or
+(iii) conversion of marble blocks or similar items into slabs; or
+(iv) bottling of gas into cylinder; or
+(v) printing of books or production of cinematograph film; or
+(vi) any other business as may be notified by the Central Government in this behalf; and
+(b) the expressions, —
+(i) “hotel” and “convention centre” shall have the meanings respectively assigned to them in clause (b) and clause (a) of section 80- ID(6) of the Income-tax Act, 1961;
+(ii) “permitted machinery and plant used outside India” means the machinery or plant, which was previously used outside India by any other person, if the following conditions are fulfilled: —
+(A) such machinery or plant was not, at any time previous to the date of the installation, used in India;
+(B) such machinery or plant is imported into India from any country outside India; and
+(C) no deduction on account of depreciation in respect of such machinery or plant has been allowed or
+is allowable under the provisions of this Act in computing the total income of any person for any period before the date of installation of machinery or plant by the person;
+(iii) “unabsorbed depreciation” shall have the meaning assigned to it in section 116(13)(e); and
+(iv) “Unit” shall have the same meaning as assigned to it in section 2(zc) of the Special Economic Zones Act, 2005 .
+D . — Special provisions relating to minimum alternate tax and alternate minimum tax
+
+=== ITA 2025 s 206: Special provision for minimum alternate tax and alternate minimum tax.
+(1) (a) Irrespective of anything contained in any other provision of this Act, where in the case of an assessee being a company, the income-tax payable on the total income as computed under this Act for a tax year is less than the minimum alternate tax payable for such tax year, then —
+(i) the book profit shall be deemed to be the total income of that assessee for such tax year; and
+(ii) the assessee shall be liable to pay income-tax equal to the minimum alternate tax.
+(b) For the purposes of clause (a), the expressions “minimum alternate tax” means the amount of tax computed on the book profit —
+(i) in case of a company being a unit located in an International Financial Services Centre and deriving its income solely in con vertible foreign exchange, at the rate of 9%;
+(ii) in case of any other company, at a rate of 15% .
+(c) For the purposes of this section, “ book profit ” means the profit as shown in the statement of profit and loss for the relevant tax year prepared as per clause (f), as increased by —
+(i) income-tax paid or payable and the provision therefor, if any such amount is debited to the statement of profit and loss, where income-tax shall include —
+(A) any interest charged under this Act;
+(B) surcharge, if any, as levied under the Central Acts;
+(C) Education Cess on income-tax, if any, as levied under the Central Acts; and
+(D) Secondary and Higher Education Cess on income-tax, if any,
+as levied under the Central Acts;
+(ii) the amounts carried to any reserves, called by any name, if any such amount is debited to the statement of profit and loss;
+(iii) the amount or amounts set aside to provisions made for meeting liabilities, other than ascertained liabilities, if any such amount is debited to the statement of profit and loss;
+(iv) the amount by way of provision for losses of subsidiary companies,
+if any such amount is debited to the statement of profit and loss;
+(v) dividends paid or proposed, if any such amount is debited to the statement of profit and loss;
+(vi) expenditure relatable to any income to which provisions of section 11 apply or any expenditure out of regular income of a registered non-profit organisation referred in section 335, if any such amount is debited to the statement of profit and loss;
+(vii) depreciation, if any such amount is debited to the statement of profit and loss;
+(viii) deferred tax and the provision therefor, if any such amount is debited to the statement of profit and loss;
+(ix) the amount or amounts set aside as provision for diminution in the value of any asset, if any such amount is debited to the statement of profit and
+loss;
+(x) the amount standing in revaluation reserve relating to revalued asset on the retirement or disposal of such asset, if any such amount is not credited to the statement of profit and loss, and as reduced by —
+(xi) The amount withdrawn from any reserve or provision (excluding a reserve created before the 1st April, 1997 otherwise than by way of a debit to the statement of profit and loss), where, —
+(A) any such amount is credited to the statement of profit and loss;
+and
+(B) the book profit of such year has been increased by those reserves or provisions out of which the said amount was withdrawn;
+(xii) income to which any of the provisions of section 11 apply or any regular income of a registered non-profit organisation referred in section 335,
+if any such amount is credited to the statement of profit and loss;
+(xiii) depreciation debited to the statement of profit and loss excluding the depreciation on account of revaluation of assets;
+(xiv) the amount withdrawn from revaluation reserve and credited to the statement of profit and loss, to the extent it does not exceed depreciation on account of revaluation of assets referred to in sub- clause (xiii);
+(xv) deferred tax, if any such amount is credited to the statement of profit and loss;
+(xvi) loss brought forward (excluding depreciation) or unabsorbed depreciation, whichever is less, as per books of account, except, where either of such amount is nil, in case of a company other than the company referred to in clause (d)(vi) and (vii), and as further adjusted by the amounts referred to in clause (d).
+(d) While computing the book profit under this section, the following amounts shall be further adjusted: —
+(i) in case of a company being a member of association of persons or
+body of individuals having income being share of the assessee in the income of an association of persons or body of individuals, on which no income-tax is payable as per the provisions of section 310, then —
+(A) the amount or amounts of expenditure relatable to such income if debited to the statement of profit and loss, is to be added; and
+(B) the amount being income if credited to the statement of profit and loss, is to be reduced;
+(ii) in case of a foreign company having income accruing or arising from —
+(A) capital gains arising on transactions in securities; or
+(B) the interest, dividend, royalty or fees for technical services chargeable to tax at the rate or rates specified in Chapter XIII,
+and the income-tax payable thereon as per the provisions of this Act, other than the provisions of this Part, is at a rate less than the rate specified in clause (b), then —
+(I) the amount or amounts of expenditure relatable to such income if debited to the statement of profit and loss, is to be added; and
+(II) the amount being income if credited to the statement of profit and loss, is to be reduced;
+(iii) In case of a company, which has transferred any capital asset, being share of a special purpose vehicle to a business trust, —
+(I) the following amounts, if debited to the statement of profit and
+loss, are to be added: —
+(A) the amount representing the notional loss on transfer of such capital asset, to a business trust in exchange of units allotted by the trust referred to in section 70(1)(zi); or
+(B) the amount representing the notional loss resulting from any change in carrying amount of the said units; or
+(C) the loss on transfer of units referred to in section 70(1)(zi);
+(II) the following amounts, if credited to the statement of profit and
+loss, are to be reduced: —
+(A) the amount representing the notional gain on transfer of such capital asset, to a business trust in exchange of units allotted by the trust referred to in secti on 70(1)(zi); or
+(B) the amount representing the notional gain resulting from any change in carrying amount of the said units; or
+(C) the gain on transfer of units referred to in section 70(1)(zi);
+(iv) in case of a company that has transferred units referred to in section 70(1)(zi) and, where the gain or loss on such transfer has been computed by taking into account —
+(A) the cost of the shares exchanged with units referred to in section 70(1)(zi); or
+(B) the carrying amount of the shares at the time of exchange, if such shares are carried at a value other than the cost through statement of profit and loss,
+then, the gain on transfer of such units is to be added, and the loss on transfer of such units is to be reduced;
+(v) in case of a company whose total income includes income by way of royalty in respect of a patent which is chargeable to tax under section 194(1) —
+(A) the amount or amounts of expenditure relatable to such royalty income, if any such amount is debited to the statement of profit and loss,
+is to be added; and
+(B) the income by way of such royalty, is to be reduced;
+(vi) in case of a company, where the Tribunal, on an application moved by the Central Government under section 241 of the Companies Act, 2013 has after suspension of the Board of Directors of such company has nominated new directors under section 242 of the said Act, the aggregate amount of unabsorbed depreciation and loss (excluding depreciation) brought forward of such company and its subsidiary and the subsidiary of such subsidiary, is to be reduced;
+(vii) in case of a company against whom corporate insolvency resolution process has been admitted by the Adjudicating Authority under section 7 or 9 or 10 of the Insolvency and Bankruptcy Code, 2016, the aggregate amount of unabsorbed depreciation and loss (excluding depreciation) brought for ward, is to be reduced;
+(viii) in case of a company being a sick industrial company under section 17(1) of the Sick Industrial Companies (Special Provisions) Act,1985,
+as it stood immediately before its repeal by the Sick Industrial Companies (Special Provisions) Repeal Act, 2003, the profits for the period commencing from the tax year in which such company has become a sick industrial company and ending with the tax year during which the entire net worth of such company be comes equal to or exceeds the accumulated losses, is to be reduced.
+(ix) in case of a company, whose financial statements are drawn up in compliance with the Indian Accounting Standards specified in Annexure to the Companies (Indian Accounting Standards) R ules, 2015 made under the Companies Act, 2013, the amounts mentioned in column A of the Table below shall be added and the amounts mentioned in column B of the said Table below are to be reduced:
+Table
+Table: Amounts (to be added) | Amounts (to be reduced)
+Table: (A) | (B)
+Table: (1) Amounts credited to the statement of profit and loss as referred in clause (e)(i). | (1) Amounts debited to the statement of profit and loss as referred in clause (e)(i).
+Table: (2) The amounts or aggregate of the amounts debited to the statement of profit and loss on distribution as referred in clause (e)(ii). | (2) The amounts or aggregate of the amounts credited to the statement of profit and loss on distribution as referred in clause (e)(ii).
+Table: (3) Amount being one-fifth of the transition amount in the year of convergence and each of the following four tax years. | (3) Amount being one-fifth of the transition amount in the year of convergence and each of the following four tax years.
+Table: (4) The amount or the aggregate of the amounts referred to in clause (e)(iii), if such amount is not decreased. | (4) The amount or the aggregate of the amounts referred to in clause (e)(iii), if such amount is not increased.
+Table: (5) The amount or the aggregate of the amounts referred to in clause (e)(iv), if such amount is not decreased. | (5) The amount or the aggregate of the amounts referred to in clause (e)(iv), if such amount is not increased.
+(e) For the purposes of the Table in clause (d)(ix), —
+(i) the amount referred to in columns A and B of serial number 1 of the said Table shall be the other comprehensive income in the statement of profit and loss under the head “Items that will not be re- classified to profit or loss”,
+excluding —
+(A) revaluation surplus for assets as per the Indian Accounting Standards 16 and Indian Accounting Standards 38; or
+(B) gains or losses from investments in equity instruments designated at fair value through other comprehensive income as per the Indian Accounting Standards 109,
+and the amount or the aggregate of the amounts referred to in sub- clause (i)(A) and (B) for the tax year or any of the preceding tax years, and relatable to such investment or asset, in the tax year in which the said investment or asset is retired, disposed, realised or otherwise transferred;
+(ii) the distribution referred to in columns A and B of serial number 2 of the said Table shall be the distribution of non-cash assets to shareholders in a demerger as per Appendix A of the Indian Accounting Standards 10;
+(iii) the amount referred to in columns A and B of serial number 4 of the said Table shall be the amount which is relatable to the asset or investment referred to in clause (t)(vi)(B) to (E) for the tax year in which such asset or
+investment is retired, disposed, realised or otherwise transferred;
+(iv) the amount referred to in columns A and B of serial number 5 of the said Table shall be the transition amount which is relatable to the foreign operations referred to in clause (t)(vi)(F) for the tax year in which such foreign operation is disposed or otherwise transferred.
+(f) For the purposes of book profit under clause (c), every company shall prepare its statement of profit and loss for the relevant tax year in the following manner: —
+(i) in case of an insurance or banking company, or a company engaged in the generation or supply of electricity, or any other class of company for which a form of financial statement has been specified under the enactment governing such class of company, as per the provisions of such enactment;
+(ii) in all other cases, as per the provisions of Schedule III to the Companies Act, 2013.
+(g) While preparing the annual accounts including statement of profit and loss by the company, the —
+(i) accounting policies;
+(ii) accounting standards adopted for preparing such accounts including statement of profit and loss; and
+(iii) method and rates adopted for calculating the depreciation, shall be the same as have been adopted for the purpose of preparing such accounts including statement of profit and loss and laid before the company at its annual general meeting as per the provisions of section 129 of the Companies Act, 2013, or correspond to the accounting policies, accounting standards and the method and rates for calculating the depreciation which have been adopted for preparing such accounts including statement of profit and loss for, such financial year or part of such financial year falling within the relevant tax year, where the company has adopted or adopts the financial year which is different from the tax year under this Act.
+(h) In the case of a resulting company, where the property and the liabilities of the undertaking or undertakings being received by it are recorded at values different from the values appearing in the books of account of the demerged company immediately before the demerger, any change in such value shall be ignored for the purpose of computation of book profit of the resulting company under this sub- section.
+(i) In the case of an assessee being a company, where —
+(i) there is an increase in book profit of the tax year due to income of past year or years included in the book profit on account of —
+(A) an advance pricing agreement entered into by the assessee under section 168; or
+(B) a secondary adjustment required to be made under section 170;
+and
+(ii) the assessee has not utilised the credit of tax paid under this sub-section in any subsequent tax year under clauses (m), (n), (o) and (p), the Assessing Officer shall, on an application made to him in this behalf by the assessee, —
+(I) recompute the book profit of the past year or years and tax payable under this sub-section, if any, by the assessee during the tax year in such manner, as may be prescribed; and
+(II) the provisions of section 287 shall, so far as may be, apply and the period of four years specified in sub- sections (7) and (8) of that section shall be reckoned from the end of the tax year in which the said application is received by the Assessing Officer.
+(j) Irrespective of anything contained in any other provisions of this Act, no interest shall be payable to an assessee on the refund arising on account of clause (i).
+(k) Nothing contained in clause (a) shall affect the determination of the amounts, in relation to the relevant tax year, to be carried forward to the subsequent year or years under the provisions of section 33(11) or 111 or 112(1) or 113 or 115.
+(l) The provisions of this sub-section shall not be applicable to any assessee, being a foreign company, where —
+(i) the assessee is a resident of a country or a specified territory with which India has an agreement referred to in section 159(1) or the Central Government has adopted any agreement under section 159(2) and the assessee does not have a permanent establishment in India as per the provisions of such agreement; or
+(ii) the assessee is a resident of a country with which India does not have an agreement of the nature referred to in sub-clause (i) and the assessee is not required to seek registration under any law for the time being in force relating to companies; or
+(iii) the total income of the assessee comprises solely of profits and gains from business referred to in section 61(2) (Table: Sl. Nos. 1, 3, 4 and 5), and
+such income has been offered to tax at the rates specified in the respective sections.
+(m) Where any tax is paid under clause (a) by an assessee, then, credit shall be allowed to him of an amount in excess of such minimum alternate tax over the tax payable by such assessee on his total income computed as per the other provisions of this Act for that tax year.
+(n) While allowing credit under clause (m), —
+(i) no interest shall be payable on the tax credit so allowed; and
+(ii) where tax credit in respect of any income-tax paid in any country or
+specified territory outside India, under section 159(1) or (2), allowed against the minimum alternate tax exceeds such tax credit admissible against the tax payable by the assessee on its income as per the other provisions of this Act,
+then, while computing the credit under clause (m), such excess amount shall be ignored.
+(o)(i) The tax credit determined under clause (m) shall be carried forward, and —
+(A) set off in a year, when tax payable on the total income computed as per the provisions of this Act exceeds the minimum alternate tax; and
+(B) such set off in respect of brought forward tax credit shall be allowed for any tax year to the extent of the difference between the tax on his total income and the minimum alternate tax for that tax year;
+(ii) such carry forward of tax credit shall not be allowed beyond the fifteenth tax year immediately succeeding the tax year in which the tax credit becomes allowable under clause (m);
+(p) Where as a result of any order passed under this Act, tax payable under this Act is decreased or increased, as the case may be, tax credit allowed under clause (m) shall also be decreased or increased accordingly .
+(q) The provisions of this section shall not apply to a person, —
+(i) being a company having income accruing or arising from life insurance business referred to in section 194(1) (Table: Sl. No. 6); or
+(ii) who has exercised the option under section 200(5) or section 201(2) .
+(r) In case of conversion of a private company or unlisted public company into a limited liability partnership under the Limited Liability Partnership Act, 2008, the provisions of clauses (m) to (p) shall not apply to the successor limited liability partnership .
+(s) Every company to which this section applies, shall furnish a report in the prescribed form from an accountant, certifying that the book profit in its case has been computed as per the provisions of this section —
+(i) before the specified date referred to in section 63; or
+(ii) along with the return of income furnished in response to a notice under section 268(1) .
+(t) For the purposes of this sub-section, —
+(i) “Adjudicating Authority” shall have the same meaning as assigned to it in section 5 (1) of the Insolvency and Bankruptcy Code, 2016;
+(ii) “convergence date” means the first day of the first Indian Accounting Standards reporting period as defined in the Indian Accounting Standards 101;
+(iii) “net worth” shall have the meaning assigned to it in section 3(1) (ga) of the Sick Industrial Companies (Special Provisions) Act, 1985, as it stood immediately before its repeal by the Sick Industrial Companies (Special Provisions) Repeal Act, 2003;
+(iv) “private company” and “unlisted public company” shall have the meanings respectively assigned to them in the Limited Liability Partnership Act, 2008;
+(v) “securities” shall have the same meaning as assigned to it in section 2(h) of the Securities Contracts (Regulation) Act, 1956;
+(vi) “transition amount” means the amou nt or the aggregate of the amounts adjusted in the other equity (excluding capital reserve and
+securities premium reserve) on the convergence date, but not including the following: —
+(A) amount or aggregate of the amounts adjusted in the other comprehensive income on the convergence date which shall be subsequently re-classified to the profit or loss;
+(B) revaluation surplus for assets as per the Indian Accounting Standards 16 and Indian Accounting Standards 38 adjusted on the convergence date;
+(C) gains or losses from investments in equity instruments designated at fair value through other comprehensive income as per the Indian Accounting Standards 109 adjusted on the convergence date;
+(D) adjustments relating to items of property, plant and equipment and intangible assets recorded at fair value as deemed cost as per paragraphs D5 and D7 of the Indian Accounting Standards 101 on the convergence date;
+(E) adjustments relating to investments in subsidiaries, joint ventures and associates recorded at fair value as deemed cost as per paragraph D15 of the Indian Accounting Standards 101 on the convergence date; and
+(F) adjustments relating to cumulative translation differences of a foreign operation as per paragraph D13 of the Indian Accounting Standards 101 on the convergence date;
+(vii) “Tribunal” shall have the same meaning as assigned to it in section 2(90) of the Companies Act, 2013;
+(viii) “Unit” means a unit established in an International Financial Services Centre;
+(ix) “year of convergence” means the tax year within which the convergence date falls; and
+(x) a company shall be a subsidiary of another company, if such other company holds more than half in the nominal value of equity share capital of the company.
+(2) (a) Irrespective of anything contained in this Act, where the regular income-tax payable for a tax year by a person, other than a company, is less than the alternate minimum tax payable for such tax year, then, —
+(i) the adjusted total income shall be deemed to be the total income of that person for such tax year and
+(ii) he shall be liable to pay income-tax equal to the alternate minimum tax.
+(b) For the purposes of this sub-section, —
+(i) “adjusted total income” shall be the total income before giving effect to clause (a), as increased by deductions claimed, if any, under —
+(I) any section (other than section 149) included in Chapter VIII -C;
+(II) section 46 as reduced by depreciation allowable as per the provisions of section 33, as if no deduction was allowed in respect of the assets on which the deduction under that section is claimed.
+(ii) “alternate minimum tax” means the amount of tax compute d on adjusted total income, —
+(I) in case of an assessee being a unit located in an International Financial Services Centre and deriving its income solely in convertible foreign exchange, at the rate of 9%;
+(II) in case of an assessee being a co-operative society, at the rate of 15%;
+(III) in any other case, at a rate of 18.5%;
+(iii) “regular income - tax” means the income -tax payable for a previous year by a person on his total income in accordance with the provisions of this Act other than the provisions of this sub-section;
+(iv) “Unit” means a unit established in an International Financial Services Centre.
+(c) The provisions of this sub-section shall apply to a person who has claimed any deduction under any section (other than section 149) included in Chapter VIII- C or section 46.
+(d) The provisions of this sub-section shall not apply to —
+(i) a person, who has exercised the option under section 203(5) or
+section 204(2);
+(ii) a person, whose income-tax payable in respect of the total income of such person is computed under section 202(1);
+(iii) an individual or a Hindu undivided family or an association of persons or a body of individuals, whether incorporated or not, or an artificial juridical person referred to in section 2(77)(g), if the adjusted total income of such person does not exceed twenty lakh rupees; or
+(iv) any specified fund referred to in Schedule VI (Note 1).
+(e) Where any tax is paid under clause (a) by an assessee, then, credit shall be allowed to him of an amount which shall be the excess of alternate minimum tax over the regular income tax payable of that year.
+(f) While allowing credit under clause (e), —
+(i) no interest shall be payable on the tax credit so allowed; and
+(ii) where tax credit in respect of any income-tax paid in any country or specified territory outside India, under section 159(1) or (2), allowed against the alternate minimum tax payable exceeds such tax credit admissible against the regular income-tax payable by the assessee, then, while computing the credit under clause (e), such excess amount shall be ignored.
+(g) Tax credit determined under clause (e) shall be carried forward and —
+(i) set off in a year, when the regular income tax exceeds the alternate minimum tax; and
+(ii) such set off in respect of brought forward tax credit shall be allowed for any tax year to the extent of the excess of regular income tax over the alternate minimum tax for that tax year, and such carry forward shall not be allowed beyond the fifteenth tax year immediately succeeding the tax year in which the tax credit becomes allowable under clause (e).
+(h) Where as a result of any order passed under this Act, tax payable under this Act is reduced or increased, tax credit allowed under clause (e) shall also be reduced or increased accordingly.
+(i) Irrespective of anything contained in clause (c) or clause (d), the credit for tax paid under clause (a) shall be allowed in accordance with the provisions of clauses (e), (f), (g) and (h).
+(j) Every person to which this sub-section applies, shall furnish a report in the prescribed form from an accountant, certifying that the adjusted total income and alternate minimum tax in its case have been computed as per the provisions of this sub- section before the specified date referred to in section 63.
+(3) Save as otherwise provided in this section, all other provisions of this Act shall apply to every assessee mentioned in this section .
+E. — Special provisions relating to non-residents and foreign companies

@@ -1,0 +1,435 @@
+=== ITA 2025 s 96: Transfer of income without transfer of assets.
+All income arising to any person by virtue of a transfer, —
+(a) whether revocable or not, and whether effected before or after the commencement of this Act; and
+(b) where there is no transfer of assets from which such income arises,
+shall be chargeable to income-tax as the income of the transferor and shall be included in his total income.
+
+=== ITA 2025 s 97: Chargeability of income in transfer of assets.
+(1) All income arising to any person by virtue of a revocable transfer of assets shall be chargeable to income-tax as income of the transferor and shall be included in his total income.
+(2) The provisions of sub- section (1) shall not apply, —
+(a) where a transfer is by way of trust which is not revocable during the lifetime of the beneficiary and in case of any other transfer, is not revocable during the lifetime of the transferee; and
+(b) the transferor does not derive any direct or indirect benefit from such income in cases referred to in clause (a).
+(3) Irrespective of the provisions of sub- section (2), all income arising to any person by virtue of such transfer shall be chargeable to income-tax as income of the transferor as and when the power to revoke such transfer arises, and shall then be included in his total income .
+
+=== ITA 2025 s 98: “Transfer” and “revocable transfer” defined.
+For the purposes of sections 96 and 97, and this section, —
+(a) “transfer” includes any settlement, trust, covenant, agreement or
+arrangement;
+(b) a transfer shall be deemed to be revocable, if —
+(i) it contains any provision for the direct or indirect re-transfer of the whole or any part of the income or assets to the transferor; or
+(ii) it, in any way, gives the transferor a right to re-assume power directly or indirectly over the whole or any part of the income or assets.
+
+=== ITA 2025 s 99: Income of individual to include income of spouse, minor child, etc.
+(1) The total income of any individual, for a tax year, shall include the income arising directly or indirectly, —
+(a) to the spouse of such individual, —
+(i) by way of salary, commission, fees or any other form of remuneration, whether in cash or kind, from a concern in which such individual has a substantial interest but shall not include income solely attributable to the application of technical or professional knowledge,
+experience and technical or professional qualification of the spouse;
+(ii) from assets transferred directly or indirectly to him or her by such individual otherwise than for adequate consideration or in connection with an agreement to live apart , subject to the provisions of section 25(a);
+(b) to the son’s wife of such individual from assets transferred directly or indirectly on or after the 1st June, 1973, to her by such individual,
+otherwise than for adequate consideration;
+(c) to the minor child of the such individual, but shall not include income accruing or arising —
+(i) on account of work done by such child; or
+(ii) from activities where his skill, talent, specialised knowledge or experience is applied; or
+(iii) where such minor child is suffering from disability of the nature specified in section 154;
+(d) to any person or association of persons from assets transferred directly or indirectly, otherwise than for adequate consideration to the person or
+association of persons by such individual, to the extent to which the income from such assets is for the immediate or deferred benefit of his or her spouse or his son’s wife, as the case may be, other than the assets transferred before 1st June 1973, to the extent to which the income from such assets is for the immediate or deferred benefit of his son ’ s wife.
+(2) If the asset transferred under sub- section (1)(a) (i) or (b) is invested by the spouse or son’s wife, in any business or in the nature of capital contributed as a partner in a firm, or, as the case may be, for being admitted to the benefits of partnership in a firm, then, the income to be included in the hands of the individual for the tax year shall be as follows: —
+where, —
+A = B × ( ) A = Income to be included in the hands of individual for the tax year;
+B = Income and interest or both, arising to the spouse or son’s wife from the business or the firm, as applicable during the tax year;
+C = Value of such assets invested, or contributed as capital by the spouse or son’s wife as on the first day of the tax year ;
+D = Total investment or total capital contribution, as the case may be, by the spouse or son’s wife as on the first day of the tax year .
+(3) Where a property owned by an individual is converted into property belonging to the Hindu undivided family of which he is a member, through —
+(a) the act of impressing such separate property with the character of property belonging to the family; or
+(b) throwing it into the common stock of the family; or
+(c) transfer, directly or indirectly to the family, without adequate consideration, then, irrespective of any other provision of this Act or any other law in force for computing the total income of such individual, —
+(i) the individual shall be deemed to have transferred such property,
+through the family, to the members of such family for being held jointly, and
+the income derived from such property or part thereof, shall be deemed to be income of the individual;
+(ii) where the property so converted has been the subject-matter of partition (whether partial or total) amongst the member of the family , the income derived from such property as is received by the spouse of the individual on partition,
+shall be deemed to arise to the spouse from assets transferred indirectly to the spouse and the provisions of sub- section (1)(a) shall apply, and the income referred to in clauses (i) and (ii) shall, on being included in the total income of the individual, be excluded from the total income of the family or the spouse.
+(4) The provisions of sub- section (3) shall not apply where the property of the individual has been converted into property belonging to the family on or before the 31st December, 1969.
+(5) For the purposes of this section, —
+(a) for sub- section (1) (a) (i), —
+(i) the income referred to in that clause shall be included in the hands of either of the spouse whose total income before such inclusion is greater; and
+(ii) such income, once included in the total income of either spouse, for a tax year, shall not be included in the income of the other spouse for any succeeding tax year, unless the Assessing Officer is so satisfied, after giving the other spouse an opportunity of being heard;
+(iii) an individual shall be deemed to have a substantial interest in a concern, —
+(A) in case where the concern is a company, if its shares (not being shares entitled to a fixed rate of dividend whether with or
+without a further right to participate in profits) carrying not less than 20% of the voting power are, at any time during the tax year,
+owned beneficially by the individual or jointly with one or more of his relatives;
+(B) in any other case, if such person is entitled, or such person and one or more of his relatives are jointly entitled, to at least 20% of the profits of such concern at any time during the tax year;
+(b) for sub- section (1)(c), income of minor child shall be included —
+(i) in the income of that parent whose total income before such inclusion is greater, in case where the marriage of his parents subsists; or
+(ii) in the income of the parent who maintains such child during the tax year, in case where marriage of his parents does not subsist, and such income, once included in the total income of either of the parent, for a tax year, shall not be included in the income of the other parent for any succeeding tax year, unless the Assessing Officer is so satisfied, after giving the other parent an opportunity of being heard;
+(c) for sub- section (3), “property” includes—
+(i) interest in property; or
+(ii) movable or immovable property; or
+(iii) proceeds of sale of such property and any money, property or
+investment representing such proceeds; or
+(iv) where property is converted into any other property by any method, such other property;
+(d) for this section, “income” includes loss.
+
+=== ITA 2025 s 100: Liability of person in respect of income included in income of another person.
+Where, income of a person, other than the assessee, arising from any asset, or income from membership of a firm, is included in the total income of the assessee under this Chapter or under section 25(a), then, irrespective of anything to the contrary contained in any other law in force, —
+(a) such person, in whose name such asset stands, or who is a member of the firm, shall be liable to pay, that portion of the tax levied on the assessee which is attributable to the income so included, upon service of notice of demand by the Assessing Officer in this behalf;
+(b) where any such asset is held jointly by more than one person, they shall be jointly and severally liable to pay such tax; and
+(c) the provisions of Chapter XIX-D shall apply accordingly.
+
+=== ITA 2025 s 101: Total income.
+In computing the total income of an assessee, there shall be included all income on which no income-tax is payable under Chapter XVII-A4 .
+
+=== ITA 2025 s 102: Unexplained credits.
+(1) Where any sum is found credited in the books of an assessee maintained for any tax year, and —
+(a) the assessee offers no explanation about the nature and source of such credit; or
+(b) the explanation offered about the nature and source of such credit by assessee is not satisfactory in the opinion of the Assessing Officer, then, the sum so credited shall be charged to income-tax as income of the assessee of that tax year.
+(2) For the purposes of sub- section (1), where the sum so credited consists of loan or borrowing or any such amount, by whatever name called, the explanation offered by such assessee shall be deemed to be not satisfactory, unless, —
+(a) the person in whose name such credit is recorded in the books of such assessee also offers an explanation about the nature and source of such sum so credited; and
+(b) such explanation in the opinion of the Assessing Officer has been found to be satisfactory.
+(3) For the purposes of sub- section (1), where the assessee is a company (not being a company in which the public are substantially interested), and the sum so credited consists of share application money, share capital, share premium or any such amount, by whatever name called, the explanation offered by such assessee company shall be deemed to be not satisfactory, unless —
+(a) the person, being a resident in whose name such credit is recorded in the books of such company also offers an explanation about the nature and
+source of such sum so credited; and
+(b) such explanation, in the opinion of the Assessing Officer has been found to be satisfactory.
+(4) Nothing contained in sub- section (2) or (3) shall apply if the person, in whose name the sum referred to in those sub-sections is recorded, is a venture capital fund or a venture capital company as referred to in Schedule V (Table: Sl. No. 6) .
+
+=== ITA 2025 s 103: Unexplained investment.
+Where in any tax year, any investment has been made by the assessee which is not recorded in the books of account, if any, maintained by such assessee for any source of income, or, the Assessing Officer finds that the amount of such investment exceeds the amount recorded in such books of account and —
+(a) the assessee offers no explanation about the nature and source of such investment, or such excess amount, as the case may be; or
+(b) the explanation offered about the nature and source of such investment by the assessee, is not satisfactory in the opinion of the Assessing Officer, then, the value of such investment, or such excess amount, as the case may be, shall be deemed to be the income of the assessee of that tax year.
+
+=== ITA 2025 s 104: Unexplained asset.
+(1) Where in any tax year, any asset has been found to be owned by or belonging to the assesse which is not recorded in the books of account,
+if any, maintained by such assessee for any source of income, or the Assessing Officer finds that the amount expended in acquiring such asset exceeds the amount recorded in such books of account and —
+(a) the assessee offers no explanation about the nature and source of acquisition of such asset, or such excess amount, as the case may be; or
+(b) the explanation offered about the nature and source of acquisition of such asset by the assessee, is not satisfactory in the opinion of the Assessing Officer, then, the value of such asset, or such excess amount, as the case may be, shall be deemed to be the income of the assessee of the tax year in which such asset has been found to be owned by, or belonging to, the assessee.
+(2) For the purposes of this section, “asset” includes money, bullion, jewellery, virtual digital asset or other valuable article.
+
+=== ITA 2025 s 105: Unexplained expenditure.
+(1) Where any expenditure has been incurred by the assessee in any tax year, and —
+(a) the assessee offers no explanation about the source of such expenditure or part thereof; or
+(b) the explanation offered about the source of such expenditure by the assessee is not satisfactory in the opinion of the Assessing Officer, then, the amount covered by such expenditure or part thereof, shall be deemed to be the income of the assessee for that tax year.
+(2) Irrespective of any other provision of this Act, the amount deemed as income in sub- section (1) shall not be allowed as a deduction under this Act.
+
+=== ITA 2025 s 106: Amount borrowed or repaid through negotiable instrument, hundi, etc.
+(1) Where any amount (including interest thereof) is borrowed or repaid through a negotiable instrument or on a hundi , otherwise than an account payee cheque, or through any mode as specified by the Board in this behalf, the amount so borrowed or repaid (including interest paid on the borrowed amount) shall be deemed to be the income of the person borrowing or repaying, as the case may be, for the tax year in which the amount was borrowed or repaid.
+(2) Where the amount borrowed under sub- section (1) has been deemed to be the income of any person, such person shall not be liable to be assessed again in respect of such amount under that sub- section on repayment of such amount.
+
+=== ITA 2025 s 174: Avoidance of income-tax by transactions resulting in transfer of income to non- residents.
+(1) Where there is a transfer of assets before and after the commencement of this Act, and by virtue or in consequence of it, —
+(a) either alone; or
+(b) in conjunction with associated operations, any income becomes payable to a non- resident, the provisions of this section shall apply.
+(2) If any person (“first mentioned person”), by means of any transfer referred to in sub- section (1), either alone or in conjunction with associated operations, acquires any rights, —
+(a) by virtue of which he has, within the meaning of this section, power to enjoy, whether forthwith or in the future, any income of a non-resident; and
+(b) such income would have been chargeable to income-tax if it were such first mentioned person’s income, then, that income shall, whether or not it would have been chargeable to income-tax under any other provisions of this Act, be deemed to be the income of such first mentioned person for all the purposes of this Act.
+(3) If any such first mentioned person receives or is entitled to receive any capital sum, —
+(a) the payment of which is in any way connected with the transfer or
+any associated operations; and
+(b) whether before or after any such transfer, then any income, which has become the income of a non-resident by virtue or in consequence of such transfer, either alone or in conjunction with associated operations, shall be deemed to be the income of such first mentioned person for all the purposes of this Act, whether or not it would have been chargeable to income- tax under any other provisions of this Act.
+(4) Where any person has been charged to income-tax on any income deemed to be his under the provisions of this section and that income is subsequently received by him, whether as income or in any other form, it shall not again be deemed to form part of his income for the purposes of this Act.
+(5) The provisions of this section shall not apply if the first mentioned person in sub- section (2) or (3) shows to the satisfaction of the Assessing Officer that —
+(a) neither the transfer nor any associated operation had for its purpose or for one of its purposes the avoidance of liability to taxation; or
+(b) the transfer and all associated operations were bona fide commercial transactions and were not designed for the purpose of avoiding liability to taxation.
+(6) In this section, —
+(a) references to assets representing any assets, income or accumulations of income include references to shares in or obligation of any company to which, or obligation of any other person to whom, those assets, that income or
+those accumulations are or have been transferred;
+(b) any body corporate incorporated outside India shall be treated as if it were a non-resident;
+(c) a person shall be deemed to have power to enjoy the income of a non-resident if —
+(i) the income is in fact so dealt with by any person as to be calculated at some point of time and, whether in the form of income or
+not, to enure for the benefit of the first mentioned person in sub- section (2) or (3); or
+(ii) the receipt or accrual of the income operates to increase the value to such first mentioned person of any assets held by him or for his benefit; or
+(iii) such first mentioned person receives or is entitled to receive at any time any benefit provided or to be provided out of that income or
+out of moneys which are or shall be available for the purpose by reason of the effect or successive effects of the associated operations on that income and assets which represent that income; or
+(iv) such first mentioned person has power by means of the exercise of any power of appointment or power of revocation or
+otherwise to obtain for himself, whether with or without the consent of any other person, the beneficial enjoyment of the income; or
+(v) such first mentioned person is able, in any manner whatsoever and
+whether directly or indirectly, to control the application of the income;
+(d) in determining whether a person has power to enjoy income, regard shall be had to the substantial result and effect of the transfer and any associated operations, and all benefits which may at any time accrue to such person as a result of the transfer and any associated operations shall be taken into account irrespective of the nature or form of the benefits.
+(7) For the purposes of this section, —
+(a) “ assets ” includes property or rights of any kind and “ transfer ” in relation to rights includes the creation of those rights;
+(b) “ associated operation ” in relation to any transfer, means an operation of any kind effected by any person in relation to —
+(i) any of the assets transferred; or
+(ii) any assets representing, whether directly or indirectly, any of the assets transferred; or
+(iii) the income arising from any such assets; or
+(iv) any assets representing, whether directly or indirectly, the accumulations of income arising from any such assets;
+(c) “ benefit ” includes a payment of any kind;
+(d) “ capital sum ” means —
+(i) any sum paid or payable by way of a loan or repayment of a loan; and
+(ii) any other sum paid or payable otherwise than as income, being a sum, which is not paid or payable for full consideration in money or
+money ’ s worth.
+
+=== ITA 2025 s 175: Avoidance of tax by certain transactions in securities.
+(1) Where the owner of any securities (herein referred to as “ the owner ” ) sells or transfers such securities and buys back or reacquires them or buys or acquires any similar securities, any interest that becomes payable in respect of such securities, —
+(a) is receivable by a person other than the owner, shall be deemed, for all purposes of this Act, to be the income of the owner; and
+(b) shall not be the income of the other person, irrespective of whether it would have been chargeable to income-tax under any other provision of this Act.
+(2) Where similar securities as referred to in sub- section (1) are bought or acquired, the owner shall not be under greater liability to income-tax than he would if the original securities had been bought back or reacquired.
+(3) If any person has had a beneficial interest in any securities at any time during a tax year, and the result of any transaction relating to such securities or the income from it is that, in respect of such securities within such year, —
+(a) either no income is received by him; or
+(b) the income received by him is less than what would have been if the income from such securities had accrued from day to day and been apportioned accordingly, the income from such securities for such year shall be deemed to be the income of such person.
+(4) The provisions of sub- sections (1), (2) and (3) shall not apply if the owner, or the person who has had a beneficial interest in the securities, proves to the satisfaction of the Assessing Officer that —
+(a) there has been no avoidance of income-tax; or
+(b) the avoidance of income-tax was exceptional and not systematic and
+also that in any of the three preceding years any avoidance of income-tax by a transaction of the nature referred to in sub- sections (1), (2) or (3) was not there in his case.
+(5) If a person carrying on a business which consists wholly or partly in dealing in securities, buys or acquires any securities and sells back or retransfers the securities, then, if the result of the transaction is that interest in respect of the securities receivable by him is not deemed to be his income by reason of the provisions contained in sub- section (1), no account shall be taken of the transaction in computing the profits arising from or loss sustained in the business for any of the purposes of this Act.
+(6) The provisions of sub- section (5) shall have effect, subject to any necessary modifications, as if references to selling back or retransferring the securities included references to selling or transferring similar securities.
+(7) The Assessing Officer may, by notice in writing, require any person to provide within specified time, which shall not be less than twenty-eight days, details in respect of all securities of which such person was the owner or in which he had a beneficial interest at any time during the period specified in the notice, for the purposes of this section and for the purpose of discovering whether income-tax has been borne in respect of the interest on all those securities.
+(8) If —
+(a) any person buys or acquires any securities or unit within three months before the record date;
+(b) such person sells or transfers —
+(i) such securities within three months after such date; or
+(ii) such unit within nine months after such date;
+(c) the dividend or income on such securities or unit received or
+receivable by such person is exempt, then, the loss, if any, arising to him on account of such purchase and sale of securities or unit, to the extent such loss does not exceed the dividend or income received or receivable on such securities or unit, shall be ignored for the purposes of computing his income chargeable to tax.
+(9) If —
+(a) any person buys or acquires any securities or unit within three months before the record date;
+(b) such person is allotted additional securities or unit without any payment on the basis of holding of such securities or unit on such date;
+(c) such person sells or transfers all or any of the securities or unit referred to in clause (a) within nine months after such date, while continuing to hold all or any of the additional securities or unit referred to in clause (b), then, the loss, if any, arising to him on account of such purchase and sale of all or any of such securities or unit shall be ignored for the purposes of computing his income chargeable to tax.
+(10) Irrespective of any other provision of this Act, loss ignored as per sub- section (9) shall be deemed to be the cost of purchase or acquisition of such additional securities or unit referred to in sub- section (9)(b) as are held by him on the date of such sale or transfer.
+(11) For the purposes of this section, —
+(a) “ interest ” includes a dividend;
+(b) “ record date ” means such date as may be fixed by —
+(i) a company;
+(ii) a Mutual Fund or the Administrator of the specified undertaking or the specified company, where —
+(A) “ Administrator ” means the Administrator as referred to in c lause (a) of section 2 of the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002;
+(B) “ specified company ” means a company as referred to in clause (h) of section 2 of the Unit Trust of India (Transfer of Undertaking and Repeal) Act, 2002; or
+(iii) a business trust defined in section 2(21); or
+(iv) an Alternative Investment Fund defined in regulation 2(1)(b) of the Securities and Exchange Board of India (Alternative Investment Funds) Regulations, 2012, made under the Securities and Exchange Board of India Act, 1992, for the purposes of entitlement of the holder of the securities or units to receive dividend, income, or additional securities or units without any consideration;
+(c) “securities” includes stocks and shares;
+(d) securities shall be deemed to be similar if they entitle their holders to the same rights against the same persons as to capital and interest and the same remedies for the enforcement of those rights, irrespective of any difference in the total nominal amounts of the respective securities or in the form in which they are held or in the manner in which they can be transferred;
+(e) “ unit ” shall mean, —
+(i) a unit of a business trust defined in section 2(21);
+(ii) a unit defined in section 208 (3)(c); or
+(iii) beneficial interest of an investor in an Alternative Investment Fund,
+referred to in clause (b)(iv), and shall include shares or partnership interests .
+
+=== ITA 2025 s 176: Special measures in respect of transactions with persons located in notified jurisdictional area.
+(1) The Central Government may, by notification specify any country or territory outside India, as a notified jurisdictional area in relation to transactions entered into by any assessee, having regard to the lack of effective exchange of information with such jurisdiction.
+(2) Irrespective of anything contrary in this Act, if an assessee enters into a transaction where one of the parties to the transaction is a person located in a notified jurisdictional area, then, —
+(a) all the parties to the transaction shall be deemed to be associated enterprises within the meaning of section 162;
+(b) any transaction of the nature described in sections 163 (1) and (2) shall be deemed to be an international transaction within the meaning of section 163, and the provisions of sections 161, 162, 163, 165 ( except the benefit of variation specified in sections 165 (3)(a)(ii)), 166, 167, 171, 172 and 173 shall apply accordingly.
+(3) Irrespective of anything to the contrary in this Act, no deduction shall be allowed —
+(a) for any payment made to any financial institution located in a notified jurisdictional area, unless the assessee furnishes an authorisation in the prescribed form authorising the Board or any other income-tax authority acting on its behalf to seek relevant information from the said financial institution on behalf of such assessee; and
+(b) for any other expenditure or allowance (including depreciation) arising from the transaction with a person located in a notified jurisdictional area, unless the assessee maintains such other documents and furnishes such information as may be prescribed, in this behalf.
+(4) Irrespective of anything to the contrary in this Act, if, in any tax year, the assessee has received or credited any sum from any person located in a notified jurisdictional area and —
+(a) the assessee does not provide any explanation about the source of the said sum in the hands of such person or in the hands of the beneficial owner (if such person is not the beneficial owner of the said sum); or
+(b) the explanation provided by the assessee, in the opinion of the Assessing Officer, is not satisfactory, then such sum shall be deemed to be the income of the assessee for that tax year.
+(5) Irrespective of anything to the contrary in this Act, if any person located in a notified jurisdictional area is entitled to receive any sum or income or amount on which tax is deductible under Chapter XIX-B, the tax shall be deducted at the highest of the following rates —
+(a) at the rate or rates in force;
+(b) at the rate specified in the relevant provisions of this Act;
+(c) at the rate of 30%.
+(6) For the purposes of this section, —
+(a) “ person located in a notified jurisdictional area ” shall include, —
+(i) a person who is resident of the notified jurisdictional area;
+(ii) a person, not being an individual, which is established in the notified jurisdictional area; or
+(iii) a permanent establishment of a person not falling in sub- clause (i) or (ii), in the notified jurisdictional area;
+(b) “ permanent establishment ” shall have the meaning assigned to it in section 173(c);
+(c) “ transaction ” shall have meaning assigned to it in section 173 (e).
+
+=== ITA 2025 s 177: Limitation on interest deduction in certain cases.
+(1) Irrespective of anything contrary in this Act, any expenditure by way of interest or similar payment in respect of excess interest, as specified in sub- section (4), shall not be deductible in computation of income chargeable under the head “Profits and gains of business or profession”, if,—
+(a) it is paid or payable by an Indian company or a permanent establishment of a foreign company in India, in respect of any debt issued by an associated enterprise which is a non-resident; and
+(b) the sum of such expenditure in a tax year exceeds one crore rupees .
+(2) Where a lender, not being an associated enterprise, has issued a debt referred to in sub- section (1), such debt shall be deemed to have been issued by an associated enterprise if an associated enterprise has —
+(a) provided an implicit or explicit guarantee to the lender in respect of such debt; or
+(b) deposited a corresponding and matching funds with such lender.
+(3) The provisions of this section shall not apply to —
+(a) interest paid in respect of a debt issued by a lender which is a permanent establishment in India of a non-resident engaged in the business of banking;
+(b) an Indian company or a permanent establishment of a foreign company which is engaged in the business of banking or insurance or a Finance Company located in any International Financial Services Centre, or
+such class of non-banking financial companies as may be notified by the Central Government in this behalf.
+(4) For the purposes of sub- section (1), the expression “ excess interest ” means the total interest paid or payable in excess of 30% of earnings before interest, taxes, depreciation and amortisation of the borrower in the tax year or the interest paid or payable to associated enterprises for that tax year, whichever is less.
+(5) Interest expenditure not wholly deducted against income under the head “ Profits and gains of business or profession ” for any tax year shall be —
+(a) carried forward to the following tax year or years; and
+(b) allowed as a deduction against the profits and gains, if any, of any business or profession carried on by it and assessable for such tax year, to the extent of maximum allowable interest expenditure as per sub- section (4).
+(6) The interest expenditure referred to in sub- section (5) shall not be carried forward for more than eight tax years immediately succeeding the tax year for which the excess interest expenditure was first computed.
+(7) For the purposes of this section, —
+(a) “debt” means any loan, financial instrument, finance lease, financial derivative, or any arrangement that gives rise to interest, discounts or other finance charges that are deductible in the computation of income chargeable under the head “ Profits and gains of business or profession ” ;
+(b) “Finance Company” means a finance company as defined in regulation 2(1)(e) of the International Financial Services Centres Authority (Finance Company) Regulations, 2021 made under the International Financial Services Centres Authority Act, 2019 and which satisfies such conditions and
+carries on such activities, as may be prescribed;
+(c) “permanent establishment” shall have the meaning assigned to it in section 173(c).
+
+=== ITA 2025 s 178: Applicability of General Anti-Avoidance Rule.
+(1) Irrespective of anything contained in this Act, an arrangement entered into by an assessee may be declared to be an impermissible avoidance arrangement and the consequence in relation to tax arising from it may be determined subject to the provisions of this Chapter.
+(2) The provisions of this Chapter may be applied to any step in, or a part of, the arrangement as they are applicable to the arrangement.
+
+=== ITA 2025 s 179: Impermissible avoidance arrangement.
+(1) An impermissible avoidance arrangement means an arrangement, the main purpose of which is to obtain a tax benefit, and it —
+(a) creates rights, or obligations, which are not ordinarily created between persons dealing at arm ’ s length;
+(b) results, directly or indirectly, in the misuse, or abuse, of the provisions of this Act;
+(c) lacks commercial substance or is deemed to lack commercial substance under section 180, in whole or in part; or
+(d) is entered into, or carried out, by means, or in a manner, which are not ordinarily employed for bona fide purposes.
+(2) An arrangement shall be presumed, unless it is proved to the contrary by the assessee, to have been entered into, or carried out, for the main purpose of obtaining a tax benefit, if the main purpose of a step in, or a part of, the arrangement is to obtain a tax benefit, irrespective of the fact that the main purpose of the whole arrangement is not to obtain a tax benefit.
+
+=== ITA 2025 s 180: Arrangement to lack commercial substance.
+(1) An arrangement shall be deemed to lack commercial substance, if —
+(a) the substance or effect of the arrangement as a whole, is inconsistent with, or differs significantly from, the form of its individual steps or a part; or
+(b) it involves or includes —
+(i) round trip financing;
+(ii) an accommodating party;
+(iii) elements that have effect of offsetting or cancelling each other;
+(iv) a transaction which is conducted through one or more persons and disguises the value, location, source, ownership or control of funds which is the subject matter of such transaction;
+(c) it involves the location of an asset or of a transaction or of the place of residence of any party which is without any substantial commercial purpose other than obtaining a tax benefit (but for the provisions of this Chapter) for a party; or
+(d) it does not have a significant effect upon the business risks or net cash flows of any party to the arrangement apart from any effect attributable to the tax benefit that would be obtained (but for the provisions of this Chapter).
+(2) In sub- section (1), round trip financing includes any arrangement in which, through a series of transactions —
+(a) funds are transferred among the parties to the arrangement; and
+(b) such transactions do not have any substantial commercial purpose other than obtaining the tax benefit (but for the provisions of this Chapter), without having any regard to —
+(A) whether or not the funds involved in the round trip financing can be traced to any funds transferred to, or received by, any party in connection with the arrangement;
+(B) the time, or sequence, in which the funds involved in the round trip financing are transferred or received; or
+(C) the means by, or manner in, or mode through, which funds involved in the round trip financing are transferred or received.
+(3) The following may be relevant but shall not be sufficient for determining whether an arrangement lacks commercial substance or not: —
+(a) the period or time for which the arrangement (including operations therein) exists;
+(b) the fact of payment of taxes, directly or indirectly, under the arrangement;
+(c) the fact that an exit route (including transfer of any activity or
+business o r operations) is provided by the arrangement.
+
+=== ITA 2025 s 181: Consequences of impermissible avoidance arrangement.
+(1) If an arrangement is declared to be an impermissible avoidance arrangement, then, the consequences, in relation to tax, of the arrangement, including denial of tax benefit or a benefit under a tax treaty, shall be determined, in the manner as deemed appropriate in the circumstances of the case .
+(2) The consequences of an arrangement declared to be an impermissible avoidance arrangement as referred to in sub- section (1) shall include but shall not be limited to the following: —
+(a) disregarding, combining or recharacterising any step in, or a part or
+whole of, the impermissible avoidance arrangement;
+(b) treating the impermissible avoidance arrangement as if it had not been entered into or carried out;
+(c) disregarding any accommodating party or treating any accommodating party and any other party as one and the same person;
+(d) deeming persons who are connected persons in relation to each other to be one and the same person for the purposes of determining tax treatment of any amount;
+(e) reallocating amongst the parties to the arrangement —
+(i) any accrual, or receipt, of a capital nature or revenue nature; or
+(ii) any expenditure, deduction, relief or rebate;
+(f) treating —
+(i) the place of residence of any party to the arrangement; or
+(ii) the situs of an asset or of a transaction, at a place other than the place of residence, location of the asset or location of the transaction as provided under the arrangement; or
+(g) considering or looking through any arrangement by disregarding any corporate structure.
+(3) In this section, —
+(a) any equity may be treated as debt or vice versa ;
+(b) any accrual, or receipt, of a capital nature may be treated as of revenue nature or vice versa ; or
+(c) any expenditure, deduction, relief or rebate may be recharacterised.
+
+=== ITA 2025 s 182: Treatment of connected person and accommodating party.
+In this Chapter, in determining whether a tax benefit exists, —
+(a) the parties who are connected persons in relation to each other may be treated as one and the same person;
+(b) any accommodating party may be disregarded;
+(c) the accommodating party and any other party may be treated as one and the same person;
+(d) the arrangement may be considered or looked through by disregarding any corporate structure.
+
+=== ITA 2025 s 183: Application of this Chapter.
+The provisions of this Chapter shall apply —
+(a) in addition to, or in lieu of, any other basis for determination of tax liability;
+(b) as per such guidelines and subject to such conditions, as may be prescribed.
+
+=== ITA 2025 s 184: Interpretation.
+For the purposes of this Chapter, unless the context otherwise requires, —
+(1) “accommodating party” means a party to an arrangement, if the main purpose of the direct or indirect participation of that party in the arrangement,
+in whole or in part, is to obtain, directly or indirectly, a tax benefit (but for the provisions of this Chapter) for the assessee whether or not the party is a connected person in relation to any party to the arrangement;
+(2) “ arrangement ” means any step in, or a part or whole of, any transaction, operation, scheme, agreement or understanding, whether enforceable or not, and includes the alienation of any property in such transaction, operation, scheme, agreement or understanding;
+(3) “ asset ” includes property, or right, of any kind;
+(4) “ benefit ” includes a payment of any kind whether in tangible or
+intangible form;
+(5) “ connected person ” means any person who is connected directly or
+indirectly to another person and includes, —
+(a) any relative of the person, if such person is an individual;
+(b) any director of the company or any relative of such director, if the person is a company;
+(c) any partner or member of a firm or association of persons or
+body of individuals or any relative of such partner or member, if the person is a firm or association of persons or body of individuals;
+(d) any member of the Hindu undivided family or any relative of such member, if the person is a Hindu undivided family;
+(e) any individual who has a substantial interest in the business of the person or any relative of such individual;
+(f) a company, firm or an association of persons or a body of individuals, whether incorporated or not, or a Hindu undivided family having a substantial interest in the business of the person or any director,
+partner, or member of the company, firm or association of persons or
+body of individuals or family, or any relative of such director, partner or
+member;
+(g) a company, firm or association of persons or body of individuals,
+whether incorporated or not, or a Hindu undivided family, whose director,
+partner, or member has a substantial interest in the business of the person,
+or family or any relative of such director, partner or member;
+(h) any other person who carries on a business, if —
+(i) the person being an individual, or any relative of such person, has a substantial interest in the business of that other person; or
+(ii) the person being a company, firm, association of persons,
+body of individuals, whether incorporated or not, or a Hindu undivided family, or any director, partner or member of such company, firm or association of persons or body of individuals or
+family, or any relative of such director, partner or member, has a substantial interest in the business of that other person;
+(6) “ fund ” includes —
+(a) any cash;
+(b) cash equivalents; and
+(c) any right, or obligation, to receive or pay, the cash or cash equivalent;
+(7) “ party ” includes a person or a permanent establishment which participates or takes part in an arrangement;
+(8) “ relative ” shall have the meaning assigned to it in section 92 (5)(g);
+(9) a person shall be deemed to have a substantial interest in the business, if, —
+(a) in a case where the business is carried on by a company, such person is, at any time during the financial year, the beneficial owner of equity shares carrying at least 20% of the voting power; or
+(b) in any other case, such person is, at any time during the financial year, beneficially entitled to at least 20% of the profits of such business;
+(10) “ step ” includes a measure or an action, particularly one of a series taken in order to deal with or achieve a particular thing or object in the arrangement;
+(11) “ tax benefit ” includes, —
+(a) a reduction or avoidance or deferral of tax or other amount payable under this Act; or
+(b) an increase in a refund of tax or other amount under this Act; or
+(c) a reduction or avoidance or deferral of tax or other amount that would be payable under this Act, as a result of a tax treaty; or
+(d) an increase in a refund of tax or other amount under this Act as a result of a tax treaty; or
+(e) a reduction in total income; or
+(f) an increase in loss, in the relevant tax year or any other tax year;
+(12) “ tax treaty ” means an agreement referred to in section 159 (1) or (2).
+
+=== ITA 2025 s 185: Mode of taking or accepting certain loans, deposits and specified sum.
+(1) No person shall take or accept from another person any loan or deposit or specified sum, except through —
+(a) an account payee cheque; or
+(b) account payee bank draft; or
+(c) electronic clearing system through a bank account; or
+(d) any other prescribed electronic mode, if, —
+(i) the amount or the aggregate amount of such loan, deposit, or specified sum; or
+(ii) the amount or the aggregate amount of any previously taken or
+accepted loan or deposit or specified sum by such person from such another person, which is remaining unpaid, whether due for repayment or not, as on the date of taking or accepting such amount as referred to in clause (i); or
+(iii) the aggregate of the amounts referred to in clauses (i) and (ii), is ₹ 20000 or more.
+(2) Sub- section (1) shall not apply to loans or deposits or specified sums taken or accepted from or by, —
+(a) the Government;
+(b) any banking company, post office savings bank, or co-operative bank;
+(c) any corporation established by a Central, State or Provincial Act;
+(d) any Government company as defined under section 2(45) of the Companies Act, 2013;
+(e) any institution, association, or body or class of institutions,
+associations or bodi es notified by the Central Government.
+(3) The provisions of sub- section (1) shall not apply to any loan or deposit or specified sum where, the person taking or accepting such loan or deposit or specified sum and person from whom such loan or deposit or specified sum is taken or accepted, both, have agricultural income and neither has any income chargeable to tax under this Act.
+(4) In sub- section (1), “ ₹ 200000 ” shall be substituted for “ ₹ 20000 ” in the case of any deposit or loan, where —
+(a) such deposit is accepted by a primary agricultural credit society or a primary co-operative agricultural and rural development bank from its member; or
+(b) such loan is taken from a primary agricultural credit society or
+primary co-operative agricultural and de velopment bank by its member.
+(5) For the purposes of this section, the expression “ loan or deposit ” means loan or deposit of money.
+
+=== ITA 2025 s 186: Mode of undertaking transactions.
+(1) No person shall receive an amount of ₹ 200000 or more —
+(a) in aggregate from a person in a day; or
+(b) in respect of a single transaction; or
+(c) in respect of transactions relating to one event or occasion from a person, except through —
+(i) an account payee cheque; or
+(ii) account payee bank draft; or
+(iii) electronic clearing system through a bank account; or
+(iv) any other electronic mode, as may be prescribed.
+(2) Sub- section (1) shall not apply to —
+(a) any receipt by Government, any banking company, post office savings bank or co-operative bank;
+(b) transactions of the nature referred to in section 185;
+(c) such other persons or class of persons or receipts, as may be notified by the Central Governme nt.
+
+=== ITA 2025 s 187: Acceptance of payment through prescribed electronic modes.
+Every person shall provide facility for accepting payment, through electronic modes as may be prescribed, in addition to other electronic modes, if any, being provided by him, where —
+(a) such person is carrying on business or profession; and
+(b) total sales, turnover or gross receipts in such business or profession exceeds fifty crore rupees during the immediately preceding tax year.
+
+=== ITA 2025 s 188: Mode of repayment of certain loans or deposits or specified advances.
+(1) No branch of a banking company or co-operative bank and no other company or co-operative society and no firm or other person shall repay —
+(a) any loan or deposit made with it; or
+(b) any specified advance received by it, except through —
+(i) an account payee cheque;
+(ii) account payee bank draft drawn in the name of the person who has made the loan or deposit or paid the specified advance; or
+(iii) by use of electronic clearing system through a bank account, or any other prescribed electronic mode, if, —
+(A) the loan or the deposit or specified advance, together with the interest, if any, payable thereon; or
+(B) the aggregate amount of the loans or deposits held by such person with the branch of the banking company or co-operative bank or, as the case may be, the other company or co-operative society or the firm or other person (either individually or jointly) on the date of such repayment together with interest, if any, payable thereon; or
+(C) the aggregate amount of the specified advances received by such person (either individually or jointly) on the date of such repayment tog ether with the interest, if any, payable thereon, is ₹ 20000 or more.
+(2) Irrespective of the provision in sub- section (1), a branch of a banking company or co-operative bank, may also make the repayment by crediting such loan or deposit to the savings bank account or current account, if any, with such branch of the person to wh om such loan or deposit has to be repaid.
+(3) Sub- section (1) shall not apply to repayment of any loan, deposit, or specified advance taken or accepted from —
+(a) Government;
+(b) any banking company, post office savings bank, or co-operative bank;
+(c) any corporation established by a Central, State, or Provincial Act;
+(d) any Government company as defined in section 2(45) of the Companies Act, 2013;
+(e) any institution, association, or body or class of institutions,
+associations or bodies notified by the Central Government.
+(4) In sub- section (1), “ ₹ 200000 ” shall be substituted for “ ₹ 20000 ” in the case of any deposit or loan where —
+(a) such deposit is repaid to a member by a primary agricultural credit society or a primary co-operative agricultural and rural development bank; or
+(b) such loan is repaid by a member to a primary agricultural credit society or a primary co- operative agricultural and rural development bank.
+(5) For the purposes of this section, the expression “ loan or deposit ” means any loan or deposit of money which is repayable after notice or repayable after a period and, in the case of a person other than a company, includes loan or deposit of any nature.
+
+=== ITA 2025 s 189: Interpretation.
+For the purposes of this Chapter, unless the context otherwise requires, —
+(a) “ banking company ” means a company to which the provisions of the Banking Regulation Act, 1949 applies and includes any bank or banking institution referred to in section 51 of that Act;
+(b) “ primary agricultural credit society ” , and “ primary co-operative agricultural and rural development bank ” shall have the meanings respectively assigned to them in section 150;
+(c) “ specified sum ” means any sum of money receivable, whether as advance or otherwise, in relation to transfer of an immovable property,
+whether or not the transfer takes place;
+(d) “specified advance” means any sum of money in the nature of advance, by whatever name called, in relation to transfer of an immovable property, whether or not the transfer takes place.
+A. — Determination of tax in certain special cases

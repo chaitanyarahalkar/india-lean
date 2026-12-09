@@ -1,0 +1,83 @@
+import InLaw.Kernel.Basic
+import InLaw.Act.A1882_15.S0
+import InLaw.Act.A1908_5.S0
+import InLaw.Act.A1987_39.S0
+import InLaw.Const.S0
+
+namespace InLaw.Act.A1908_5.Refs0
+open InLaw
+
+/-- Cross-references read from the words of this title, each to a unit or subdivision in force. -/
+noncomputable def refs : List Ref := [
+  ⟨⟨InLaw.Act.A1908_5.«2», "2", some 1⟩, ⟨InLaw.Act.A1908_5.«144», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«7», "b", some 4⟩, ⟨InLaw.Act.A1908_5.«9», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«7», "b", some 4⟩, ⟨InLaw.Act.A1908_5.«91», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«7», "b", some 4⟩, ⟨InLaw.Act.A1908_5.«92», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«7», "b", some 4⟩, ⟨InLaw.Act.A1908_5.«94», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«7», "b", some 4⟩, ⟨InLaw.Act.A1908_5.«95», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«7», "b/iv", some 8⟩, ⟨InLaw.Act.A1908_5.«94», "e", some 4⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«7», "b/iv", some 8⟩, ⟨InLaw.Act.A1908_5.«96», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«7», "b/iv", some 8⟩, ⟨InLaw.Act.A1908_5.«112», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«7», "b/iv", some 8⟩, ⟨InLaw.Act.A1908_5.«115», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«8», "P1/2", some 1⟩, ⟨InLaw.Act.A1882_15.«9», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«18», "2", some 2⟩, ⟨InLaw.Act.A1908_5.«18», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«23», "I", some 0⟩, ⟨InLaw.Act.A1908_5.«22», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«24», "2", some 6⟩, ⟨InLaw.Act.A1908_5.«24», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«31», "", none⟩, ⟨InLaw.Act.A1908_5.«27», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«31», "", none⟩, ⟨InLaw.Act.A1908_5.«28», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«31», "", none⟩, ⟨InLaw.Act.A1908_5.«29», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«32», "", none⟩, ⟨InLaw.Act.A1908_5.«30», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«35», "2/c/E", some 5⟩, ⟨InLaw.Act.A1908_5.«35», "2/a", some 2⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«35B», "2", some 6⟩, ⟨InLaw.Act.A1908_5.«35B», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«42», "2", some 1⟩, ⟨InLaw.Act.A1908_5.«42», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«42», "2/a", some 2⟩, ⟨InLaw.Act.A1908_5.«39», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«42», "2/b", some 3⟩, ⟨InLaw.Act.A1908_5.«50», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«44A», "3", some 2⟩, ⟨InLaw.Act.A1908_5.«47», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«44A», "3", some 2⟩, ⟨InLaw.Act.A1908_5.«13», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«51», "E", some 11⟩, ⟨InLaw.Act.A1908_5.«51», "b", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«53», "", none⟩, ⟨InLaw.Act.A1908_5.«50», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«53», "", none⟩, ⟨InLaw.Act.A1908_5.«52», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«59», "4", some 5⟩, ⟨InLaw.Act.A1908_5.«58», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«60», "1/E1", some 23⟩, ⟨InLaw.Act.A1908_5.«60», "1/P1/i", some 10⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«60», "1/E1", some 23⟩, ⟨InLaw.Act.A1908_5.«60», "1/ia", some 12⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«60», "1/E1", some 23⟩, ⟨InLaw.Act.A1908_5.«60», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«60», "1/E25", some 24⟩, ⟨InLaw.Act.A1908_5.«60», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«63», "2/E", some 2⟩, ⟨InLaw.Act.A1908_5.«63», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«76», "2", some 1⟩, ⟨InLaw.Act.A1908_5.«76», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«80», "2/P1", some 6⟩, ⟨InLaw.Act.A1908_5.«80», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«80», "3/a", some 8⟩, ⟨InLaw.Act.A1908_5.«80», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«82», "3", some 2⟩, ⟨InLaw.Act.A1908_5.«82», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«87», "P1", some 0⟩, ⟨InLaw.Act.A1908_5.«86», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«87B», "2/c", some 4⟩, ⟨InLaw.Const.«363», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«89», "2/b", some 7⟩, ⟨InLaw.Act.A1987_39.«20», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«99A», "", none⟩, ⟨InLaw.Act.A1908_5.«99», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«99A», "", none⟩, ⟨InLaw.Act.A1908_5.«47», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«101», "", none⟩, ⟨InLaw.Act.A1908_5.«100», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«103», "b", some 1⟩, ⟨InLaw.Act.A1908_5.«100», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«104», "1/ff", some 1⟩, ⟨InLaw.Act.A1908_5.«35A», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«104», "1/ffa", some 2⟩, ⟨InLaw.Act.A1908_5.«91», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«104», "1/ffa", some 2⟩, ⟨InLaw.Act.A1908_5.«92», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«104», "1/g", some 3⟩, ⟨InLaw.Act.A1908_5.«95», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«104», "1/i/P1", some 6⟩, ⟨InLaw.Act.A1908_5.«104», "1/ff", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«105», "2", some 1⟩, ⟨InLaw.Act.A1908_5.«105», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«120», "1", some 0⟩, ⟨InLaw.Act.A1908_5.«16», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«120», "1", some 0⟩, ⟨InLaw.Act.A1908_5.«17», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«120», "1", some 0⟩, ⟨InLaw.Act.A1908_5.«20», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«123», "1", some 0⟩, ⟨InLaw.Act.A1908_5.«122», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«130», "", none⟩, ⟨InLaw.Const.«227», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«133», "1/xi", some 11⟩, ⟨InLaw.Act.A1908_5.«87B», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«135», "3", some 2⟩, ⟨InLaw.Act.A1908_5.«135», "2", some 1⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«135A», "2", some 12⟩, ⟨InLaw.Act.A1908_5.«135A», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«138», "2", some 1⟩, ⟨InLaw.Act.A1908_5.«138», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«141», "E", some 0⟩, ⟨InLaw.Const.«226», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«144», "E", some 1⟩, ⟨InLaw.Act.A1908_5.«144», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«144», "2", some 5⟩, ⟨InLaw.Act.A1908_5.«144», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«145», "c/iii", some 5⟩, ⟨InLaw.Act.A1908_5.«145», "c/i", some 3⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«145», "c/iii", some 5⟩, ⟨InLaw.Act.A1908_5.«145», "c/ii", some 4⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«145», "c/iii", some 5⟩, ⟨InLaw.Act.A1908_5.«47», "", none⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«148A», "2", some 1⟩, ⟨InLaw.Act.A1908_5.«148A», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«148A», "3", some 2⟩, ⟨InLaw.Act.A1908_5.«148A», "1", some 0⟩⟩,
+  ⟨⟨InLaw.Act.A1908_5.«148A», "5", some 4⟩, ⟨InLaw.Act.A1908_5.«148A», "1", some 0⟩⟩]
+theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
+
+end InLaw.Act.A1908_5.Refs0

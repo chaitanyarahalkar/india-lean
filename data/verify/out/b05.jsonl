@@ -1,0 +1,110 @@
+{"id": "ecbf92dedf8f", "verdict": "fault", "reason": "s 57(3) makes offences under sections 44, 45, 46 and 47 cognizable, but s 44 (punishment for contravention of directions of the Board) is printed as omitted by the Jan Vishwas (Amendment of Provisions) Act, 2026 (8 of 2026) w.e.f. 2-6-2026; s 57(3) was not amended and still lists s 44 as a live offence provision."}
+{"id": "da8c43ca0060", "verdict": "not_fault", "reason": "s 3(a) reads 'sub-section (2) of section (1)', i.e. s 1(2) on commencement (the '(1)' is a printing slip for '1'); it does not cite a sub-section (2) of s 3."}
+{"id": "c8f26b115db6", "verdict": "not_fault", "reason": "The clauses (a) to (d) in s 57(1) are those of sub-section (1) of section 56, named in the same sentence; not clauses of s 57."}
+{"id": "6a2be8f0c474", "verdict": "not_fault", "reason": "Clause (d) in s 57(1) refers back to clause (d) of s 56(1), named in the same sentence."}
+{"id": "94cc5b940d8c", "verdict": "not_fault", "reason": "Clause (a) in s 57(1) refers back to clause (a) of s 56(1), named in the same sentence."}
+{"id": "ce9fb7b31df0", "verdict": "not_fault", "reason": "Clause (b) in s 57(1) refers back to clause (b) of s 56(1), named in the same sentence."}
+{"id": "a62d1bb056e0", "verdict": "not_fault", "reason": "s 57(3) cites clauses (a), (b) and (c) of sub-section (1) of section 56, not of s 57."}
+{"id": "9a436b9c0ae2", "verdict": "not_fault", "reason": "s 57(3) cites clauses (a), (b) and (c) of sub-section (1) of section 56, not of s 57."}
+{"id": "f134aba514e0", "verdict": "not_fault", "reason": "s 57(3) cites clauses (a), (b) and (c) of sub-section (1) of section 56, not of s 57."}
+{"id": "36c0443f4144", "verdict": "not_fault", "reason": "s 63 cites clauses (e) and (g) to (i) of sub-section (2) of section 61, not of s 63."}
+{"id": "545273d68364", "verdict": "not_fault", "reason": "s 63 cites clauses (e) and (g) to (i) of sub-section (2) of section 61, not of s 63."}
+{"id": "5f255f4e4f11", "verdict": "not_fault", "reason": "s 63 cites clauses (e) and (g) to (i) of sub-section (2) of section 61, not of s 63."}
+{"id": "72c6b6285870", "verdict": "not_fault", "reason": "s 67(1) cites 'clause (h) of sub-section (1) or clause (a) of sub-section (2) of section 61'; both refer to s 61."}
+{"id": "8f918bf92cd4", "verdict": "not_fault", "reason": "'the said sub-section (4)' in s 114(a) refers back to sub-section (4) of section 111 in the lead-in."}
+{"id": "a06bb5ed84a6", "verdict": "not_fault", "reason": "'the said sub-section (5)' in s 114(b) refers back to sub-section (5) of section 111 in the lead-in."}
+{"id": "8de15dc9fce3", "verdict": "not_fault", "reason": "s 30(1)(c) cites sub-sections (3) and (4) and sub-section (5) of section 11; the reference is to s 11, not s 30."}
+{"id": "e79c44ee0651", "verdict": "not_fault", "reason": "s 30(1)(c) cites sub-sections (3) and (4) and sub-section (5) of section 11; the reference is to s 11, not s 30."}
+{"id": "2ce71b47f3ce", "verdict": "not_fault", "reason": "s 30(1)(d) is about 'the power of the Institute under section 13'; clause (h) in sub-clause (ii) is a clause of s 13, not of s 30."}
+{"id": "c4797fbf3d8d", "verdict": "not_fault", "reason": "Clause (k) in s 30(1)(d)(iv) is a clause of s 13, named in the lead-in of s 30(1)(d)."}
+{"id": "6970ef38d040", "verdict": "not_fault", "reason": "Clause (l) in s 30(1)(d)(v) is a clause of s 13, named in the lead-in of s 30(1)(d)."}
+{"id": "c8558197616a", "verdict": "parse_error", "reason": "s 6 has a first sub-section (the lead-in 'The University shall have the following powers' with items (i) to (xxvi)); India Code drops its '(1)' label but s 6(2) correctly refers to it."}
+{"id": "8e4025d0f497", "verdict": "not_fault", "reason": "s 2(da) cites sub-section (1) of section 3A, not of s 2."}
+{"id": "e59173f9a7ff", "verdict": "not_fault", "reason": "s 9 cites sub-section (4) and sub-section (5) of section 7, not of s 9."}
+{"id": "56b1072e3f15", "verdict": "not_fault", "reason": "s 51 cites sub-clause (i) or (ii) of clause (c) of sub-section (3) of section 43, not of s 51."}
+{"id": "f69f6eba5cc4", "verdict": "fault", "reason": "s 79(2)(l) still empowers rules on 'the manner in which an application may be made by an entity under sub-section (1) of section 18', but s 18 is printed as omitted by the LLP (Amendment) Act, 2021 (31 of 2021), s 9 (w.e.f. 1-4-2022); the same Act amended s 79(2) (s 27) without touching clause (l)."}
+{"id": "2eb8dbc0e5ce", "verdict": "not_fault", "reason": "s 29(3) 'in the manner provided in section 34A' was substituted by Act 8 of 2026, which also replaced ss 32 and 33 with new ss 33A to 33D; India Code shows no s 34A, but the amending Act may have inserted it and India Code not yet print it. Not certain the law itself lacks s 34A."}
+{"id": "3d82fc7e02e5", "verdict": "fault", "reason": "s 35(2)(d) cites 'sub-section (1) of section 19', but s 19 (power to charge fees, rent, etc.) is a single undivided section with clauses (a) to (c) and no sub-sections; the citation should be to section 19."}
+{"id": "ba1f21ad67d4", "verdict": "not_fault", "reason": "s 3(1) refers to sub-clause (a) of clause (1) of article 168 of the Constitution, not to s 3 of this Act."}
+{"id": "8fad98aa79bc", "verdict": "not_fault", "reason": "s 13 cites clauses (h), (i) and (j) of sub-section (1) of section 11, not of s 13."}
+{"id": "f37ec420fd13", "verdict": "not_fault", "reason": "s 13 cites clauses (h), (i) and (j) of sub-section (1) of section 11, not of s 13."}
+{"id": "e367dc4b7b2f", "verdict": "not_fault", "reason": "s 13 cites clauses (h), (i) and (j) of sub-section (1) of section 11, not of s 13."}
+{"id": "1c5b6743418f", "verdict": "not_fault", "reason": "s 31(1)(c) cites sub-sections (4), (5) and (6) of section 12, not of s 31."}
+{"id": "da855b95b74e", "verdict": "not_fault", "reason": "s 31(1)(c) cites sub-sections (4), (5) and (6) of section 12, not of s 31."}
+{"id": "ca9636b40011", "verdict": "not_fault", "reason": "s 31(1)(d) concerns 'the power of the Institute under section 14'; clause (h) in sub-clause (ii) is a clause of s 14, not of s 31."}
+{"id": "b84a80a7c0e4", "verdict": "not_fault", "reason": "Clauses (k) and (m) in s 31(1)(d)(iv) are clauses of s 14, named in the lead-in of s 31(1)(d)."}
+{"id": "cf44008b7b20", "verdict": "not_fault", "reason": "Clauses (k) and (m) in s 31(1)(d)(iv) are clauses of s 14, named in the lead-in of s 31(1)(d)."}
+{"id": "6996f225e415", "verdict": "not_fault", "reason": "Clause (l) in s 31(1)(d)(v) is a clause of s 14, named in the lead-in of s 31(1)(d)."}
+{"id": "2c25fe5b9058", "verdict": "not_fault", "reason": "s 64(1)(b) cites sub-section (4) read with sub-section (6) of section 62, not s 64."}
+{"id": "bc6e49bb80f5", "verdict": "not_fault", "reason": "'sub-section (7) thereof' in s 12(3) refers to section 11, just named ('sub-section (6) of section 11')."}
+{"id": "bc6f0070fcfd", "verdict": "not_fault", "reason": "s 36(2)(a) cites clause (d) of sub-section (1) of section 2, not of s 36."}
+{"id": "76a8e66eca9e", "verdict": "not_fault", "reason": "s 36(2)(i) cites sub-clause (ii) of clause (a) of sub-section (1) of section 13, not of s 36."}
+{"id": "039191b8d3ed", "verdict": "not_fault", "reason": "s 32(1)(i) cites clauses (d), (e) and (f) of sub-section (1) of section 14, not of s 32."}
+{"id": "5d79daafce95", "verdict": "not_fault", "reason": "s 32(1)(i) cites clauses (d), (e) and (f) of sub-section (1) of section 14, not of s 32."}
+{"id": "91b1a38504c2", "verdict": "fault", "reason": "s 59(2)(j) cites 'sub-section (5) of section 44', but s 44 as substituted by Act 37 of 2016, s 2 (w.e.f. 16-1-2014) is a single undivided section on declaration of assets with no sub-sections; the same Act substituted s 59(2)(k) but left clause (j) citing the old sub-section (5)."}
+{"id": "88c7c4e3a57e", "verdict": "not_fault", "reason": "s 4(1)(a) cites sub-sections (1), (4) and (5) of section 139 of the Income-tax Act, not of s 4."}
+{"id": "bc0d1ec714ff", "verdict": "not_fault", "reason": "The citation is to section 90 or 90A of the Income-tax Act, named in the same words."}
+{"id": "ed94abef6e30", "verdict": "fault", "kind": "refToInactive", "reason": "s 34(4)(b) ranks secured creditors 'under clause (iii) of the proviso to sub-section (1) of section 325 of the Companies Act, 2013' (and s 34(8)(b) defines workmen's dues by s 325), but s 325 of the Companies Act, 2013 is printed as omitted by the Insolvency and Bankruptcy Code, 2016, s 255 and Eleventh Schedule (w.e.f. 15-11-2016); s 34 was not amended."}
+{"id": "5e4022d04a88", "verdict": "not_fault", "reason": "The citation is to section 90 or 90A of the Income-tax Act, named in the same words."}
+{"id": "bea04e4739bf", "verdict": "fault", "reason": "s 38(2) refers to 'the certificate under sub-section (3) from the Tax Recovery Officer', but s 38 has only sub-sections (1) and (2); the certificate is forwarded under sub-section (1), which is evidently what was meant."}
+{"id": "7e4476c2d136", "verdict": "not_fault", "reason": "s 71(d)(i) cites section 142 of the Income-tax Act, named at the end of the list."}
+{"id": "25b9ec1c2a24", "verdict": "not_fault", "reason": "s 71(d)(i) cites section 143(2) of the Income-tax Act, named at the end of the list."}
+{"id": "e3b586236f38", "verdict": "not_fault", "reason": "s 71(d)(i) cites section 148 of the Income-tax Act, named at the end of the list."}
+{"id": "57f1231078df", "verdict": "not_fault", "reason": "s 71(d)(i) cites section 153A of the Income-tax Act, named at the end of the list."}
+{"id": "2585f5249b14", "verdict": "not_fault", "reason": "The citation is to section 90 or 90A of the Income-tax Act, named in the same words."}
+{"id": "35bd73e03b78", "verdict": "not_fault", "reason": "s 74(3) borrows the meanings of 'electronic mail' and 'electronic mail message' from the Explanation to s 66A of the IT Act; India Code's note says s 66A was struck down by the Supreme Court (Shreya Singhal, 2015), not omitted by an amending Act, and a borrowed definition can still be read. Not certain this is a defect."}
+{"id": "11d4a3697caa", "verdict": "not_fault", "reason": "s 84 applies clauses (c) and (d) of s 90(1) of the Income-tax Act, named at the end of the list."}
+{"id": "97f930ff762f", "verdict": "not_fault", "reason": "s 84 applies clauses (c) and (d) of s 90A(1) of the Income-tax Act, named at the end of the list."}
+{"id": "c5d96807dcfa", "verdict": "not_fault", "reason": "s 84 applies section 119 of the Income-tax Act, named at the end of the list."}
+{"id": "30b508df774e", "verdict": "not_fault", "reason": "s 84 applies section 133 of the Income-tax Act, named at the end of the list."}
+{"id": "4ca011a59089", "verdict": "not_fault", "reason": "s 84 applies section 134 of the Income-tax Act, named at the end of the list."}
+{"id": "f6fb24717121", "verdict": "not_fault", "reason": "s 84 applies section 135 of the Income-tax Act, named at the end of the list."}
+{"id": "8a507e188a7b", "verdict": "not_fault", "reason": "s 84 applies section 138 of the Income-tax Act, named at the end of the list."}
+{"id": "1b8b01639549", "verdict": "not_fault", "reason": "s 87 amends section 2 of the Central Boards of Revenue Act, 1963; item (ix) is an item of that Act, not of s 87."}
+{"id": "58ed983fe6f9", "verdict": "fault", "kind": "refToInactive", "reason": "s 4(2) opens 'Subject to the provisions in sub-section (3) of this section and section 5', but s 4(3) is printed as omitted by Act 2 of 2020, s 10 (w.e.f. 10-1-2020); the same Act amended other words of s 4(2) but left the reference to sub-section (3)."}
+{"id": "9c90fc84cbf0", "verdict": "fault", "kind": "refToInactive", "reason": "s 31(2)(c) empowers rules on norms for companies having a coal linkage 'under sub-section (3) of section 4', but s 4(3) is printed as omitted by Act 2 of 2020, s 10 (w.e.f. 10-1-2020); that Act amended s 31(2) (s 16) without touching clause (c)."}
+{"id": "9aae3e3b39c5", "verdict": "fault", "reason": "s 31(2)(xa), inserted by Act 8 of 2026, cites 'sub-section (1) of section 24A', but s 24A as inserted by the same Act is a single undivided section (main paragraph and one proviso) with no sub-sections; the reference should be to section 24A."}
+{"id": "a7d531c9c9cf", "verdict": "not_fault", "reason": "s 54(2)(a) lists clauses (aa), (g), (k), (m) and (pa) 'of section 2'; clause (aa) is a definition clause of s 2, not of s 54."}
+{"id": "d8bbc93af1e8", "verdict": "not_fault", "reason": "s 54(2)(fb) cites sub-sections (2), (3) and (4) of section 8A, named at the end of the clause."}
+{"id": "c8b66c9704ec", "verdict": "parse_error", "reason": "s 3(1) exists: the paragraph after the heading reads 'Constitution of Commercial Courts.— (1) The State Government may ...'; the program did not split the '(1)' after the heading."}
+{"id": "f734cec72fdf", "verdict": "not_fault", "reason": "s 54D(2) cites sub-section (4) or (12) of section 54K, not of s 54D."}
+{"id": "c6c496114346", "verdict": "not_fault", "reason": "s 54D(2) cites sub-section (4) or (12) of section 54K, not of s 54D."}
+{"id": "034e36fb1518", "verdict": "not_fault", "reason": "s 54N(2) cites sub-section (4) or (12) of section 54K, not of s 54N."}
+{"id": "cae241f15689", "verdict": "not_fault", "reason": "s 54O(1) cites sub-section (4) or (12) of section 54K, not of s 54O."}
+{"id": "d083d09dd569", "verdict": "fault", "reason": "s 239(2)(k) cites 'clause (e) of sub-section (3) of section 81' for the debtor's personal details, but s 81(3) (form, manner and fee of the application) has no clauses; the personal-details item is clause (e) of sub-section (4) of section 81."}
+{"id": "2e1d223237e7", "verdict": "not_fault", "reason": "s 240(2)(n) cites sub-clause (iv) of clause (a) and clause (g) 'of section 18', not of s 240."}
+{"id": "a679fd34b0d2", "verdict": "not_fault", "reason": "s 240(2)(n) cites clause (g) of section 18, not of s 240."}
+{"id": "6429785e319d", "verdict": "not_fault", "reason": "s 240(2)(nb) cites clause (ii) of the proviso to sub-section (6B) of section 21, not of s 240."}
+{"id": "e88cfc704635", "verdict": "not_fault", "reason": "s 240(2)(zkb) cites sub-section (3) of section 54A, named at the end of the clause."}
+{"id": "e56764aa03f7", "verdict": "not_fault", "reason": "s 240(2)(zkd) cites clauses (a) to (c) of sub-section (1) and sub-section (3) of section 54B, named at the end of the clause."}
+{"id": "6a27453b74cf", "verdict": "not_fault", "reason": "s 240(2)(zkh) cites clauses (a) to (i) of sub-section (2) of section 54F, named at the end of the clause."}
+{"id": "200d23861649", "verdict": "not_fault", "reason": "s 240(2)(zki) cites sub-clause (iv) of clause (f) of sub-section (3) of section 54F, named at the end of the clause."}
+{"id": "30ee85bc1dd2", "verdict": "not_fault", "reason": "s 240(2)(zt) cites sub-sections (2) and (3) of section 194, named at the end of the clause."}
+{"id": "9c50c8459fe3", "verdict": "fault", "reason": "s 240(2)(zzj) cites 'clause (f) of sub-section (2) of section 208' for the manner and conditions of the insolvency professional performing his functions, but s 208(2) has only clauses (a) to (e); the matching provision is clause (e) ('to perform his functions in such manner and subject to such conditions as may be specified')."}
+{"id": "ea85adc4a9e5", "verdict": "not_fault", "reason": "s 240(2)(zzzb) cites sub-sections (6) and (7) of section 220, named at the end of the clause."}
+{"id": "a4f591e92633", "verdict": "not_fault", "reason": "s 76 cites clause (b) of sub-section (1) of section 75, not of s 76."}
+{"id": "4b2e91f09094", "verdict": "not_fault", "reason": "s 6 cites clauses (a) to (w) of sub-section (1) of section 4, not of s 6."}
+{"id": "5186a0843964", "verdict": "not_fault", "reason": "s 6 cites clauses (a) to (w) of sub-section (1) of section 4, not of s 6."}
+{"id": "e96eae05a4b2", "verdict": "not_fault", "reason": "s 2(2) of the Extension Act amends the Central Goods and Services Tax Act, 2017; 'in section 109' refers to s 109 of that Act, not of the Extension Act."}
+{"id": "c56e0130f13e", "verdict": "not_fault", "reason": "s 4(2) cites clauses (a) to (h) of section 3, not of s 4."}
+{"id": "70cbc79083fe", "verdict": "not_fault", "reason": "s 4(2) cites clauses (a) to (h) of section 3, not of s 4."}
+{"id": "5f3c3c7441a6", "verdict": "not_fault", "reason": "'the said sub-section (5)' in the Explanation to s 56 refers back to sub-section (5) of section 54."}
+{"id": "cfd1729c7e8d", "verdict": "not_fault", "reason": "s 69(1) cites clauses (a) to (d) of sub-section (1) of section 132, not of s 69."}
+{"id": "3bc003b608f3", "verdict": "not_fault", "reason": "'clause (i) or (ii) of sub-section (1), or sub-section (2) of the said section' in s 69(1) refers to section 132, just named."}
+{"id": "e03094571177", "verdict": "fault", "reason": "s 35(2)(w) cites 'sub-section (2) of section 21' for depositing or investing moneys credited to the Fund, but s 21 (grants by Central Government) is a single undivided section; the matching provision is s 22(2) ('All moneys credited to the Fund of every Institute shall be deposited ... or invested ... by regulations')."}
+{"id": "487172f9fd8a", "verdict": "fault", "reason": "s 35(2)(x) cites 'sub-section (4) of section 21' for the application of the Fund, but s 21 (grants by Central Government) is a single undivided section; the matching provision is s 22(4) ('The fund of any Institute shall be applied ... as may be specified by the regulations')."}
+{"id": "459a22bb7e4e", "verdict": "fault", "reason": "s 7 (online register of advance directives) is made 'Subject to the provisions contained in clause (a) of sub-section (1) of section 91', but s 91 (leave of absence) is a single undivided section with no sub-sections or clauses; the Board's power to register advance directives is in s 82(1)(a), which is likely what was meant."}
+{"id": "722cd0d304e4", "verdict": "not_fault", "reason": "s 17(j) cites sub-section (5) or (6) of section 87, not of s 17."}
+{"id": "782f46de9cf7", "verdict": "fault", "reason": "s 121(3)(a) cites 'sub-clause (ii) of clause (f) of sub-section (1) of section 2' for qualifications of a clinical psychologist, but s 2(1)(f) defines 'Central Authority' and has no sub-clauses; 'clinical psychologist' is defined in s 2(1)(g), whose sub-clause (ii) sets the qualifications."}
+{"id": "cdc2752bcc28", "verdict": "fault", "reason": "s 121(3)(n) cites 'clause (e) of sub-section (2) of section 82' for other disqualifications of the chairperson or members of a Board, but s 82(2) (inspection where an establishment violates rights) has no clauses; the matching provision is s 74(2)(e) ('has such other disqualifications as may be prescribed by the Central Government')."}
+{"id": "7b5d20485808", "verdict": "not_fault", "reason": "s 14(a) cites sub-section (2) of section 97 of the Central Goods and Services Tax Act, named in the same clause."}
+{"id": "baa4ee98abcf", "verdict": "parse_error", "reason": "s 4 has a first sub-section (the lead-in 'The provisions of section 3 shall not apply to' with clauses (a) and (b)); India Code drops its '(1)' label, but s 4(2)'s reference to clause (a) of sub-section (1) is correct."}
+{"id": "aa224460be02", "verdict": "not_fault", "reason": "s 21(1) cites clause (c) or (n) of sub-section (2) of section 18, not of s 21."}
+{"id": "fbb15558216c", "verdict": "not_fault", "reason": "s 22 cites clause (d) or (e) of sub-section (2) of section 18, not of s 22."}
+{"id": "92e0e915eec1", "verdict": "not_fault", "reason": "s 27(1)(b) cites sub-clauses (b) to (d) of clause (1) of article 102 of the Constitution, not of s 27."}
+{"id": "b29fd74d6c0f", "verdict": "not_fault", "reason": "'the date referred to in sub-section (1) of section 75' in s 76(1) is s 75(1) of the Jammu and Kashmir Reorganisation Act itself; the Advocates Act is named afterwards as the Act being amended."}
+{"id": "d8c78d9addee", "verdict": "not_fault", "reason": "s 76(1)(b) amends section 3(1) of the Advocates Act, 1961; 'clause (f)' is a clause of that section, not of s 76."}
+{"id": "d3ef110d45f2", "verdict": "not_fault", "reason": "s 22(2)(c) cites sub-sections (1) and (1A) 'of section 7', named at the end of the clause."}
+{"id": "4f6a3338cc36", "verdict": "parse_error", "reason": "s 2(1)(i) of the Metro Railways (Operation and Maintenance) Act, 2002 exists and defines 'metro railway'; the program nested it under clause (ha) as a sub-clause. (The citing words loosely say 'sub-clause (i) of clause (1)' for clause (i) of sub-section (1), but the target is clear.)"}
+{"id": "86654607be88", "verdict": "not_fault", "reason": "s 38(1) cites sub-clauses (a) and (b) of clause (24) of section 2, not of s 38."}
+{"id": "f43cc40f921f", "verdict": "not_fault", "reason": "s 154(2)(e) cites sub-sections (1), (4), (5) and (6) of section 55, named at the end of the clause."}
