@@ -69,6 +69,8 @@ Every fault, with how it is known: [results/index.html](results/index.html) (tot
 | [proved.csv](results/proved.csv) / .jsonl | proved in Lean | 117 |
 | [mechanical.csv](results/mechanical.csv) / .jsonl | found by a fixed check, not proved | 2 |
 | [summary.json](results/summary.json) / .csv | counts by family, kind and basis | 5 |
+| [loopholes.csv](results/loopholes.csv) | loopholes in the tax Acts, confirmed by a second reading and modelled in Lean | 33 |
+| [loopholes_rejected.csv](results/loopholes_rejected.csv) | loophole candidates the second reading rejected, with reasons | 28 |
 
 <!-- results:end -->
 
@@ -98,6 +100,26 @@ Most kept faults are in the text as India Code prints it. Where the reviewer jud
 transcription rather than the Act as enacted (a letter l for a figure 1, a missing bracket), the review says so.
 
 <!-- loopholes:start -->
+## Loopholes in the tax Acts
+
+[LOOPHOLES.md](LOOPHOLES.md) lists 33 drafting defects in the Income-tax Act, 2025 and the CGST and IGST Acts: 16 that
+favour a taxpayer, 13 that favour the revenue and 4 that favour neither. Each was found in a close reading of one of nine
+areas (clubbing and anti-avoidance, non-profit organisations, capital gains, business income, losses and deductions,
+international tax, salary, house property and MAT, TDS and TCS, and GST), confirmed by a second reading that rejected 28
+of the 61 candidates (reasons in [results/loopholes_rejected.csv](results/loopholes_rejected.csv)), and written as a Lean
+model whose theorem the kernel checks, with every quote checked word for word against the official text. Each entry says
+what might close it, including the General Anti-Avoidance Rule. They are published as defects to be fixed, not as
+advice, and the 2025 Act has been amended since it was enacted, so some may already be put right. Some examples:
+
+| Where | Defect | Favours |
+|---|---|---|
+| ITA 2025 s 22(2), s 202(2)(a)(v) | the cap on interest for a self-occupied house, and the new regime's denial of it, reach only s 22(1)(b); the pre-construction interest instalments, now a separate clause (c), escape both | taxpayer |
+| ITA 2025 s 99(2) | the proportionate-inclusion formula for a gifted asset invested in a business points to the remuneration clause (1)(a)(i), not the spouse-asset clause (1)(a)(ii), so its spouse limb never applies | taxpayer |
+| ITA 2025 s 126(7) | the rule that insurance comes first before a medical-expenditure deduction reaches only senior citizens, while the deduction itself no longer requires one | taxpayer |
+| ITA 2025 s 393(1) | the stamp duty value test for TDS on immovable property is attached to the wrong serial of the Table | taxpayer |
+| ITA 2025 ss 87 and 88 | in the relief for shifting an industrial undertaking, the cost-recapture rules sit on the wrong branches, so a sale of the new asset within three years is overtaxed | revenue |
+| ITA 2025 s 36(9) | the marked-to-market exception cites "section 32(1)(h)"; section 32 has no sub-section (1) | revenue |
+| CGST Act s 54 | no relevant date for a refund on an exported service invoiced, then paid for before it is completed | taxpayer |
 <!-- loopholes:end -->
 
 ## Build
@@ -108,7 +130,7 @@ tools/audit.sh
 ```
 
 Lean 4.35, core only. No `sorry`, no axioms beyond Lean's standard ones, no `native_decide`. The full build compiles
-2,430 modules. How to rebuild the generated layers from the official sources: [REPRODUCE.md](REPRODUCE.md).
+2,432 modules. How to rebuild the generated layers from the official sources: [REPRODUCE.md](REPRODUCE.md).
 
 ## Limits
 
